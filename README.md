@@ -4,6 +4,13 @@
 
 机甲和奶龙是给车里亲子时光准备的。等人、休息时，爸妈可以和孩子一起学 EVA 做表情，猜它接下来会偷瞄、憋笑，还是被自己转晕。
 
+### 蓝色小精灵
+
+| 60 帧动效预览 | EVA 试装包 |
+| --- | --- |
+| <img src="docs/nailoong/blue-sprite/media/reading.gif" width="185" alt="蓝色小精灵低头翻书"> | 六种立体情绪与六款艺术场景。共 14 项资源，包含唱歌的入场、持续和收尾。 |
+| [看 12 款动效](https://498600589-byte.github.io/Zeekr-EVA-remix/blue-sprite/) | [下载 v0.3 · EVA 0.0.14](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/blue-sprite-v0.3/eva-blue-sprite-v0.3.zip) |
+
 ### 亲子表情
 
 | 可爱机甲 | 奶龙 | 小猫咪 |
