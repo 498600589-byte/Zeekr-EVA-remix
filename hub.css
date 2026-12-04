@@ -32,6 +32,7 @@
 }
 .boot-screen { border-radius: 10px; overflow: hidden; background: #000; }
 .boot-screen img { display: block; width: 100%; height: auto; }
+.boot-screen video { display: block; width: 100%; height: auto; background: #000; }
 .boot-copy h2 { margin: 0; font-size: clamp(17px, 3vw, 25px); }
 .boot-copy p { margin: 6px 0; color: var(--muted); font-size: 14px; }
 .boot-copy a { display: inline-block; margin: 4px 12px 4px 0; color: #ffd77f; font-size: 14px; }

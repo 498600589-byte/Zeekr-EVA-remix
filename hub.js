@@ -20,6 +20,22 @@
   syncKitten();
   reduce.addEventListener('change',syncKitten);
   document.addEventListener('visibilitychange',syncKitten);
+  const liangLoop = document.querySelector('.liang-loop');
+  let liangVisible = false;
+  function syncLiang() {
+    if (!liangLoop) return;
+    if (reduce.matches || document.hidden || !liangVisible) liangLoop.pause();
+    else liangLoop.play().catch(() => {});
+  }
+  if (liangLoop && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      liangVisible = entries[0].isIntersecting;
+      syncLiang();
+    }, {threshold: 0.2});
+    observer.observe(liangLoop);
+    reduce.addEventListener('change', syncLiang);
+    document.addEventListener('visibilitychange', syncLiang);
+  }
   let move = 'happy';
   let animated = !reduce.matches;
   let revision = 0;
