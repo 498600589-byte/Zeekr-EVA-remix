@@ -1,0 +1,2427 @@
+{
+  "schema_version": 1,
+  "style": "liang-sheng-v1",
+  "mode": "offline_structural_audit_only",
+  "baseline_directory": "User-provided stock EVA 0.0.14 backup (not distributed)",
+  "source_version": "0.0.14",
+  "source_map_version": "1.0.0",
+  "source_map_sha256": "2eb26c543644b1dc97e5dbad5e535a68eda01049344b935bc224853d6b5a32b6",
+  "device_tested": false,
+  "installer_included": false,
+  "map_modified": false,
+  "notes": [
+    "All 116 registered actions may have web previews; this does not imply 116 native-compatible replacements.",
+    "The 60 fps preview rate is independent of EVA device playback scheduling.",
+    "Preserve the original mapping, frame counts, dimensions, startup, binding, preload and safety resources.",
+    "Generated DAT files are offline candidates. No actual device memory, frame scheduling or black-screen testing is claimed.",
+    "No mounted disk, serial port or USB device is accessed by this script."
+  ],
+  "summary": {
+    "lottie_preview_only": 39,
+    "protected_original_resource": 6,
+    "protected_preload_resource": 4,
+    "eligible_not_built": 58,
+    "missing_original_resource": 9,
+    "custom_preview_only": 3,
+    "mapped_oem_entries": 116,
+    "dat_type_entries": 70,
+    "lottie_type_entries": 46,
+    "existing_dat_files": 64,
+    "expected_catalog_entries": 119,
+    "eligible_candidate_source_total_bytes": 25800683
+  },
+  "entries": [
+    {
+      "id": 1,
+      "name": "未连接",
+      "native_key": "Disconnect",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Disconnect.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 45120,
+      "source_sha256": "7e9f6a1e5a88e2f90c60503371b86675b71b89b2db7750921f8499d8ec311323",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 2,
+      "name": "蓝紫边框眨眼",
+      "native_key": "scjh",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/scjh/scjh_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 566682,
+      "source_sha256": "553ea46bea7bdf5ffe8d2387fd248e58bb61a667a3aebe4b5324cb1a8d60417f",
+      "original_frame_count": 125,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6704,
+      "jpeg_target_bytes": 6704,
+      "candidate_total_bytes_limit": 1133364,
+      "status": "protected_original_resource",
+      "reason": "First activation / binding screen"
+    },
+    {
+      "id": 3,
+      "name": "连接中",
+      "native_key": "ljz",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/ljz/ljz_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 97635,
+      "source_sha256": "7a76b38446dc0086fb12b92d3e2f66707ce72161b72503d29c0467f64bc26dfd",
+      "original_frame_count": 40,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 2459,
+      "jpeg_target_bytes": 2459,
+      "candidate_total_bytes_limit": 195270,
+      "status": "protected_original_resource",
+      "reason": "Connection / binding status screen"
+    },
+    {
+      "id": 4,
+      "name": "眨眼",
+      "native_key": "Blink",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Blink.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 8217,
+      "source_sha256": "cfea72e7bcc48277e4b5551466d61ab6d98ddd8e636a6834ad9a9033f1f73056",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 5,
+      "name": "无聊",
+      "native_key": "Boring",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Boring.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 11710,
+      "source_sha256": "80c2928ffb1c7eebc9465344d4b2b0689966b0592b38ab1cc66ed5cbba87ecb5",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 6,
+      "name": "主驾聆听 · 开始",
+      "native_key": "DriverListenStart",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/DriverListenStart.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 89440,
+      "source_sha256": "194816c40e17ae7e33774da205192be609ee29ad8d7da0dfe5f9451cdcddea79",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 7,
+      "name": "主驾聆听 · 持续",
+      "native_key": "DriverListenLoop",
+      "source_type": 0,
+      "need_preload": 1,
+      "source_path": "local/emoji/DriverListenLoop.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 85886,
+      "source_sha256": "c83699477bc3017f4b1c3050d05a8d93acc359f8b0cc1b096a3d1cbe665f36bb",
+      "status": "protected_preload_resource",
+      "reason": "Keep the original preloaded resource and registration"
+    },
+    {
+      "id": 8,
+      "name": "主驾聆听 · 结束",
+      "native_key": "DriverListenEnd",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/DriverListenEnd.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 89441,
+      "source_sha256": "8eb606f87ca658db9d1ad56475520e9d7a0d47c93052bfa7a418ed1dd32f5865",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 9,
+      "name": "副驾聆听 · 开始",
+      "native_key": "CopilotListenStart",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/CopilotListenStart.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 89919,
+      "source_sha256": "90c40c5bcf0f8c55d5eff2c87b39d4e282314748d57472c621f434b528d99279",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 10,
+      "name": "副驾聆听 · 持续",
+      "native_key": "CopilotListenLoop",
+      "source_type": 0,
+      "need_preload": 1,
+      "source_path": "local/emoji/CopilotListenLoop.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 86359,
+      "source_sha256": "2f4515f585e782e8e98f043611aeaeab8f7afffe4d52119edd2321951c24655e",
+      "status": "protected_preload_resource",
+      "reason": "Keep the original preloaded resource and registration"
+    },
+    {
+      "id": 11,
+      "name": "副驾聆听 · 结束",
+      "native_key": "CopilotListenEnd",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/CopilotListenEnd.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 89920,
+      "source_sha256": "6a0eb9553678e7ff636870e158b1011d3ddc8c65d994384b40df61b8607dee1b",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 12,
+      "name": "主驾迎宾",
+      "native_key": "MainWelcome",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/MainWelcome.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 27276,
+      "source_sha256": "876e4df1eb191464d7dd2e907b4df3c146ee85cccdd6fbbb8dd8a3568cd5197d",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 13,
+      "name": "副驾迎宾",
+      "native_key": "CopilotWelcome",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/CopilotWelcome.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 27472,
+      "source_sha256": "d79e6619f7919c04fe9987e2d1c2a1a539874312d48a0054f0afd2aa1be49a7a",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 14,
+      "name": "拜拜",
+      "native_key": "ByeBye",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/ByeBye.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29736,
+      "source_sha256": "658ea1134bfe0b88f0974597f17a967a6ff902fc0cbcf67b9ec64bf7b0428caa",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 15,
+      "name": "跳舞 · 开始",
+      "native_key": "DanceStart",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DanceStart/DanceStart_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 165716,
+      "source_sha256": "a78fa7275f157873c463ee9bcfc1c232cf5feeba6c1d5e13db0dbfe5f5695dda",
+      "original_frame_count": 33,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8646,
+      "jpeg_target_bytes": 8646,
+      "candidate_total_bytes_limit": 331432,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 16,
+      "name": "跳舞 · 持续",
+      "native_key": "DanceLoop",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DanceLoop/DanceLoop_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 337028,
+      "source_sha256": "0d074056a44650e413377004cdeec021990a3b32d42e96a35748918a0c6d3919",
+      "original_frame_count": 45,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8970,
+      "jpeg_target_bytes": 8970,
+      "candidate_total_bytes_limit": 674056,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 17,
+      "name": "跳舞 · 结束",
+      "native_key": "DanceEnd",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DanceEnd/DanceEnd_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 37647,
+      "source_sha256": "df502b3141f0b427acc38bcb911dc6a4a1bc257246ee8dc9b2b1de439a74fc42",
+      "original_frame_count": 12,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3933,
+      "jpeg_target_bytes": 3933,
+      "candidate_total_bytes_limit": 75294,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 18,
+      "name": "萨克斯 · 开始",
+      "native_key": "saxstart",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/saxstart/saxstart_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 199144,
+      "source_sha256": "0be2dc6f6312eb3419ef647eedc5fce7a0881b3b451bb2e04434f705e85c8bfd",
+      "original_frame_count": 43,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6473,
+      "jpeg_target_bytes": 6473,
+      "candidate_total_bytes_limit": 398288,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 19,
+      "name": "萨克斯 · 持续",
+      "native_key": "saxloop",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/saxloop/saxloop_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 447173,
+      "source_sha256": "fbba2a6fd85c51e42c4d4f79538b4ae91de2ffda56156c4dc2f6f3596612468e",
+      "original_frame_count": 74,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6639,
+      "jpeg_target_bytes": 6639,
+      "candidate_total_bytes_limit": 894346,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 20,
+      "name": "萨克斯 · 结束",
+      "native_key": "saxend",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/saxend/saxend_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 59551,
+      "source_sha256": "5e209a9de19f9b684f24c317f237547e6bbff2f722ab6e203467fa8238dd3e9c",
+      "original_frame_count": 14,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 5742,
+      "jpeg_target_bytes": 5742,
+      "candidate_total_bytes_limit": 119102,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 21,
+      "name": "风扇送风",
+      "native_key": "kt",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/kt/kt_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 366426,
+      "source_sha256": "ec954b1de06970b7a68bfd46152864635025052e2985221b2b8a0f49330e4bca",
+      "original_frame_count": 121,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3559,
+      "jpeg_target_bytes": 3559,
+      "candidate_total_bytes_limit": 732852,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 22,
+      "name": "左看右看",
+      "native_key": "Look",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Look.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 32128,
+      "source_sha256": "f0ef21f72dc9eb5a4823442c597cc1a07c891ed75465fee5769d5565125192ab",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 23,
+      "name": "玩游戏",
+      "native_key": "PlayGames",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/PlayGames/PlayGames_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 834112,
+      "source_sha256": "cffbb6b4bf367a8756594f9cc37cb549d909215f5051cfff829dd1aa06689842",
+      "original_frame_count": 102,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 11753,
+      "jpeg_target_bytes": 11753,
+      "candidate_total_bytes_limit": 1668224,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 24,
+      "name": "睡觉",
+      "native_key": "Sleeping",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Sleeping.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 49834,
+      "source_sha256": "d1a2818b33d6137622a8061688db7e1ad670775920eac4073bdc4890ebf48eeb",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 25,
+      "name": "醒来",
+      "native_key": "WakingUp",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/WakingUp.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 49835,
+      "source_sha256": "3dcebffa105c248a5fcd9b89684423928c4a0543f9ee2a7b38ac5835094c916b",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 26,
+      "name": "开机",
+      "native_key": "PowerOn",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/PowerOn/PowerOn_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 226508,
+      "source_sha256": "7556aceb63d0263203c53b125e595e8d1f1b2ed41e9d7e0aa4020f79b5e4895f",
+      "original_frame_count": 106,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 2545,
+      "jpeg_target_bytes": 2545,
+      "candidate_total_bytes_limit": 453016,
+      "status": "protected_original_resource",
+      "reason": "Power-on animation"
+    },
+    {
+      "id": 27,
+      "name": "地图导航",
+      "native_key": "NavigationMap",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/NavigationMap.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 31079,
+      "source_sha256": "5439f71f91e5e2b6f8b63e6697c5c8762488841c9bbbb3d9203eeebbceece0d2",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 28,
+      "name": "车窗",
+      "native_key": "CarWindow",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/CarWindow.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29051,
+      "source_sha256": "39250d1481277ad17d121298982159560c92c2a0e15b866dcc63a5c739e6aea8",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 29,
+      "name": "座椅",
+      "native_key": "Seat",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Seat.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29674,
+      "source_sha256": "f96c634e4b8c43344adafba96842cb8a7daf937501d43d0736cbcbef255fe78e",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 30,
+      "name": "座椅通风",
+      "native_key": "SeatVentilation",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/SeatVentilation.json",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 31,
+      "name": "出汗",
+      "native_key": "Sweat",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Sweat.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 22418,
+      "source_sha256": "40f2873f8a3b7c18042bc2d1a387da4f839f549804a5b3c2fa27aa4539331f93",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 32,
+      "name": "搓手",
+      "native_key": "RubHands",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/RubHands/RubHands_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 479730,
+      "source_sha256": "a95c4ac6fce2c7488d4baa1374cca3e7882865da0309e4e00810f511c64b6583",
+      "original_frame_count": 127,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8223,
+      "jpeg_target_bytes": 8223,
+      "candidate_total_bytes_limit": 959460,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 33,
+      "name": "充电 · 开始",
+      "native_key": "StartChargeIn",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/StartChargeIn/StartChargeIn_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 55504,
+      "source_sha256": "885a952ca79e90100fe2aa753477a75222ec58447d8706c84c401710124e5256",
+      "original_frame_count": 10,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6830,
+      "jpeg_target_bytes": 6830,
+      "candidate_total_bytes_limit": 111008,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 34,
+      "name": "充电 · 持续",
+      "native_key": "StartChargeLoop",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/StartChargeLoop/StartChargeLoop_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 510838,
+      "source_sha256": "e72b8dfcab18f771747666bcae46f78666a388abac077d75efe25084788b53ca",
+      "original_frame_count": 64,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 9043,
+      "jpeg_target_bytes": 9043,
+      "candidate_total_bytes_limit": 1021676,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 35,
+      "name": "充电 · 收尾",
+      "native_key": "StartChargeEnd",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/StartChargeEnd/StartChargeEnd_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 57687,
+      "source_sha256": "fdac65811a6c9f3eacd8c77501622e3f680390e19d1e371c342de600e548b87c",
+      "original_frame_count": 12,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6905,
+      "jpeg_target_bytes": 6905,
+      "candidate_total_bytes_limit": 115374,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 36,
+      "name": "充电完成",
+      "native_key": "ChargeFinish",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/ChargeFinish/ChargeFinish_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 358486,
+      "source_sha256": "4f9c27c52df2f184ad086a84caf32a162bd8f1cdbc0f233cd1115fdbbd30cfd1",
+      "original_frame_count": 62,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7551,
+      "jpeg_target_bytes": 7551,
+      "candidate_total_bytes_limit": 716972,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 37,
+      "name": "安全带提醒",
+      "native_key": "SafetyBelt",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/SafetyBelt.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 42535,
+      "source_sha256": "c071006fb236309fa935c0a19c9798ab66fbd914c0c101c3452805937a9ac43e",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 38,
+      "name": "超速提醒",
+      "native_key": "Overspeed",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/Overspeed/Overspeed_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 1117605,
+      "source_sha256": "79feec6807c880ae88425a04f249c98c208eacd56ac788fa154fe99b7120f10b",
+      "original_frame_count": 126,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 11125,
+      "jpeg_target_bytes": 11125,
+      "candidate_total_bytes_limit": 2235210,
+      "status": "protected_original_resource",
+      "reason": "Overspeed safety warning"
+    },
+    {
+      "id": 39,
+      "name": "放风筝",
+      "native_key": "Kite",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/Kite/Kite_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 790381,
+      "source_sha256": "9ee8266b24fe5d972cf65f8a69da27eb7b86cceac7c0b1df049ff742b7067848",
+      "original_frame_count": 126,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7480,
+      "jpeg_target_bytes": 7480,
+      "candidate_total_bytes_limit": 1580762,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 40,
+      "name": "疲劳提醒",
+      "native_key": "FatigueAlert",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/FatigueAlert.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 67498,
+      "source_sha256": "fbb6813ef4b7a6a99ffc503d2542001d6abe994b276916e64c056daedb69f9bd",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 41,
+      "name": "分心提醒",
+      "native_key": "DistractionAlert",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/DistractionAlert.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 41207,
+      "source_sha256": "9904b0f069fa836ca6694cda9516b461b296c45dacd05a5bd7cf603335aa57a4",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 42,
+      "name": "向上看",
+      "native_key": "LookUp",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/LookUp.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 22486,
+      "source_sha256": "90fdb4639cafa0d7fc7fb73ad87906dc0ed63e5b9d1b0e66eefd97803244f208",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 43,
+      "name": "向下看",
+      "native_key": "LookDown",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/LookDown.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 23879,
+      "source_sha256": "f376e3b9cf86f45ace0b65e5d180b699ada70976867d796943bd6af45205b907",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 44,
+      "name": "吃水果",
+      "native_key": "EeatFruits",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/EeatFruits/EeatFruits_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 396965,
+      "source_sha256": "f52145cd6c03acad7dff29d6f7391623da114da80c014be471df17bc606eb6f3",
+      "original_frame_count": 135,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3195,
+      "jpeg_target_bytes": 3195,
+      "candidate_total_bytes_limit": 793930,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 45,
+      "name": "看书",
+      "native_key": "Book",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/Book/Book_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 508851,
+      "source_sha256": "dcdb4ecd724acb911bcbc47541ca2941b674278547bfc3c05f7caf2b391e764f",
+      "original_frame_count": 88,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6854,
+      "jpeg_target_bytes": 6854,
+      "candidate_total_bytes_limit": 1017702,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 46,
+      "name": "打哈欠",
+      "native_key": "Yawn",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Yawn.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29288,
+      "source_sha256": "782f7a3d26c8bf17e3b9b894ebb1f43de5f7d8ad2ff0336f7df64199d882e744",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 47,
+      "name": "早安",
+      "native_key": "GoodMorning",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/GoodMorning/GoodMorning_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 402366,
+      "source_sha256": "62a77cf5e737244c169446fe0d60e420e56160b68ea99e9202e573dcf4af541e",
+      "original_frame_count": 82,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8992,
+      "jpeg_target_bytes": 8992,
+      "candidate_total_bytes_limit": 804732,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 48,
+      "name": "午安",
+      "native_key": "GoodNoon",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/GoodNoon/GoodNoon_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 243293,
+      "source_sha256": "660c64e91d225b5f2da19c5ba04ade2a1cbed47eb248f23f843b4a5d5f4aa775",
+      "original_frame_count": 82,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3833,
+      "jpeg_target_bytes": 3833,
+      "candidate_total_bytes_limit": 486586,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 49,
+      "name": "月亮问候",
+      "native_key": "GoodAfternoon",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/GoodAfternoon/GoodAfternoon_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 393379,
+      "source_sha256": "1290116fd07957e7c9952bd09952015b0b3439c51a2609e894245e65bc3603cc",
+      "original_frame_count": 82,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8573,
+      "jpeg_target_bytes": 8573,
+      "candidate_total_bytes_limit": 786758,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 50,
+      "name": "开心",
+      "native_key": "Happy",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Happy.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 41751,
+      "source_sha256": "fcb36ef64fa3fd502b9c8543ef5974b0226547d07819e49366a0281ed1219e38",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 51,
+      "name": "卖萌",
+      "native_key": "ActingCute",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/ActingCute/ActingCute_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 450953,
+      "source_sha256": "cba6d8cd63532ee4039301b59f69e7c260c07fbf13fc688d7c65d5d0ed976bad",
+      "original_frame_count": 133,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3963,
+      "jpeg_target_bytes": 3963,
+      "candidate_total_bytes_limit": 901906,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 52,
+      "name": "害羞",
+      "native_key": "Shy",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/Shy/Shy_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 508336,
+      "source_sha256": "49d44437d9878d25d54da885ac8fe45f39a41c66a0655fba7a03a3320867d402",
+      "original_frame_count": 102,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6090,
+      "jpeg_target_bytes": 6090,
+      "candidate_total_bytes_limit": 1016672,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 53,
+      "name": "香氛",
+      "native_key": "Aromatherapy",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Aromatherapy.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 26895,
+      "source_sha256": "96f0b477a93a3443207e738b3ea36be81d45d02ba74791099c79dc384293002e",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 54,
+      "name": "方向盘加热",
+      "native_key": "HeatStrWhl",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/HeatStrWhl.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 32139,
+      "source_sha256": "359f5c687e60efee80af5320f8b4775551f2db81abb48d52e813464074297631",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 55,
+      "name": "性能模式",
+      "native_key": "DrivePerformanc",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DrivePerformanc/DrivePerformanc_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 627189,
+      "source_sha256": "9e48ff4242e1c75e5f4f66e34b4e84019f40c40bfde9d4d1c0379bd396b6db29",
+      "original_frame_count": 113,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7824,
+      "jpeg_target_bytes": 7824,
+      "candidate_total_bytes_limit": 1254378,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 56,
+      "name": "经济模式",
+      "native_key": "DriveEconomic",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DriveEconomic/DriveEconomic_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 1266589,
+      "source_sha256": "31f068bceb3b096b4ab725aab3ce6fc78c224eadbbceb8d36cbabe3c9b14b694",
+      "original_frame_count": 113,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 20339,
+      "jpeg_target_bytes": 14000,
+      "candidate_total_bytes_limit": 2533178,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 57,
+      "name": "舒适模式",
+      "native_key": "DriveComfort",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/DriveComfort/DriveComfort_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 722245,
+      "source_sha256": "344f7fc805346449d17d7e8a02393722c27ec710a58336dafff81a1d1071bf74",
+      "original_frame_count": 113,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 10373,
+      "jpeg_target_bytes": 10373,
+      "candidate_total_bytes_limit": 1444490,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 58,
+      "name": "听歌 · 开始",
+      "native_key": "MusicStart",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/MusicStart.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 33530,
+      "source_sha256": "155b00760742d03c401f2c39736179b42496c9df95ede9c8cfb59e3aa93421f4",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 59,
+      "name": "听歌 · 持续",
+      "native_key": "MusicLoop",
+      "source_type": 0,
+      "need_preload": 1,
+      "source_path": "local/emoji/MusicLoop.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 33531,
+      "source_sha256": "0bebd373daeb39e28c2364cbd39e4ace55f36e79111ee5eb98734326c72b7b62",
+      "status": "protected_preload_resource",
+      "reason": "Keep the original preloaded resource and registration"
+    },
+    {
+      "id": 60,
+      "name": "听歌 · 结束",
+      "native_key": "MusicEnd",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/MusicEnd.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 33532,
+      "source_sha256": "f49399be6abf9678c47e6366805419859f58aada4a0bb5432822008db50c5cb8",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 61,
+      "name": "打鼓 · 开始",
+      "native_key": "PlayDrumStart",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/PlayDrumStart.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 98459,
+      "source_sha256": "ff4caa41f33319cc2884fb1f7262e68564e8cf8201e23d95078de1c414c0e391",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 62,
+      "name": "打鼓 · 持续",
+      "native_key": "PlayDrumLoop",
+      "source_type": 0,
+      "need_preload": 1,
+      "source_path": "local/emoji/PlayDrumLoop.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 98460,
+      "source_sha256": "8dd3b3242986fc33c73e0bbd4d46791cf571327dfdad357b589fb69d3a3f9fe2",
+      "status": "protected_preload_resource",
+      "reason": "Keep the original preloaded resource and registration"
+    },
+    {
+      "id": 63,
+      "name": "打鼓 · 结束",
+      "native_key": "PlayDrumEnd",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/PlayDrumEnd.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 98461,
+      "source_sha256": "4dfe0e79907446942338997fbdd1f11f64c723ea44ab77e6aed6a19559f6bed1",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 64,
+      "name": "唱歌 · 开始",
+      "native_key": "SingStart",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/SingStart/SingStart_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 104025,
+      "source_sha256": "8246759e2601924425a69e8bbdb54a890101dd3ffe09cd6f20ad329dc2156ba9",
+      "original_frame_count": 23,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6088,
+      "jpeg_target_bytes": 6088,
+      "candidate_total_bytes_limit": 208050,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 65,
+      "name": "唱歌 · 持续",
+      "native_key": "SingLoop",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/SingLoop/SingLoop_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 319970,
+      "source_sha256": "1167ee3608971de6b3c9c24eeee518b2976d5234908744b86ccf3ecfa44beb3a",
+      "original_frame_count": 52,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6431,
+      "jpeg_target_bytes": 6431,
+      "candidate_total_bytes_limit": 639940,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 66,
+      "name": "唱歌 · 结束",
+      "native_key": "SingEnd",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/SingEnd/SingEnd_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 103863,
+      "source_sha256": "cd59fc15464bf1569a1975f617353864ead7644f60e0813a3c9fac273f5766b9",
+      "original_frame_count": 27,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6050,
+      "jpeg_target_bytes": 6050,
+      "candidate_total_bytes_limit": 207726,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 67,
+      "name": "哨兵模式",
+      "native_key": "SentinelMode",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/SentinelMode/SentinelMode_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 509223,
+      "source_sha256": "e889230ec6c9d30a48f6163a9fc43e64259658c2d38b24ea83296c90147eb132",
+      "original_frame_count": 110,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 6971,
+      "jpeg_target_bytes": 6971,
+      "candidate_total_bytes_limit": 1018446,
+      "status": "protected_original_resource",
+      "reason": "Sentinel/security status"
+    },
+    {
+      "id": 68,
+      "name": "来电提醒",
+      "native_key": "CallReminder",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/CallReminder/CallReminder_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 315774,
+      "source_sha256": "b029580b91a2acffabb82fe19b7cc6f7e6e389752c89f65b78d40e81a10df852",
+      "original_frame_count": 114,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 3336,
+      "jpeg_target_bytes": 3336,
+      "candidate_total_bytes_limit": 631548,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 69,
+      "name": "电话中",
+      "native_key": "Calling",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/Calling.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 80101,
+      "source_sha256": "8c9bfbee2fc178c9d9399ef6168b56b7a8e23e9543475c61328bf63ae7db230e",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 70,
+      "name": "生日快乐",
+      "native_key": "Birthday",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/Birthday/Birthday_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 648353,
+      "source_sha256": "ffbc83c442705c7a160770ba403af18e1fe541bf7c45763c0cbce670d8a64fa7",
+      "original_frame_count": 97,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 10008,
+      "jpeg_target_bytes": 10008,
+      "candidate_total_bytes_limit": 1296706,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 71,
+      "name": "中秋节",
+      "native_key": "MidAutumnFestival",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/MidAutumnFestival/MidAutumnFestival_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 1185635,
+      "source_sha256": "d4b1ac3596416381181ea24ec62635f6825bb3cb0253f9c5cb3ee0d987342bfa",
+      "original_frame_count": 207,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7847,
+      "jpeg_target_bytes": 7847,
+      "candidate_total_bytes_limit": 2371270,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 72,
+      "name": "劳动节",
+      "native_key": "LabourDay",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/LabourDay/LabourDay_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 1115802,
+      "source_sha256": "5201ee6f9925697a937426c70c388287094667e0aefaf7b3a5939bdd8912bd04",
+      "original_frame_count": 158,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 11738,
+      "jpeg_target_bytes": 11738,
+      "candidate_total_bytes_limit": 2231604,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 73,
+      "name": "新年",
+      "native_key": "NewYear",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/NewYear/NewYear_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 722280,
+      "source_sha256": "f175a5906d60dc5b31ecf3ec27036d88473981bf2b458408c6c9f3aff880e459",
+      "original_frame_count": 112,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 10992,
+      "jpeg_target_bytes": 10992,
+      "candidate_total_bytes_limit": 1444560,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 74,
+      "name": "自适应巡航",
+      "native_key": "ACC",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/ACC.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 30149,
+      "source_sha256": "a513b91535f12e9cc186c51c35ce4338fbfd4a3d2597c015c7a20e25a46b1820",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 75,
+      "name": "红色警示",
+      "native_key": "RCTADOW",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/RCTADOW/RCTADOW_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 756775,
+      "source_sha256": "2a7eefbb8a307f63293601d8cf21eaf7f7507ae870edc95e08100dee2ede2138",
+      "original_frame_count": 127,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 9496,
+      "jpeg_target_bytes": 9496,
+      "candidate_total_bytes_limit": 1513550,
+      "status": "protected_original_resource",
+      "reason": "Rear cross traffic / door opening safety warning"
+    },
+    {
+      "id": 76,
+      "name": "敲木鱼",
+      "native_key": "C00000076",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000076/C00000076_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 118266,
+      "source_sha256": "dd100673c6cb02227defd84949e09c9b4d36a2306279691447dc5a8a5d5ddcde",
+      "original_frame_count": 15,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8695,
+      "jpeg_target_bytes": 8695,
+      "candidate_total_bytes_limit": 236532,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 77,
+      "name": "白手套与蓝色光点",
+      "native_key": "C00000077",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000077/C00000077_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 608303,
+      "source_sha256": "483152f188a8e0a685bdac225c4f2650b30178376401029f2ba643889b49bc93",
+      "original_frame_count": 104,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8032,
+      "jpeg_target_bytes": 8032,
+      "candidate_total_bytes_limit": 1216606,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 78,
+      "name": "金色星光",
+      "native_key": "C00000078",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000078/C00000078_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 695086,
+      "source_sha256": "faa25f7c0cf8699b13d80e90787f41aabdd17b929ce8f77ab185b02f8e52449a",
+      "original_frame_count": 93,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 11294,
+      "jpeg_target_bytes": 11294,
+      "candidate_total_bytes_limit": 1390172,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 79,
+      "name": "彩虹与星环",
+      "native_key": "C00000079",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000079/C00000079_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 1091390,
+      "source_sha256": "991e7a731c74830b8662d4e27ab38ad922fcb7a93f379f443625bfed47bf7a59",
+      "original_frame_count": 178,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 9732,
+      "jpeg_target_bytes": 9732,
+      "candidate_total_bytes_limit": 2182780,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 80,
+      "name": "白手套与蓝色光点",
+      "native_key": "C00000080",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000080/C00000080_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 608680,
+      "source_sha256": "26ddcca2d9ff4e4fea233c6bfbd50511ca4eca354b7416cff870be5794fcffb2",
+      "original_frame_count": 104,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8052,
+      "jpeg_target_bytes": 8052,
+      "candidate_total_bytes_limit": 1217360,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 81,
+      "name": "金色星光",
+      "native_key": "C00000081",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000081/C00000081_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 692874,
+      "source_sha256": "b696bce6e090aefa35bf90bf8886cccb2f594a4b38a0ebd4ff2bf16420cf71bd",
+      "original_frame_count": 93,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 11289,
+      "jpeg_target_bytes": 11289,
+      "candidate_total_bytes_limit": 1385748,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 82,
+      "name": "双手指向",
+      "native_key": "C00000082",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000082/C00000082_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 88252,
+      "source_sha256": "94151222c37394ca9a4b1ac00b4c70b222df848f7d5b41ca851a2bc6e08e7d75",
+      "original_frame_count": 36,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 2995,
+      "jpeg_target_bytes": 2995,
+      "candidate_total_bytes_limit": 176504,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 83,
+      "name": "双手与星光",
+      "native_key": "C00000083",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000083/C00000083_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 490166,
+      "source_sha256": "f265af534474ea8a0991fb0cf2b5591c3522ef126cc7fce7cd8e43e7fb12913d",
+      "original_frame_count": 81,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7151,
+      "jpeg_target_bytes": 7151,
+      "candidate_total_bytes_limit": 980332,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 84,
+      "name": "手势收回",
+      "native_key": "C00000084",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000084/C00000084_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 70243,
+      "source_sha256": "5a9b7765492824462d3bfba747a0508c38685a56cbda339593e8d093056b436c",
+      "original_frame_count": 27,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 2991,
+      "jpeg_target_bytes": 2991,
+      "candidate_total_bytes_limit": 140486,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 85,
+      "name": "橙色珠串 · 入场",
+      "native_key": "C00000085",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000085/C00000085_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 76132,
+      "source_sha256": "63c3b3970a633cb4d250eb62869b9fb930374eaf63b023e2bdb0efc44a50753f",
+      "original_frame_count": 13,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7026,
+      "jpeg_target_bytes": 7026,
+      "candidate_total_bytes_limit": 152264,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 86,
+      "name": "橙色珠串 · 持续",
+      "native_key": "C00000086",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000086/C00000086_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 828498,
+      "source_sha256": "b3584eb5367595529406db66e18526829cc88835866f65a4d9fc27a9d25b5775",
+      "original_frame_count": 118,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7163,
+      "jpeg_target_bytes": 7163,
+      "candidate_total_bytes_limit": 1656996,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 87,
+      "name": "橙色珠串 · 退场",
+      "native_key": "C00000087",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000087/C00000087_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 52806,
+      "source_sha256": "1be97dd90d252f16b2c9cd1880f2c02cbeecceea5b2c0b2d9b6d5e7f675bd060",
+      "original_frame_count": 12,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7043,
+      "jpeg_target_bytes": 7043,
+      "candidate_total_bytes_limit": 105612,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 88,
+      "name": "橙色珠串 · 入场",
+      "native_key": "C00000088",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000088/C00000088_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 76132,
+      "source_sha256": "63c3b3970a633cb4d250eb62869b9fb930374eaf63b023e2bdb0efc44a50753f",
+      "original_frame_count": 13,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7026,
+      "jpeg_target_bytes": 7026,
+      "candidate_total_bytes_limit": 152264,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 89,
+      "name": "橙色珠串与星光",
+      "native_key": "C00000089",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000089/C00000089_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 873852,
+      "source_sha256": "216ed6050d5e8292f504e5441d40ac1e8a4f1729801b42a946d6732f5e8e0ae8",
+      "original_frame_count": 118,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8031,
+      "jpeg_target_bytes": 8031,
+      "candidate_total_bytes_limit": 1747704,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 90,
+      "name": "橙色珠串 · 退场",
+      "native_key": "C00000090",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000090/C00000090_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 52806,
+      "source_sha256": "1be97dd90d252f16b2c9cd1880f2c02cbeecceea5b2c0b2d9b6d5e7f675bd060",
+      "original_frame_count": 12,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 7043,
+      "jpeg_target_bytes": 7043,
+      "candidate_total_bytes_limit": 105612,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 91,
+      "name": "金色珠串 · 入场",
+      "native_key": "C00000091",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000091/C00000091_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 86167,
+      "source_sha256": "908969fdaddaf294224157233ea89f7725bbd0daa672092e6c6ce1968ae1022b",
+      "original_frame_count": 13,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8985,
+      "jpeg_target_bytes": 8985,
+      "candidate_total_bytes_limit": 172334,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 92,
+      "name": "金色珠串 · 持续",
+      "native_key": "C00000092",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000092/C00000092_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 1091396,
+      "source_sha256": "090ee38b956826fd3d198c6ed8ae31993ee1bd606df39e06aa606c3b9bff9b97",
+      "original_frame_count": 118,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 9892,
+      "jpeg_target_bytes": 9892,
+      "candidate_total_bytes_limit": 2182792,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 93,
+      "name": "金色珠串 · 退场",
+      "native_key": "C00000093",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000093/C00000093_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 59663,
+      "source_sha256": "3331aeb9dd48c4ecf26f77bdc8a2b41cf30f5bb21731eeb48e96efb1a4c25b49",
+      "original_frame_count": 12,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 8970,
+      "jpeg_target_bytes": 8970,
+      "candidate_total_bytes_limit": 119326,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 94,
+      "name": "暗自坏笑（编号补位）",
+      "native_key": "C00000094",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000094/C00000094_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 95,
+      "name": "单挑眉毛（编号补位）",
+      "native_key": "C00000095",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000095/C00000095_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 96,
+      "name": "自信登场（编号补位）",
+      "native_key": "C00000096",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000096/C00000096_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 97,
+      "name": "气到皱眉（编号补位）",
+      "native_key": "C00000097",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000097/C00000097_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 98,
+      "name": "委屈憋泪（编号补位）",
+      "native_key": "C00000098",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000098/C00000098_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 99,
+      "name": "震惊呆住（编号补位）",
+      "native_key": "C00000099",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000099/C00000099_merged.dat",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 100,
+      "name": "主驾播报",
+      "native_key": "L00000100",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000100.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 97817,
+      "source_sha256": "7473cf7c546cd5f7425fd0bf77d187efc35a401af8ed9412f2674b15d4f50411",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 101,
+      "name": "副驾播报",
+      "native_key": "L00000101",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000101.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 98189,
+      "source_sha256": "886614beb85236ecc826ee20ff6e5c65781132448e80d9daa3875bdd99adc146",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 102,
+      "name": "疑问",
+      "native_key": "L00000102",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000102.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29611,
+      "source_sha256": "58bc097f93b2327a30e51e868f75b7f2d1936455ea83160b29781efcab112e35",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 103,
+      "name": "星星绕圈",
+      "native_key": "C00000103",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000103/C00000103_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 919085,
+      "source_sha256": "bbc83f5762eda7ed1d4906eab1066d356ea425c83297e2b1a29a95e9193ebe91",
+      "original_frame_count": 156,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 9668,
+      "jpeg_target_bytes": 9668,
+      "candidate_total_bytes_limit": 1838170,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 104,
+      "name": "共情安慰",
+      "native_key": "L00000104",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000104.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 29801,
+      "source_sha256": "e238858c970728a946ae437ca071bb13426c7a16c14b5c3de79cd64f517af9b8",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 105,
+      "name": "委屈",
+      "native_key": "L00000105",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000105.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 32088,
+      "source_sha256": "45196e41df3d6e857163c13aa4f381481847fb6ae9935a03ccd0c8a06b3e4b89",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 106,
+      "name": "眨眼送心（编号补位）",
+      "native_key": "L00000106",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000106.json",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 107,
+      "name": "高兴",
+      "native_key": "L00000107",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000107.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 92284,
+      "source_sha256": "b2413206c89425bf429427784583b7c6a6c9685c9f829fcee9500769da2730a1",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 108,
+      "name": "搜索",
+      "native_key": "L00000108",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/L00000108.json",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "source_bytes": 35106,
+      "source_sha256": "b30ef02b761b638750b018237f6fe27ada20f1ce45ea02be3e49e7f36ac0019d",
+      "status": "lottie_preview_only",
+      "reason": "This builder does not convert bitmap portraits to device Lottie"
+    },
+    {
+      "id": 109,
+      "name": "食指嘘声（编号补位）",
+      "native_key": "C00000109",
+      "source_type": 0,
+      "need_preload": 0,
+      "source_path": "local/emoji/C00000109.json",
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "device_tested": false,
+      "status": "missing_original_resource",
+      "reason": "Do not invent native resources or use earlier custom files as OEM"
+    },
+    {
+      "id": 110,
+      "name": "蓝色圆镜片",
+      "native_key": "C00000110",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000110/C00000110_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 992818,
+      "source_sha256": "eab6c2c424888aa5e49c974bc8cc418d8979b1d1f45b4312aead29fcc34e1c66",
+      "original_frame_count": 115,
+      "original_frame_dimensions": [
+        [
+          384,
+          448
+        ]
+      ],
+      "original_max_jpeg_bytes": 10537,
+      "jpeg_target_bytes": 10537,
+      "candidate_total_bytes_limit": 1985636,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 111,
+      "name": "紫色喇叭入场",
+      "native_key": "C00000111",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000111/C00000111_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 191798,
+      "source_sha256": "854581eb1d84f04e9b2169c61af6ec2261b616986abcc0566227841385e602e5",
+      "original_frame_count": 45,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 9154,
+      "jpeg_target_bytes": 9154,
+      "candidate_total_bytes_limit": 383596,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 112,
+      "name": "紫色喇叭喊话",
+      "native_key": "C00000112",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000112/C00000112_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 485747,
+      "source_sha256": "287440441218a7a8f49d48a69c6d3ecdb852ee73d824d1c811b1485054d1ea60",
+      "original_frame_count": 53,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 9432,
+      "jpeg_target_bytes": 9432,
+      "candidate_total_bytes_limit": 971494,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 113,
+      "name": "紫色喇叭退场",
+      "native_key": "C00000113",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000113/C00000113_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 70653,
+      "source_sha256": "2ee9dac08ac2a777243fbdcaae6be037e1f9648b4c95ae5ea86545ed9b68c63e",
+      "original_frame_count": 15,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 9026,
+      "jpeg_target_bytes": 9026,
+      "candidate_total_bytes_limit": 141306,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 114,
+      "name": "紫色喇叭入场",
+      "native_key": "C00000114",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000114/C00000114_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 191210,
+      "source_sha256": "1d60d8e5137b903180f1a642709524679696cfd04d807a6ce546c55e753e4c4e",
+      "original_frame_count": 45,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 9129,
+      "jpeg_target_bytes": 9129,
+      "candidate_total_bytes_limit": 382420,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 115,
+      "name": "紫色喇叭喊话",
+      "native_key": "C00000115",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000115/C00000115_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 482992,
+      "source_sha256": "75af279e6be60f8c9ace32029a990ec025072e05c4bdb2003c7144330681a944",
+      "original_frame_count": 53,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 9450,
+      "jpeg_target_bytes": 9450,
+      "candidate_total_bytes_limit": 965984,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": 116,
+      "name": "紫色喇叭退场",
+      "native_key": "C00000116",
+      "source_type": 1,
+      "need_preload": 0,
+      "source_path": "local/emoji/jpg_merge/C00000116/C00000116_merged.dat",
+      "source_exists": true,
+      "eligible_offline_dat_candidate": true,
+      "device_tested": false,
+      "source_bytes": 70377,
+      "source_sha256": "a6a61b6240d55866dcd470be1e76caa95e64dbcb27bd5f6da57562d34d4668ec",
+      "original_frame_count": 15,
+      "original_frame_dimensions": [
+        [
+          434,
+          500
+        ]
+      ],
+      "original_max_jpeg_bytes": 8963,
+      "jpeg_target_bytes": 8963,
+      "candidate_total_bytes_limit": 140754,
+      "status": "eligible_not_built",
+      "reason": "Ordinary existing DAT slot; offline structural candidate only"
+    },
+    {
+      "id": "shush",
+      "name": "梁圣 · 食指嘘声",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Custom showcase action has no separately allocated OEM slot"
+    },
+    {
+      "id": "eyebrow",
+      "name": "梁圣 · 单挑眉毛",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Custom showcase action has no separately allocated OEM slot"
+    },
+    {
+      "id": "sly",
+      "name": "梁圣 · 猥琐坏笑",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Custom showcase action has no separately allocated OEM slot"
+    }
+  ]
+}

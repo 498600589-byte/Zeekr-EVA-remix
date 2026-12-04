@@ -4,6 +4,14 @@
 
 机甲和奶龙是给车里亲子时光准备的。等人、休息时，爸妈可以和孩子一起学 EVA 做表情，猜它接下来会偷瞄、憋笑，还是被自己转晕。
 
+### 梁圣 · 全表情与开机待机
+
+<img src="docs/nailoong/liang-sheng/signature-preview.gif" width="600" alt="梁圣食指抵唇说嘘、单边挑眉与侧眼坏笑的动态预览">
+
+**139 项 60 FPS 动态预览。** 116 个登记编号、食指嘘声／单挑眉／歪嘴坏笑，以及 10 个分类各自的开机和循环待机。动作配有随场景变化的星光、音浪、节拍等氛围效果。EVA 实机待验证。
+
+[看完整动态表情库](https://498600589-byte.github.io/Zeekr-EVA-remix/liang-sheng/) · [各分类的开机与待机](https://498600589-byte.github.io/Zeekr-EVA-remix/liang-sheng/#screen-states) · [下载预览素材 ZIP](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/liang-sheng-v1.0/eva-liang-sheng-v1.0-preview.zip) · [更新说明](docs/liang-sheng.md)
+
 ### 蓝色小精灵
 
 | 60 帧动效预览 | EVA 试装包 |
