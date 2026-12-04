@@ -22,12 +22,12 @@
     "protected_preload_resource": 4,
     "eligible_not_built": 58,
     "missing_original_resource": 9,
-    "custom_preview_only": 3,
+    "custom_preview_only": 23,
     "mapped_oem_entries": 116,
     "dat_type_entries": 70,
     "lottie_type_entries": 46,
     "existing_dat_files": 64,
-    "expected_catalog_entries": 119,
+    "expected_catalog_entries": 139,
     "eligible_candidate_source_total_bytes": 25800683
   },
   "entries": [
@@ -2401,7 +2401,7 @@
       "eligible_offline_dat_candidate": false,
       "status": "custom_preview_only",
       "device_tested": false,
-      "reason": "Custom showcase action has no separately allocated OEM slot"
+      "reason": "Signature action has no allocated OEM slot"
     },
     {
       "id": "eyebrow",
@@ -2411,7 +2411,7 @@
       "eligible_offline_dat_candidate": false,
       "status": "custom_preview_only",
       "device_tested": false,
-      "reason": "Custom showcase action has no separately allocated OEM slot"
+      "reason": "Signature action has no allocated OEM slot"
     },
     {
       "id": "sly",
@@ -2421,7 +2421,207 @@
       "eligible_offline_dat_candidate": false,
       "status": "custom_preview_only",
       "device_tested": false,
-      "reason": "Custom showcase action has no separately allocated OEM slot"
+      "reason": "Signature action has no allocated OEM slot"
+    },
+    {
+      "id": "mood-startup",
+      "name": "日常情绪 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "mood-idle",
+      "name": "日常情绪 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "gesture-startup",
+      "name": "眼神与手势 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "gesture-idle",
+      "name": "眼神与手势 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "voice-startup",
+      "name": "迎宾与对话 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "voice-idle",
+      "name": "迎宾与对话 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "music-startup",
+      "name": "音乐与玩乐 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "music-idle",
+      "name": "音乐与玩乐 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "comfort-startup",
+      "name": "车内设置与充电 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "comfort-idle",
+      "name": "车内设置与充电 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "drive-startup",
+      "name": "驾驶与提醒 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "drive-idle",
+      "name": "驾驶与提醒 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "holiday-startup",
+      "name": "节日与问候 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "holiday-idle",
+      "name": "节日与问候 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "effects-startup",
+      "name": "创意特效 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "effects-idle",
+      "name": "创意特效 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "unknown-startup",
+      "name": "待确认编号 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "unknown-idle",
+      "name": "待确认编号 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "signature-startup",
+      "name": "梁圣招牌 · 开机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
+    },
+    {
+      "id": "signature-idle",
+      "name": "梁圣招牌 · 待机动画",
+      "native_key": null,
+      "source_exists": false,
+      "eligible_offline_dat_candidate": false,
+      "status": "custom_preview_only",
+      "device_tested": false,
+      "reason": "Category startup or standby animation is an independent video preview"
     }
   ]
 }

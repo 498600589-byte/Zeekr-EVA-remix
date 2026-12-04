@@ -158,7 +158,8 @@ def audit() -> dict:
                 "native_key": None, "source_exists": False,
                 "eligible_offline_dat_candidate": False,
                 "status": "custom_preview_only", "device_tested": False,
-                "reason": "Custom showcase action has no separately allocated OEM slot",
+                "reason": ("Category startup or standby animation is an independent video preview"
+                           if entry.get("screen_state") else "Signature action has no allocated OEM slot"),
             })
     summary = dict(Counter(record["status"] for record in records))
     summary.update(
