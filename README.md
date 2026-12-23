@@ -4,6 +4,16 @@
 
 机甲和奶龙是给车里亲子时光准备的。等人、休息时，爸妈可以和孩子一起学 EVA 做表情，猜它接下来会偷瞄、憋笑，还是被自己转晕。
 
+### 夜巡 · 蝙蝠侠灵感表情包
+
+[![主驾迎宾、副驾迎宾、拜拜、害羞、指星与抱心的动态预览](docs/nailoong/night/hands.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26)
+
+蝠群聚成金色徽记，散开后，EVA 睁开眼睛。主驾迎宾慢慢挥两下，副驾迎宾换边眨眼，告别时再加快节奏。**116 项主表情，13 项兼容资源，其中 43 项重新设计了手势。**
+
+[看开机登场](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26) · [只看 43 项手势](https://498600589-byte.github.io/Zeekr-EVA-remix/night/?hands=1#12) · [下载夜巡 v1.0](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip) · [安装和还原](docs/night.md)
+
+车友制作的非官方作品，灵感来自 27 款极氪 001 DC 联名款。适配 EVA 资源版本 0.0.14，已完成离线验证，尚未实机试装。
+
 ### 梁圣 · 全表情与开机待机
 
 <img src="docs/nailoong/liang-sheng/signature-preview.gif" width="600" alt="梁圣食指抵唇说嘘、单边挑眉与侧眼坏笑的动态预览">

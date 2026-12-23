@@ -4,3 +4,5 @@ styles/**/*.json -text
 *.png binary
 *.mp4 binary
 *.gif binary
+docs/nailoong/night/pack/** -text
+docs/nailoong/night/posters/*.webp binary

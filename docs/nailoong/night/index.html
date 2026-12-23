@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1013">
+<title>夜巡 · EVA 表情库</title>
+<style>
+:root{color-scheme:dark;--gold:#ffcf58;--text:#f7f5ef;--muted:#a3a7b3;--line:#30323a;--panel:#1b1d23;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#0f1013;color:var(--text);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;accent-color:var(--gold)}
+button,a,input,select{font:inherit;color:inherit}
+button,select,a,label{cursor:pointer;-webkit-tap-highlight-color:transparent}
+input,select,button{min-width:0}
+button{background:none;border:0;padding:0}
+button:disabled,input:disabled,select:disabled{opacity:.42;cursor:default}
+a{text-decoration:none}
+svg{display:block;flex-shrink:0;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1430px;margin:0 auto;padding:0 clamp(16px,4vw,65px)}
+header{border-bottom:1px solid var(--line)}
+header .wrap,nav,.brand,.download,.row,.meta,.filters,.modes,.identity,.control,.options,.library-title{display:flex;align-items:center}
+header .wrap,.identity,.library-title{justify-content:space-between}
+header .wrap{height:72px}
+.brand{gap:12px;font-weight:800;font-size:16px;letter-spacing:.12em}
+.brand svg{width:35px;height:29px;color:var(--gold);fill:currentColor;stroke:none}
+nav{gap:25px;color:#c3c6ce;font-size:14px}
+.download{padding:9px 16px;gap:8px;background:var(--gold);color:#1c1609;border-radius:8px;font-weight:650}
+main.wrap{display:grid;grid-template-columns:minmax(318px, .82fr) minmax(0,1.31fr);gap:clamp(24px,4vw,64px);padding-block:32px 46px;align-items:start}
+.player{position:sticky;top:16px;min-width:0}
+.identity{margin:0 0 17px;gap:8px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(22px,2.25vw,31px);letter-spacing:.02em;line-height:1.2}
+.identity small,.meta,.count,.serial,output{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.identity small{display:block;letter-spacing:.13em;color:var(--gold);font-size:12px;margin-bottom:7px;font-weight:600}
+.replay{display:flex;align-items:center;gap:5px;padding:7px 11px;border-radius:8px;border:1px solid #67583a;color:var(--gold);font-size:13px;flex-shrink:0}
+.replay[aria-pressed="true"]{background:#362b12}
+.screen{margin:auto;border:1px solid #525259;border-radius:7% / 8.16%;padding:6px;position:relative;background:linear-gradient(152deg,#565861,#17181d 38%,#17181d 75%,#373944);box-shadow:0 18px 36px -22px #000b;max-width:min(100%,56vh)}
+canvas{display:block;width:100%;aspect-ratio:7/6;border-radius:6% / 7%;background:#020203}
+#status{position:absolute;bottom:10%;left:7%;right:7%;border-radius:7px;text-align:center;color:#ffe19a;font-size:13px;padding:6px;background:#111319ee}
+.controls{width:100%;margin-top:16px}
+.control{gap:9px}
+.control button{display:grid;place-items:center;height:32px;width:29px;flex:none;border-radius:50%;color:#d6d9dd}
+.control #toggle{background:var(--gold);color:#151619;width:38px;height:38px}
+.control svg{fill:currentColor;stroke-width:1.4}
+input[type=range]{margin:0;flex:1;width:100%;height:4px;cursor:pointer}
+output{color:#c7cad1;white-space:nowrap;font-size:12px}
+.meta{margin:18px 0 8px;font-size:12px;color:var(--muted);gap:9px;flex-wrap:wrap}
+.meta span+span{padding-left:9px;border-left:1px solid #43454e;line-height:1.1}
+#detail{font-size:15px;line-height:1.65;min-height:1.65em}
+.options{margin-top:17px;gap:18px;padding-top:15px;border-top:1px solid var(--line);font-size:14px;flex-wrap:wrap}
+.options label{display:flex;align-items:center;gap:7px}
+.options input{cursor:pointer;margin:0;width:15px;height:15px}
+.help{font-size:12px;color:var(--muted);margin-top:8px}
+.library-title{gap:10px;margin:0 0 16px}
+h2{font-size:23px;letter-spacing:.015em}
+.count{font-size:13px;color:var(--muted);white-space:nowrap}
+.filters{gap:9px}
+.search,select{border:1px solid #383b44;color:inherit;background:var(--panel);border-radius:8px;font-size:14px;min-width:0;height:41px}
+.search{display:flex;align-items:center;flex:1;gap:8px;padding:0 12px;color:var(--muted);cursor:text}
+.search input{background:none;color:var(--text);border:none;width:100%;height:100%;padding:0}
+.search input::placeholder{color:#999eac}
+.search:focus-within{outline:1px solid var(--gold)}
+.search input:focus-visible{outline:0}
+select{padding:0 10px;max-width:43%;text-overflow:ellipsis}
+.modes{gap:23px;border-bottom:1px solid var(--line);margin:6px 0 16px}
+.modes button{display:flex;align-items:center;gap:6px;border-bottom:2px solid transparent;padding:12px 0;font-size:14px;color:#babcc6;white-space:nowrap}
+.modes button[aria-pressed="true"]{color:var(--gold);border-color:currentColor;font-weight:650}
+.modes b{font:12px var(--mono)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:19px 12px}
+.card{min-width:0;text-align:left;border-radius:12px}
+.poster{position:relative;display:block;aspect-ratio:7/6;width:100%;background:#040407;overflow:hidden;border-radius:12px;border:1px solid #2b2e36}
+.poster img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.card[aria-current="true"] .poster{border-color:var(--gold);outline:1px solid var(--gold)}
+.card[aria-current="true"] .label{color:var(--gold)}
+.card[aria-current="true"] .poster::after{content:"";position:absolute;right:9px;bottom:9px;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #0007}
+.row{gap:7px;margin:8px 1px 0;line-height:1.3}
+.serial{color:var(--muted);font-size:11px;flex-shrink:0}
+.label{font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.empty{padding:44px 20px;text-align:center;color:var(--muted)}
+.empty button{display:block;margin:12px auto;color:var(--gold)}
+@media(hover:hover){
+ .card:hover .poster{border-color:#aaa081}
+ .card:hover .label,nav a:first-child:hover,.control button:hover{color:var(--gold)}
+ .download:hover,.control #toggle:hover{background:#ffde87}
+ .replay:hover{border-color:var(--gold)}
+}
+@media(max-width:1030px){
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .modes{gap:16px}
+}
+@media(max-width:800px){
+ header .wrap{height:57px}
+ nav{gap:15px;font-size:13px}.download{padding:7px 11px}
+ main.wrap{display:block;padding-block:19px 36px}
+ .player{position:static;display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.14fr);column-gap:18px;align-items:center;margin-bottom:22px}
+ .screen{width:100%;grid-column:1;grid-row:1/3;padding:4px}
+ .identity,.controls{grid-column:2;margin:0;min-width:0}
+ .identity{align-self:end}.controls{align-self:start;margin-top:13px}
+ .identity small{font-size:10px;margin-bottom:5px}
+ .replay{padding:5px 7px;font-size:12px}
+ .replay svg{width:15px}
+ h1{font-size:20px}
+ .control{gap:4px}.control button{width:25px}.control #toggle{width:32px;height:32px}
+ output{font-size:11px}
+ .meta{font-size:11px;margin:10px 0 5px;gap:6px}
+ .meta span+span{padding-left:6px}
+ #detail{font-size:13px}
+ .options{margin-top:11px;padding-top:9px;font-size:13px;gap:13px}
+ .help{font-size:11px;margin-top:5px}
+ .library{border-top:1px solid var(--line);padding-top:15px}
+ .library-title{margin-bottom:10px}h2{font-size:19px}
+ .modes{margin:3px 0 12px;gap:20px}.modes button{padding:9px 0}
+ #grid{grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:16px 10px}
+}
+@media(max-width:500px){
+ .brand{gap:6px;letter-spacing:.07em;font-size:13px}.brand svg{width:24px}
+ header .wrap{height:50px}.download{padding:6px 9px;font-size:12px;gap:5px}.download svg{width:15px}
+ nav{gap:12px;font-size:12px}
+ .player{display:block;margin-bottom:17px}
+ main.wrap{padding-top:13px}
+ .identity{margin-bottom:10px}.identity small{margin-bottom:3px}
+ .screen{width:min(100%,39vh)}
+ .controls{margin-top:9px}
+ .control{gap:7px}.meta{margin:9px 0 5px}
+ .options{border:none;padding-top:0;margin-top:9px;font-size:13px;gap:20px}
+ .library-title h2{font-size:18px}
+ .modes{gap:18px}.modes button{font-size:13px;gap:4px}
+ .search,select{font-size:13px;height:38px}
+ .search{padding:0 8px;gap:5px}.search svg{width:16px}
+ select{padding:0 5px;max-width:44%}
+ .row{display:block;margin-top:5px}.serial{display:block;font-size:10px}.label{display:block;font-size:12px;margin-top:2px}
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}
+}
+@media(max-width:410px){.modes{gap:0;justify-content:space-between}.modes b{font-size:11px}}
+@media(max-width:360px){.wrap{padding-inline:11px}.download svg{display:none}nav{gap:9px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M0 4 16 10 20 18 24 10 40 4 33 16 20 24 7 16Z"/><path d="M15 2 20 5 25 2 20 12Z"/></svg>EVA REMIX</div>
+  <nav><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/night.md">安装说明</a><a class="download" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载全套</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="player" aria-label="表情预览">
+    <div class="identity">
+      <div><small id="id">EVA</small><h1 id="title">夜巡</h1></div>
+      <button id="entry" class="replay" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-2 7-7 3 7 2 2 8 2-8 7-2-7-3ZM4 3v4M2 5h4"/></svg>登场</button>
+    </div>
+    <div class="screen"><canvas id="face" width="448" height="384" aria-label="EVA 表情动画"></canvas><p role="status" id="status" hidden></p></div>
+    <div class="controls">
+      <div class="control">
+        <button id="prev" aria-label="上一项" title="上一项" disabled><svg viewBox="0 0 24 24"><path d="M6 4v16M19 5 8 12l11 7Z"/></svg></button>
+        <button id="toggle" aria-label="播放" disabled><svg viewBox="0 0 24 24"><path id="playIcon" d="M7 5 19 12 7 19Z"/></svg></button>
+        <button id="next" aria-label="下一项" title="下一项" disabled><svg viewBox="0 0 24 24"><path d="M18 4v16M5 5l11 7-11 7Z"/></svg></button>
+        <input type="range" id="progress" min="0" max="1000" value="0" aria-label="动画进度" disabled>
+        <output id="time" for="progress" aria-live="off">0.00 / 0.00</output>
+      </div>
+      <div class="meta"><span id="group"></span><span id="format"></span><span id="frames"></span></div>
+      <p id="detail"></p>
+      <div class="options">
+        <label><input id="follow" type="checkbox">连播下一项</label>
+        <label><input id="automatic" type="checkbox" checked>每三轮变身</label>
+      </div>
+      <p class="help">周期变身仅在预览时播放，开机动画自带登场。</p>
+    </div>
+  </section>
+  <section class="library" aria-label="全部动作">
+    <div class="library-title"><h2>夜巡表情库</h2><span id="count" class="count" aria-live="polite"></span></div>
+    <div class="filters">
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="query" type="search" placeholder="搜表情、编号或名称" aria-label="搜索表情"></label>
+      <select id="category" aria-label="表情分类"><option value="">所有分类</option></select>
+    </div>
+    <div class="modes" role="group" aria-label="资源范围">
+      <button data-scope="all" aria-pressed="true">全部 <b></b></button>
+      <button data-scope="main" aria-pressed="false">主表情 <b></b></button>
+      <button data-scope="hands" aria-pressed="false">手势 <b></b></button>
+      <button data-scope="extras" aria-pressed="false">兼容资源 <b></b></button>
+    </div>
+    <div id="grid"></div>
+    <div id="empty" class="empty" hidden>没有符合条件的表情<button id="reset">清空筛选</button></div>
+  </section>
+</main>
+<script src="lottie.min.js"></script>
+<script src="bat-effects.js"></script>
+<script src="entrance.js"></script>
+<script src="full-runtime.js"></script>
+<script src="catalog-full.js?v=hands-2"></script>
+<script src="gallery.js?v=hands-2"></script>
+</body>
+</html>
