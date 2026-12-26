@@ -4,6 +4,16 @@
 
 机甲和奶龙是给车里亲子时光准备的。等人、休息时，爸妈可以和孩子一起学 EVA 做表情，猜它接下来会偷瞄、憋笑，还是被自己转晕。
 
+### 鬼牌戏法 · 小丑登场
+
+[<img src="docs/nailoong/jester/entrance.gif" width="336" alt="鬼牌展开，EVA 挑眉坏笑，再眨眨眼">](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/)
+
+一张鬼牌从眼前划过，EVA 少了一只眼。再看牌面，它正冲你眨眼。
+
+[看 5 秒登场和六幕表情](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/) · [看六幕同屏](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/six.mp4) · [预览说明 / Preview notes](docs/nailoong/jester/README.md)
+
+本次发布为网页动效预览，可切换新旧眼妆。暂未提供设备安装包，尚未实机验证。
+
 ### 夜巡 · 蝙蝠侠灵感表情包
 
 [![主驾迎宾、副驾迎宾、拜拜、害羞、指星与抱心的动态预览](docs/nailoong/night/hands.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26)
