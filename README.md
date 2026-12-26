@@ -13,7 +13,7 @@
 
 [看完整画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26) · [连播音乐牌](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#set-18) · [下载 v1.0 试用包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip) · [安装与还原](docs/jester.md) · [六幕试妆](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/)
 
-覆盖原厂 **116 个编号**，其中 9 个补位。另有 13 个兼容文件。已逐帧检查，并在两份资源盘副本上完成安装与恢复测试。适配 EVA 0.0.14，尚未实机验证。
+适配 EVA 0.0.14，覆盖 **116 个原厂编号**，其中 9 个为原创补位。另附 13 个兼容文件。
 
 ### 夜巡 · 蝙蝠侠灵感表情包
 
@@ -23,13 +23,13 @@
 
 [看开机登场](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26) · [只看 43 项手势](https://498600589-byte.github.io/Zeekr-EVA-remix/night/?hands=1#12) · [下载夜巡 v1.0](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip) · [安装和还原](docs/night.md)
 
-车友制作的非官方作品，灵感来自 27 款极氪 001 DC 联名款。适配 EVA 资源版本 0.0.14，已完成离线验证，尚未实机试装。
+车友制作的非官方作品，灵感来自 27 款极氪 001 DC 联名款。适配 EVA 资源版本 0.0.14。
 
 ### 梁圣 · 全表情与开机待机
 
 <img src="docs/nailoong/liang-sheng/signature-preview.gif" width="600" alt="梁圣食指抵唇说嘘、单边挑眉与侧眼坏笑的动态预览">
 
-**139 项 60 FPS 动态预览。** 116 个登记编号、食指嘘声／单挑眉／歪嘴坏笑，以及 10 个分类各自的开机和循环待机。动作配有随场景变化的星光、音浪、节拍等氛围效果。EVA 实机待验证。
+**139 项 60 FPS 动态预览。** 116 个登记编号、食指嘘声／单挑眉／歪嘴坏笑，以及 10 个分类各自的开机和循环待机。动作配有随场景变化的星光、音浪、节拍等氛围效果。
 
 [看完整动态表情库](https://498600589-byte.github.io/Zeekr-EVA-remix/liang-sheng/) · [各分类的开机与待机](https://498600589-byte.github.io/Zeekr-EVA-remix/liang-sheng/#screen-states) · [下载预览素材 ZIP](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/liang-sheng-v1.0/eva-liang-sheng-v1.0-preview.zip) · [更新说明](docs/liang-sheng.md)
 

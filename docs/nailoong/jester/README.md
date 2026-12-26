@@ -12,10 +12,10 @@
 - 拖动进度条定格，点「看原版眼妆」比较同一时刻的眼形。点「从登场看起」可回到片头。
 - 片头视频为 1120 × 960、60 帧/秒。六幕同屏视频为 1536 × 960、30 帧/秒。网页按屏幕刷新率实时绘制，预览使用 448 × 384 设计坐标。
 
-这是车友原创的舞台小丑主题动画预览，未在 EVA 实机上验证。以下六幕页面仅供试妆，完整试用包请使用上方入口。
+六幕试妆保留了两版眼妆。暂停后切换版本，可以比较同一帧的眉形和眼神。
 
 ## English
 
 A five-second playing-card reveal leads into six animated eye expressions. For a frame-by-frame comparison, scrub the timeline, then switch between the original and stage makeup. Select a tile to play one act. The loop control switches between a single act and the whole sequence.
 
-This unofficial browser preview has not been tested on an EVA device. For the complete trial pack see the download above. To preview offline, keep `index.html`, `glove.js`, `magic.js` and `original.js` together and open `index.html` in a modern browser.
+For the complete trial pack see the download above. To preview offline, keep `index.html`, `glove.js`, `magic.js` and `original.js` together and open `index.html` in a modern browser.

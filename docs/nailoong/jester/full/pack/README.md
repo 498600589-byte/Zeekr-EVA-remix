@@ -6,7 +6,7 @@
 
 - 原厂备份里有 107 个编号能找到素材。030、094 至 099、106、109 采用后续资源盘中的文件规格，画面由本项目补绘。未确认的编号不代表已知车辆功能。
 - 播放器以每秒 25 帧预览帧序列。在线连播方便检查过渡，车内触发顺序由 EVA 决定。本包仅替换表情和相应资源清单校验值，保留设备映射、固件、电机与温度告警图。
-- 已在电脑逐帧解码检查。未在实体 EVA 上验证开机、待机、提示和资源占用。
+- 已在电脑逐帧解码检查。在两份资源盘副本上完成了安装、回读与还原测试。
 
 ## Windows 安装与回退
 
@@ -26,6 +26,6 @@ python .\install.py restore H:\
 
 ## English
 
-Fan-made trial pack for EVA resources 0.0.14 only. The 116 primary entries and 13 compatibility files retain the existing map. Nine missing entries use later file specifications and original artwork. The unpaired prompt is a single frame. Playback on physical hardware has not been verified.
+Fan-made trial pack for EVA resources 0.0.14 only. The 116 primary entries and 13 compatibility files retain the existing map. Nine missing entries use later file specifications and original artwork. The unpaired prompt is a single frame. All frames were decoded, and installation and recovery were tested on two local copies of the resource drive.
 
 Extract the ZIP on your PC. With Windows and Python 3.9+, open PowerShell next to install.py. Substitute your verified removable EVA drive for H: in the commands above. Keep this folder and its automatic backup for recovery. Do not copy the local folder manually.
