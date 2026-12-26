@@ -6,3 +6,6 @@ styles/**/*.json -text
 *.gif binary
 docs/nailoong/night/pack/** -text
 docs/nailoong/night/posters/*.webp binary
+docs/nailoong/jester/full/pack/local/** -text
+docs/nailoong/jester/full/posters/*.webp binary
+docs/nailoong/jester/full/pack/pack.json -text

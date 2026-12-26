@@ -4,15 +4,16 @@
 
 机甲和奶龙是给车里亲子时光准备的。等人、休息时，爸妈可以和孩子一起学 EVA 做表情，猜它接下来会偷瞄、憋笑，还是被自己转晕。
 
-### 鬼牌戏法 · 小丑登场
+### 鬼牌戏法 · 116 个表情
 
-[<img src="docs/nailoong/jester/entrance.gif" width="336" alt="鬼牌展开，EVA 挑眉坏笑，再眨眨眼">](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/)
+鬼牌翻过来，听歌亮出跳动的耳机，吹萨克斯时按键依次亮起。曲终，纸牌转身收回。
 
-一张鬼牌从眼前划过，EVA 少了一只眼。再看牌面，它正冲你眨眼。
+[![耳机、萨克斯和打鼓的翻牌动图](docs/nailoong/jester/full/music.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#set-58)
+[![开机登场、礼帽迎宾和充电翻牌](docs/nailoong/jester/full/stage.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26)
 
-[看 5 秒登场和六幕表情](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/) · [看六幕同屏](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/six.mp4) · [预览说明 / Preview notes](docs/nailoong/jester/README.md)
+[看完整画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26) · [连播音乐牌](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#set-18) · [下载 v1.0 试用包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip) · [安装与还原](docs/jester.md) · [六幕试妆](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/)
 
-本次发布为网页动效预览，可切换新旧眼妆。暂未提供设备安装包，尚未实机验证。
+覆盖原厂 **116 个编号**，其中 9 个补位。另有 13 个兼容文件。已逐帧检查，并在两份资源盘副本上完成安装与恢复测试。适配 EVA 0.0.14，尚未实机验证。
 
 ### 夜巡 · 蝙蝠侠灵感表情包
 

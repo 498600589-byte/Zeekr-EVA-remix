@@ -1,0 +1,9 @@
+pack/
+posters/
+*.log
+*.png
+*.jpg
+*.gif
+*-labels.json
+catalog-full.js
+validation.json
