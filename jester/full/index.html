@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鬼牌戏法 · EVA 116 个表情</title>
+<meta name="description" content="翻开状态牌，看极氪 EVA 打鼓、听歌和吹萨克斯。完整收录 116 个编号与 13 个兼容文件，可按场景连播。">
+<link rel="stylesheet" href="theater.css">
+<script defer src="lottie.min.js"></script><script defer src="catalog-full.js"></script><script defer src="decoder.js"></script><script defer src="theater.js"></script>
+</head>
+<body>
+<header>
+ <a class="word" href="../../#jester">‹　EVA REMIX</a>
+ <nav><a href="../">六幕试妆</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/jester.md">安装与还原</a><a class="dl" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip">下载试用包 ↗</a></nav>
+</header>
+<main>
+ <section id="stage">
+  <div class="head"><div><small>THE MAGIC DECK　/　01</small><h1>鬼牌戏法</h1></div><div class="emblem" aria-hidden="true"><i>♦</i><i>♠</i></div></div>
+  <div class="monitor">
+   <div class="view">
+    <canvas tabindex="0" role="button" title="点击暂停或播放" aria-label="点击暂停或播放" id="face" width="448" height="384"></canvas>
+    <img alt="" id="hold" hidden><span role="status" hidden id="status"></span>
+   </div>
+   <div class="caption"><em id="serial">026</em><h2 id="label">开机</h2><span id="duration"></span></div>
+   <div class="bar"><button id="play">暂停</button><input aria-label="播放进度" type="range" min="0" max="1000" value="0" id="progress"><button id="next">下一张</button></div>
+  </div>
+  <p id="desc"></p><p id="info"></p>
+ </section>
+ <section class="deck">
+  <div class="shortcuts" aria-label="整段连播"><strong>整段连播</strong><div id="chains"></div></div>
+  <div class="tools">
+   <div id="scopes"><button data-scope="main" aria-pressed="true">主表情 116</button><button data-scope="extra" aria-pressed="false">兼容 13</button></div>
+   <select id="kind" aria-label="场景分类"></select><input type="search" id="q" placeholder="名称或编号" aria-label="查找表情">
+  </div>
+  <div class="catalog-heading"><span id="count"></span><a href="https://github.com/498600589-byte/Zeekr-EVA-remix">GitHub ↗</a></div>
+  <div id="list"></div>
+ </section>
+</main>
+<footer>车友原创作品　·　EVA 0.0.14　·　按包内文件播放，实机效果待验证。9 个原厂缺素材的编号标有「补位」。</footer>
+</body></html>
