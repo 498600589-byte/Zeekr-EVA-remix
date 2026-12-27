@@ -1,0 +1,598 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EVA Remix 3.0 · 30 组表情对比</title>
+<meta name="theme-color" content="#0a1019"><meta name="description" content="大眼猫、机甲电光、重装、救援与焰心的 30 组新旧动作。同时播放、慢放或逐帧查看。">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--gold:#ffd890;--muted:#a6b2c4;--border:#2a3341}
+body{background:#0a1019;color:#f6f8fc;font:15px/1.5 "Microsoft YaHei UI","PingFang SC",sans-serif;margin:0}
+main{width:min(1210px,94vw);margin:0 auto 24px}header,.row,nav,.controls,.mark,.tag,.caps{display:flex;align-items:center}
+header{padding:24px 0 18px;justify-content:space-between;font-size:13px;color:#8e9caf}
+.mark{font:900 20px/1 Arial,sans-serif;letter-spacing:.25px;gap:8px;color:#fff}
+.mark i{height:20px;width:9px;display:block;background:var(--gold);border-radius:10px}.mark em{font:inherit;font-size:14px;color:var(--gold)}
+button,a{cursor:pointer;color:inherit;background:none;border:0;font:inherit;text-decoration:none;transition:background .18s,color .18s,border-color .18s}
+button{padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ffe6ba;outline-offset:2px}
+nav{gap:6px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:2px 0 23px}
+nav button,.controls button,.row button,.caps{display:flex;align-items:center;justify-content:center}
+nav button{gap:10px;min-width:0;background:#121c2a;border:1px solid #1a2636;border-radius:13px;color:#b9c4d5;font-size:15px;font-weight:650;padding:9px 0}
+nav button img{width:43px;height:auto;aspect-ratio:1;border-radius:12px}
+button:hover,nav button:hover{background-color:#213144;color:white}
+nav button[aria-pressed=true]{background:#33291d;border-color:#ad864f;color:#ffe0a6}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px}
+.viewer{min-width:0}.row{justify-content:space-between;gap:12px;margin:3px 0 14px}h1,h2{margin:0}h1{font-size:26px;letter-spacing:.5px}h1 span{font-size:16px;color:var(--muted);font-weight:500;margin-right:13px}
+.row b,.num,time,.rate,footer{font:500 13px/1.4 Consolas,monospace;font-variant-numeric:tabular-nums;color:var(--muted)}
+.screens{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{margin:0;position:relative;background:#000;border:1px solid var(--border);border-radius:22px;overflow:hidden}
+figcaption{display:flex;justify-content:space-between;color:#d5dbe6;align-items:center;margin:16px 20px 0;font-size:14px;font-weight:bold}
+figure+figure{border-color:#9f8155}figure+figure figcaption,figure+figure .rate{color:var(--gold)}
+video{display:block;object-fit:contain;background:#000;width:100%;height:auto;aspect-ratio:1;max-height:51vh;cursor:pointer}
+.controls{gap:10px;margin-top:12px;min-height:46px}
+.controls button,.controls a{min-height:36px;padding:6px 10px;color:#becada;border-radius:8px;font-size:13px;flex-shrink:0;font-weight:650}
+.controls button#toggle{color:#241a0f;background:var(--gold);width:38px;border-radius:50%;height:38px}
+.controls button[aria-pressed=true]{color:var(--gold);background:#33291d}
+svg{height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round}
+svg path.solid{fill:currentColor;stroke:none}
+#progress{min-width:45px;flex:1;height:5px;cursor:pointer;accent-color:var(--gold);margin:0 3px}
+#caption{font-size:15px;color:#c6d1e0;margin:11px 0;line-height:1.75}
+#actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+#actions button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #253242;border-radius:16px;overflow:hidden;color:#b7c3d5;background:#000}
+#actions button:hover{border-color:#8294a4}
+#actions button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#actions button[aria-pressed=true]:after{content:'';position:absolute;top:10px;right:10px;width:7px;height:7px;border-radius:8px;background:var(--gold)}
+#actions img{width:89%;height:min(14vh,118px);object-fit:contain}
+#actions small{display:block;padding:6px 1px 9px;font-size:14px}
+aside h2{font-size:17px;line-height:39px}
+.caps{font-size:13px;color:var(--muted);gap:5px}.caps svg{width:15px}
+footer{border-top:1px solid var(--border);padding-top:14px;margin-top:11px;display:flex;justify-content:space-between;font:13px/1.5 "Microsoft YaHei UI",sans-serif;color:#8b9aad}
+footer a{color:var(--gold)}.sep{opacity:.4;margin:0 6px}
+#error{color:#ffc465}
+@media(max-width:1090px){.grid{grid-template-columns:1fr 236px;gap:16px}.controls{gap:3px}nav button{font-size:14px;gap:7px}}
+@media(max-width:930px){main{max-width:810px}.grid{display:block}nav{gap:6px;margin-bottom:15px}nav button{padding:5px}nav button img{width:32px}#actions{grid-template-columns:repeat(6,1fr)}#actions img{height:auto}header{padding:15px 0}aside .row{margin-bottom:7px}footer{margin-top:18px}.screens{gap:9px}}
+@media(max-width:620px){main{width:94vw}.mark{font-size:16px;gap:5px}.mark i{height:17px;width:7px}header{font-size:11px}h1{font-size:21px}h1 span{font-size:14px;margin-right:9px}nav{gap:4px}nav button{flex-direction:column;font-size:12px;gap:3px;padding:5px 0;border-radius:9px}nav button img{width:32px;border-radius:7px}nav .prefix{display:none}figure{border-radius:13px}figcaption{margin:10px 11px 0;font-size:12px}.rate{font-size:11px}.controls{flex-wrap:wrap;justify-content:space-between;margin-top:5px}#progress{order:-1;flex:0 0 98%;margin:14px auto 8px}.controls button{padding:4px 6px}#actions{grid-template-columns:repeat(3,1fr);gap:7px}#actions img{height:72px}#caption{min-height:44px;font-size:13px;margin:7px 0 0}footer{font-size:12px}.desktop{display:none}time{font-size:11px}#actions small{font-size:12px;padding:3px 0 6px}}
+.edition{color:var(--gold);text-decoration:none;font-weight:600}.edition:hover{text-decoration:underline}@media(max-width:620px){.partLabel{display:none}}
+body{min-height:100vh;background:radial-gradient(ellipse at 15% -40%,#1c2b43 0%,transparent 61%),#0a1019}
+.mark{white-space:nowrap}.mark em{font-size:.82em}
+nav button img,#actions img{background:#000}
+#actions button:hover{color:#fff;border-color:#caac78}
+#actions img{aspect-ratio:1}
+aside .row button{padding:8px 4px}
+.screens{grid-template-columns:repeat(2,minmax(0,1fr))}
+#before,.rate{font-size:12px}
+#error:empty{display:none}#error{font-size:14px;padding-top:10px}
+time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.controls{user-select:none}
+.controls input{padding:8px 0}
+.controls svg{flex-shrink:0}
+.controls button[aria-pressed=true]{color:var(--gold)}
+.download{white-space:nowrap}
+@media (max-width:620px){
+  header{font-size:13px}.mark{font-size:15px}
+  #before,.rate{font-size:10px}.controls button:not(#toggle){min-width:31px;min-height:36px}
+  h1{line-height:1.25}.row{margin-bottom:11px}.controls{margin-top:6px}
+  #progress{margin:6px auto 0}.controls input{padding:12px 0}
+  #actions img{min-height:74px;max-height:100px;height:21.5vw}
+}
+@media(max-width:368px){
+  figcaption{margin:9px 8px 0;font-size:11px}
+  .controls{gap:1px}.controls button{font-size:12px;padding:4px}
+  .controls button#toggle{width:33px;height:33px;min-height:33px}
+  time{font-size:10px}footer{font-size:11px}
+}
+@media(prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<body>
+<main>
+<header><a href="../../#gallery" class="mark" aria-label="返回 EVA Remix 首页"><i></i><i></i> EVA REMIX <em>3.0</em></a><div><span class="partLabel">第一辑　30 组新旧对比<span class="sep"> / </span></span><a class="edition" href="../../#gallery">返回首页 ↗</a></div></header>
+<nav id="actors" aria-label="选择角色"></nav>
+<div class="grid">
+<section class="viewer">
+<div class="row"><h1 id="title"></h1><b id="count"></b></div>
+<div class="screens">
+<figure><figcaption>旧版 <span id="before" class="rate"></span></figcaption><video id="a" muted preload="none" playsinline loop aria-label="旧版表情" disablepictureinpicture></video></figure>
+<figure><figcaption>3.0 重制 <span class="rate">60 FPS</span></figcaption><video id="b" muted preload="none" playsinline loop aria-label="新版表情" disablepictureinpicture></video></figure>
+</div>
+<div class="controls">
+<button id="toggle" aria-label="播放" title="播放或暂停"></button>
+<button id="prev" aria-label="上一帧" title="上一帧"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5L9 12l10 7Z"/></svg></button>
+<button id="next" aria-label="下一帧" title="下一帧"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+<input type="range" value="0" min="0" max="1000" id="progress" aria-label="同步进度">
+<time id="clock" aria-live="off">0.00 / 0.00</time>
+<button id="slow" aria-pressed="false" title="切换半速与常速">0.5×</button>
+<button id="auto" aria-pressed="false" title="按顺序循环播放 30 组对比">连播</button></div>
+<div id="error" role="status" aria-live="polite"></div>
+<p id="caption"></p>
+</section>
+<aside aria-label="本角色的六组动作">
+<div class="row"><h2>动作</h2><button class="caps" id="skip">下一组 <svg viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div><div id="actions"></div>
+</aside></div>
+<footer><span><span class="desktop">空格键暂停或播放　← → 逐帧查看　</span>第一辑 · 30 组动态对比</span><a id="download" download>保存新版视频 ↓</a></footer>
+</main>
+<script>
+"use strict";
+const CATALOG=[
+ {
+  "role": "kitten",
+  "id": "fish",
+  "name": "吃鱼",
+  "note": "瞳孔追着小鱼打转，一口吸进嘴里。嚼完还要舔舔嘴。",
+  "ofps": 60,
+  "old": "media/kitten/fish-old.mp4",
+  "n": 324,
+  "thumb": "media/kitten/fish.jpg",
+  "new": "media/kitten/fish-new.mp4"
+ },
+ {
+  "role": "kitten",
+  "id": "ball",
+  "name": "玩球",
+  "note": "线团一落地，眼神先追过去。两只爪子接力，把球拍回去。",
+  "ofps": 60,
+  "old": "media/kitten/ball-old.mp4",
+  "n": 245,
+  "thumb": "media/kitten/ball.jpg",
+  "new": "media/kitten/ball-new.mp4"
+ },
+ {
+  "role": "kitten",
+  "id": "wash",
+  "name": "洗脸",
+  "note": "伸舌舔爪，顺着眼角擦两遍。甩掉水珠后，胡须也抖了抖。",
+  "ofps": 60,
+  "old": "media/kitten/wash-old.mp4",
+  "n": 305,
+  "thumb": "media/kitten/wash.jpg",
+  "new": "media/kitten/wash-new.mp4"
+ },
+ {
+  "role": "kitten",
+  "id": "nuzzle",
+  "name": "蹭蹭",
+  "note": "眯着眼歪过来，用脸颊蹭两下。贴住的那侧胡须轻轻弯起。",
+  "ofps": 60,
+  "old": "media/kitten/nuzzle-old.mp4",
+  "n": 319,
+  "thumb": "media/kitten/nuzzle.jpg",
+  "new": "media/kitten/nuzzle-new.mp4"
+ },
+ {
+  "role": "kitten",
+  "id": "knead",
+  "name": "求摸摸",
+  "note": "眼巴巴地抬头，交替举起两只肉垫，再把小心心捧上来。",
+  "ofps": 60,
+  "old": "media/kitten/knead-old.mp4",
+  "n": 250,
+  "thumb": "media/kitten/knead.jpg",
+  "new": "media/kitten/knead-new.mp4"
+ },
+ {
+  "role": "kitten",
+  "id": "snooze",
+  "name": "打盹",
+  "note": "眼皮打架，鼻泡跟着呼吸长大。啪地一破，小猫吓醒了。",
+  "ofps": 60,
+  "old": "media/kitten/snooze-old.mp4",
+  "n": 197,
+  "thumb": "media/kitten/snooze.jpg",
+  "new": "media/kitten/snooze-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "blink",
+  "name": "眨眼",
+  "note": "先连眨两下，再歪头单眼放电。眉心的小闪电也亮了一拍。",
+  "ofps": 30,
+  "old": "media/blue/blink-old.mp4",
+  "n": 240,
+  "thumb": "media/blue/blink.jpg",
+  "new": "media/blue/blink-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "look",
+  "name": "左右看",
+  "note": "视线先向左试探，头再跟过去，最后往右偷瞄。",
+  "ofps": 30,
+  "old": "media/blue/look-old.mp4",
+  "n": 194,
+  "thumb": "media/blue/look.jpg",
+  "new": "media/blue/look-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "happy",
+  "name": "开心",
+  "note": "蓝眉跟着笑声上下跳，眼角迸出小闪电。",
+  "ofps": 30,
+  "old": "media/blue/happy-old.mp4",
+  "n": 218,
+  "thumb": "media/blue/happy.jpg",
+  "new": "media/blue/happy-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "question",
+  "name": "疑问",
+  "note": "眼睛先追上问号，另一条眉毛才慢半拍抬起。",
+  "ofps": 30,
+  "old": "media/blue/question-old.mp4",
+  "n": 194,
+  "thumb": "media/blue/question.jpg",
+  "new": "media/blue/question-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "heart",
+  "name": "抱心",
+  "note": "双手托住闪电爱心，手指跟着心跳回弹。",
+  "ofps": 30,
+  "old": "media/blue/heart-old.mp4",
+  "n": 254,
+  "thumb": "media/blue/heart.jpg",
+  "new": "media/blue/heart-new.mp4"
+ },
+ {
+  "role": "blue",
+  "id": "search",
+  "name": "搜索",
+  "note": "放大镜从右下方滑入，扫过虹膜后才亮起对勾。",
+  "ofps": 30,
+  "old": "media/blue/search-old.mp4",
+  "n": 236,
+  "thumb": "media/blue/search.jpg",
+  "new": "media/blue/search-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "blink",
+  "name": "眨眼",
+  "note": "头灯下的大眼慢慢合上，第二次眨眼时眉甲轻轻下沉。",
+  "ofps": 30,
+  "old": "media/orange/blink-old.mp4",
+  "n": 240,
+  "thumb": "media/orange/blink.jpg",
+  "new": "media/orange/blink-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "look",
+  "name": "左右看",
+  "note": "先看右，再看左。侧灯跟着亮起来，头盔稍后才转。",
+  "ofps": 30,
+  "old": "media/orange/look-old.mp4",
+  "n": 194,
+  "thumb": "media/orange/look.jpg",
+  "new": "media/orange/look-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "happy",
+  "name": "开心",
+  "note": "笑成两条弯弧，重重弹三下。两侧格栅随节奏亮起。",
+  "ofps": 30,
+  "old": "media/orange/happy-old.mp4",
+  "n": 218,
+  "thumb": "media/orange/happy.jpg",
+  "new": "media/orange/happy-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "question",
+  "name": "疑问",
+  "note": "头盔微微侧倾，眼睛往左上找，嘴巴跟着张圆。",
+  "ofps": 30,
+  "old": "media/orange/question-old.mp4",
+  "n": 194,
+  "thumb": "media/orange/question.jpg",
+  "new": "media/orange/question-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "heart",
+  "name": "抱心",
+  "note": "戴着护腕的双手向里收拢，捧住有三格电量的心。",
+  "ofps": 30,
+  "old": "media/orange/heart-old.mp4",
+  "n": 254,
+  "thumb": "media/orange/heart.jpg",
+  "new": "media/orange/heart-new.mp4"
+ },
+ {
+  "role": "orange",
+  "id": "search",
+  "name": "搜索",
+  "note": "镜圈转向左眼，视线跟着扫描光上下移动。",
+  "ofps": 30,
+  "old": "media/orange/search-old.mp4",
+  "n": 236,
+  "thumb": "media/orange/search.jpg",
+  "new": "media/orange/search-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "blink",
+  "name": "眨眼",
+  "note": "一侧金色镜片留在原位，另一边眨眼，最后悄悄抬眉。",
+  "ofps": 30,
+  "old": "media/medic/blink-old.mp4",
+  "n": 240,
+  "thumb": "media/medic/blink.jpg",
+  "new": "media/medic/blink-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "look",
+  "name": "左右看",
+  "note": "金色镜片里的眼神先动，薄荷色小十字跟着冒出来。",
+  "ofps": 30,
+  "old": "media/medic/look-old.mp4",
+  "n": 194,
+  "thumb": "media/medic/look.jpg",
+  "new": "media/medic/look-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "happy",
+  "name": "开心",
+  "note": "两次轻轻晃动，笑眼弯起，面颊上的心电线跳进画面。",
+  "ofps": 30,
+  "old": "media/medic/happy-old.mp4",
+  "n": 218,
+  "thumb": "media/medic/happy.jpg",
+  "new": "media/medic/happy-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "question",
+  "name": "疑问",
+  "note": "右眉抬起，镜片里的眼睛也跟着望向问号。",
+  "ofps": 30,
+  "old": "media/medic/question-old.mp4",
+  "n": 194,
+  "thumb": "media/medic/question.jpg",
+  "new": "media/medic/question-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "heart",
+  "name": "抱心",
+  "note": "两手接住一颗心，心电线随着两下心跳起伏。",
+  "ofps": 30,
+  "old": "media/medic/heart-old.mp4",
+  "n": 254,
+  "thumb": "media/medic/heart.jpg",
+  "new": "media/medic/heart-new.mp4"
+ },
+ {
+  "role": "medic",
+  "id": "search",
+  "name": "搜索",
+  "note": "左侧金色镜片保持不动，右边伸出镜头找目标。",
+  "ofps": 30,
+  "old": "media/medic/search-old.mp4",
+  "n": 236,
+  "thumb": "media/medic/search.jpg",
+  "new": "media/medic/search-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "blink",
+  "name": "眨眼",
+  "note": "眨眼后向一边靠过去，眉间火苗跟着晃一下。",
+  "ofps": 30,
+  "old": "media/fire/blink-old.mp4",
+  "n": 240,
+  "thumb": "media/fire/blink.jpg",
+  "new": "media/fire/blink-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "look",
+  "name": "左右看",
+  "note": "先向右瞟，火苗窜起，扭头往左看时又眨了一下。",
+  "ofps": 30,
+  "old": "media/fire/look-old.mp4",
+  "n": 194,
+  "thumb": "media/fire/look.jpg",
+  "new": "media/fire/look-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "happy",
+  "name": "开心",
+  "note": "一连串短促的笑声，眉梢和两侧的小火苗一起跳。",
+  "ofps": 30,
+  "old": "media/fire/happy-old.mp4",
+  "n": 218,
+  "thumb": "media/fire/happy.jpg",
+  "new": "media/fire/happy-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "question",
+  "name": "疑问",
+  "note": "猛地往左歪头，眼神追着弹起的问号，嘴巴慢慢张开。",
+  "ofps": 30,
+  "old": "media/fire/question-old.mp4",
+  "n": 194,
+  "thumb": "media/fire/question.jpg",
+  "new": "media/fire/question-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "heart",
+  "name": "抱心",
+  "note": "托起火苗爱心，两侧小心形跟着往上飘。",
+  "ofps": 30,
+  "old": "media/fire/heart-old.mp4",
+  "n": 254,
+  "thumb": "media/fire/heart.jpg",
+  "new": "media/fire/heart-new.mp4"
+ },
+ {
+  "role": "fire",
+  "id": "search",
+  "name": "搜索",
+  "note": "镜头向左探出，瞳孔跟着光带来回找，找到后打勾。",
+  "ofps": 30,
+  "old": "media/fire/search-old.mp4",
+  "n": 236,
+  "thumb": "media/fire/search.jpg",
+  "new": "media/fire/search-new.mp4"
+ }
+];
+const $=id=>document.getElementById(id);
+const vids=[$("a"),$("b")],pad=n=>String(n).padStart(2,"0");
+const roles=["kitten","blue","orange","medic","fire"];
+const names=["大眼猫","机甲 · 电光","机甲 · 重装","机甲 · 救援","机甲 · 焰心"];
+const featured=[1,3,4,5,2].map((offset,i)=>6*i+offset);
+let idx=0,token=0,ready=false,want=!matchMedia("(prefers-reduced-motion: reduce)").matches;
+let rate=1,auto=false,cur,lastSync=0,raf=0,requestedFrame=null,previousGroup=-1;
+const icon=playing=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="solid" d="'+(playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M6 3L21 12 6 21Z')+'"/></svg>';
+function resolveLocation(){
+  const q=new URLSearchParams(location.search);
+  const g=Math.max(0,roles.indexOf(q.get("role")));
+  const action=location.hash.slice(1);
+  const at=CATALOG.findIndex(row=>row.role===roles[g]&&row.id===action);
+  return at<0?featured[g]:at;
+}
+function link(n,roleTab=false){
+  const row=CATALOG[n],b=document.createElement("button"),img=document.createElement("img");
+  const label=document.createElement(roleTab?"span":"small");
+  img.alt="";img.width=240;img.height=240;img.decoding="async";img.src=row.thumb;
+  if(roleTab){
+    const name=names[Math.floor(n/6)];
+    b.setAttribute("aria-label",name);
+    if(row.role!=="kitten"){
+      const lead=document.createElement("span");
+      lead.className="prefix";lead.textContent="机甲 · ";label.append(lead);
+    }
+    label.append(name.replace("机甲 · ",""));
+  }else{
+    label.textContent=row.name;
+  }
+  b.append(img,label);
+  b.onclick=()=>openAt(n);
+  return b;
+}
+for(const i of featured)$("actors").append(link(i,true));
+function setFrame(f){
+  const n=Math.max(0,Math.min(cur.n-1,f));
+  $("progress").value=n;
+  $("clock").textContent=(n/60).toFixed(2)+" / "+(cur.n/60).toFixed(2);
+  $("progress").setAttribute("aria-valuetext","第 "+(n+1)+" 帧，共 "+cur.n+" 帧");
+}
+function playing(yes){
+  want=!!yes;
+  $("toggle").innerHTML=icon(want);
+  $("toggle").setAttribute("aria-label",want?"暂停":"播放");
+  const ver=token,canPlay=ready&&want&&!document.hidden;
+  for(const v of vids){
+    if(!canPlay){v.pause();continue}
+    v.playbackRate=rate;
+    v.play().catch(e=>{
+      if(ver!==token||e.name==="AbortError")return;
+      playing(false);
+      if(e.name!=="NotAllowedError")$("error").textContent="播放遇到问题，请点击播放重试。";
+    });
+  }
+  cancelAnimationFrame(raf);
+  if(canPlay)raf=requestAnimationFrame(run);
+  else if(ready)setFrame(Math.floor(vids[1].currentTime*60+.001));
+}
+function run(now){
+  if(!ready||!want||document.hidden)return;
+  const t=vids[1].currentTime;
+  setFrame(Math.floor(t*60+.001));
+  if(now-lastSync>160&&!vids.some(v=>v.paused||v.seeking)){
+    const delta=Math.abs(t-vids[0].currentTime);
+    if(delta>.045&&delta<cur.n/60-.07)vids[0].currentTime=t;
+    lastSync=now;
+  }
+  raf=requestAnimationFrame(run);
+}
+function seek(f){
+  const n=Math.max(0,Math.min(cur.n-1,Math.round(f)));
+  requestedFrame=n;
+  setFrame(n);
+  if(ready)vids.forEach(v=>v.currentTime=(n+.015)/60);
+}
+function advance(delta){
+  let n=ready?Math.floor(vids[1].currentTime*60+.001):(requestedFrame??0);
+  playing(false);
+  seek((n+cur.n+delta)%cur.n);
+}
+function openAt(n){
+  idx=(n+CATALOG.length)%CATALOG.length;
+  const ver=++token;
+  cur=CATALOG[idx];
+  const group=Math.floor(idx/6);
+  ready=false;requestedFrame=null;
+  cancelAnimationFrame(raf);
+  vids.forEach(v=>v.pause());
+  $("error").textContent="";
+  $("title").replaceChildren();
+  const lead=document.createElement("span");lead.textContent=names[group];
+  $("title").append(lead,cur.name);
+  $("caption").textContent=cur.note;
+  $("count").textContent=pad(idx+1)+" / "+CATALOG.length;
+  $("progress").max=cur.n-1;setFrame(0);
+  $("before").textContent=cur.ofps+" FPS";
+  for(let i=0;i<names.length;i++)$("actors").children[i].setAttribute("aria-pressed",i===group);
+  if(group!==previousGroup){
+    const buttons=Array.from({length:6},(_,j)=>link(group*6+j));
+    $("actions").replaceChildren(...buttons);
+    previousGroup=group;
+  }
+  for(let j=0;j<6;j++)$("actions").children[j].setAttribute("aria-pressed",j===idx%6);
+  document.title=names[group]+" · "+cur.name+" | EVA Remix 3.0 第一辑";
+  const address="?role="+cur.role+"#"+cur.id;
+  if(location.protocol!=="file:"&&location.search+location.hash!==address)history.replaceState(null,"",address);
+  const loaded=new Set();
+  vids[1].poster=cur.thumb;
+  vids.forEach((v,j)=>{
+    // Both sides are attached only on demand. Nothing preloads the next pair.
+    v.onloadeddata=()=>{
+      if(ver!==token||ready)return;
+      loaded.add(j);if(loaded.size!==2)return;
+      ready=true;
+      if(requestedFrame!==null)seek(requestedFrame);
+      playing(want);
+    };
+    v.onerror=()=>{
+      if(token!==ver)return;
+      playing(false);
+      $("error").textContent="视频加载失败，请检查网络后重新选择这个动作。";
+    };
+    v.loop=!auto;v.muted=true;v.preload="auto";v.src=j?cur.new:cur.old;v.load();
+  });
+  $("download").href=cur.new;
+  $("download").download=names[group]+"-"+cur.name+"-60fps.mp4";
+}
+vids.forEach(v=>v.onclick=()=>playing(!want));
+vids[1].onended=()=>{if(auto&&ready&&want)openAt(idx+1)};
+$("toggle").onclick=()=>playing(!want);
+$("next").onclick=()=>advance(1);
+$("prev").onclick=()=>advance(-1);
+$("skip").onclick=()=>openAt(idx+1);
+$("slow").onclick=()=>{
+  rate=rate===1?.5:1;
+  $("slow").setAttribute("aria-pressed",rate!==1);
+  vids.forEach(v=>v.playbackRate=rate);
+};
+$("auto").onclick=()=>{
+  auto=!auto;$("auto").setAttribute("aria-pressed",auto);
+  vids.forEach(v=>v.loop=!auto);
+  if(auto)playing(true);
+};
+$("progress").oninput=e=>{const f=+e.target.value;playing(false);seek(f)};
+document.onvisibilitychange=()=>playing(want);
+window.addEventListener("hashchange",()=>{const n=resolveLocation();if(n!==idx)openAt(n)});
+window.addEventListener("keydown",e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches("input"))return;
+  if(e.code==="Space"&&!e.target.closest("button,a")){e.preventDefault();playing(!want)}
+  if(["ArrowLeft","ArrowRight"].includes(e.code)){e.preventDefault();advance(e.code==="ArrowLeft"?-1:1)}
+});
+playing(want);openAt(resolveLocation());
+</script>
+</body>
+</html>
