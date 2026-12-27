@@ -56,7 +56,7 @@ def deploy(package,volume,backup,restore=False):
         raise ValueError("Choose a separate PC folder for the backup.")
     spec=json.loads((package/"pack.json").read_bytes())
     mapping=(volume/MAP).read_bytes()
-    if digest(mapping)!=spec["map_sha256"] or "VERSION=0.0.14" not in (volume/"version.txt").read_text(encoding="utf-8-sig").splitlines():
+    if digest(mapping)!=spec["map_sha256"] or not ({"VERSION=0.0.14","VERSION=0.0.16"} & set((volume/"version.txt").read_text(encoding="utf-8-sig").splitlines())):
         raise ValueError("EVA version or expression map differs.")
     rows=json.loads(mapping)["data"]
     allowed={row["name"].lower()+(".json" if row["type"]==0 else "_merged.dat") for row in rows}

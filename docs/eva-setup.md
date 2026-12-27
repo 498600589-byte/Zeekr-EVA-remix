@@ -85,7 +85,18 @@ The tool restores the selected asset and its CRC entry. Keep a fresh full backup
 | `GET` returns no memory report. | Confirm which two ports appeared when EVA was connected. Try the other EVA port and keep the newline in the command. |
 | The ports disappear after `OPEN`. | Give Windows a few seconds to mount the resource drive. Check **This PC** for a new removable drive containing `local/EmojiMapList.json`. |
 | The swap tool reports a CRC or backup mismatch. | Check that the backup came from the same EVA and compare its resource version. If the expression was already customized, restore its saved original before trying another swap. |
+| EVA reports `VERSION=0.0.16` instead of `0.0.14`. | The mapping table (`EmojiMapList.json`) stays identical on `0.0.16`, while `C00000111`–`C00000116` moved from `434×500` (`45/53/15` frames) to `384×448` (`27/52/16` frames) and `FirstActivation.json` is `390×450` (`0–125` frames). Run `tools/adapt_pack_compat.py` against your backup to scale and resample mismatched assets into a separate output folder. |
 | EVA still displays the same expression. | Reconnect after safely ejecting the drive, then trigger the selected expression through the paired car. The USB resource view is for accessing files. |
+
+## Adapting packs for EVA `0.0.16`
+
+On `VERSION=0.0.16` units, `tools/adapt_pack_compat.py` compares a `0.0.14` pack against your backup folder, resizes mismatched `.dat` sequences with black-canvas letterboxing (`LANCZOS`), resamples frame counts evenly while preserving the first and last frames, fits pure-vector Lottie canvas/duration differences via a centered null parent layer, and regenerates `pack.json` checksums without touching your original pack or backup:
+
+```powershell
+python tools/adapt_pack_compat.py --pack '.\eva-night' --target '.\eva-backup' --output '.\eva-night-0016'
+```
+
+Requires Pillow (`pip install pillow`). Review `compat-report.json` in the output folder before deploying.
 
 ## Case study · The first JoJo pack
 
