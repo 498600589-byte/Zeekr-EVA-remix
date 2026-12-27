@@ -1,0 +1,56 @@
+[
+  {
+    "id": "boot",
+    "frames": 106,
+    "fps": 25,
+    "name": "开机",
+    "note": "散成蝠群，汇入徽标后再睁眼。",
+    "video": "boot.mp4",
+    "image": "boot.jpg"
+  },
+  {
+    "id": "idle",
+    "frames": 100,
+    "fps": 25,
+    "name": "眨眼",
+    "note": "双眼同时合起，在原厂拍点重新睁开。",
+    "video": "idle.mp4",
+    "image": "idle.jpg"
+  },
+  {
+    "id": "welcome",
+    "frames": 112,
+    "fps": 25,
+    "name": "主驾迎宾",
+    "note": "侧看主驾，展开五指，慢摆两次后收腕。",
+    "video": "welcome.mp4",
+    "image": "welcome.jpg"
+  },
+  {
+    "id": "music",
+    "frames": 58,
+    "fps": 25,
+    "name": "听歌 · 持续",
+    "note": "耳罩内的音符随左右摇摆上下跳动。",
+    "video": "music.mp4",
+    "image": "music.jpg"
+  },
+  {
+    "id": "question",
+    "frames": 81,
+    "fps": 25,
+    "name": "疑问",
+    "note": "两眼交换高低，亮黄问号左右偏转。",
+    "video": "question.mp4",
+    "image": "question.jpg"
+  },
+  {
+    "id": "happy",
+    "frames": 91,
+    "fps": 25,
+    "name": "开心",
+    "note": "笑眼三次轻跳，双层星芒交错绽放。",
+    "video": "happy.mp4",
+    "image": "happy.jpg"
+  }
+]

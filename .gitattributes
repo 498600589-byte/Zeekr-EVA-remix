@@ -9,3 +9,5 @@ docs/nailoong/night/posters/*.webp binary
 docs/nailoong/jester/full/pack/local/** -text
 docs/nailoong/jester/full/posters/*.webp binary
 docs/nailoong/jester/full/pack/pack.json -text
+*.jpg binary
+*.webp binary
