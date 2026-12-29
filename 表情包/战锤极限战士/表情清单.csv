@@ -1,0 +1,130 @@
+﻿编号,位置,原厂场景,显示内容,文件名,帧数,动静,来源
+001,主编号,未连接,绑定提示,Disconnect.json,1,静态,主题资源
+002,主编号,蓝紫边框眨眼,蓝紫边框眨眼,jpg_merge/scjh/scjh_merged.dat,125,动态,主题资源
+003,主编号,连接中,连接中,jpg_merge/ljz/ljz_merged.dat,40,动态,主题资源
+004,主编号,眨眼,眨眼,Blink.json,100,动态,主题资源
+005,主编号,无聊,无聊,Boring.json,56,动态,主题资源
+006,主编号,主驾聆听 · 开始,主驾聆听 · 开始,DriverListenStart.json,42,动态,主题资源
+007,主编号,主驾聆听 · 持续,主驾聆听 · 持续,DriverListenLoop.json,43,动态,主题资源
+008,主编号,主驾聆听 · 结束,主驾聆听 · 结束,DriverListenEnd.json,14,动态,主题资源
+009,主编号,副驾聆听 · 开始,副驾聆听 · 开始,CopilotListenStart.json,42,动态,主题资源
+010,主编号,副驾聆听 · 持续,副驾聆听 · 持续,CopilotListenLoop.json,43,动态,主题资源
+011,主编号,副驾聆听 · 结束,副驾聆听 · 结束,CopilotListenEnd.json,14,动态,主题资源
+012,主编号,主驾迎宾,主驾迎宾,MainWelcome.json,112,动态,主题资源
+013,主编号,副驾迎宾,副驾迎宾,CopilotWelcome.json,112,动态,主题资源
+014,主编号,拜拜,告别致意,ByeBye.json,49,动态,主题资源
+015,主编号,跳舞 · 开始,跳舞 · 开始,jpg_merge/DanceStart/DanceStart_merged.dat,33,动态,主题资源
+016,主编号,跳舞 · 持续,跳舞 · 持续,jpg_merge/DanceLoop/DanceLoop_merged.dat,45,动态,主题资源
+017,主编号,跳舞 · 结束,跳舞 · 结束,jpg_merge/DanceEnd/DanceEnd_merged.dat,12,动态,主题资源
+018,主编号,萨克斯 · 开始,萨克斯 · 开始,jpg_merge/saxstart/saxstart_merged.dat,43,动态,主题资源
+019,主编号,萨克斯 · 持续,萨克斯 · 持续,jpg_merge/saxloop/saxloop_merged.dat,74,动态,主题资源
+020,主编号,萨克斯 · 结束,萨克斯 · 结束,jpg_merge/saxend/saxend_merged.dat,14,动态,主题资源
+021,主编号,风扇送风,风扇送风,jpg_merge/kt/kt_merged.dat,121,动态,主题资源
+022,主编号,左看右看,左看右看,Look.json,81,动态,主题资源
+023,主编号,玩游戏,玩游戏,jpg_merge/PlayGames/PlayGames_merged.dat,102,动态,主题资源
+024,主编号,睡觉,睡觉,Sleeping.json,127,动态,主题资源
+025,主编号,醒来,醒来,WakingUp.json,62,动态,主题资源
+026,主编号,开机,翼徽聚合、战盔分片合拢、目镜点亮与面甲排气,jpg_merge/PowerOn/PowerOn_merged.dat,106,动态,主题资源
+027,主编号,地图导航,地图导航,NavigationMap.json,81,动态,主题资源
+028,主编号,车窗,车窗,CarWindow.json,116,动态,主题资源
+029,主编号,座椅,座椅,Seat.json,116,动态,主题资源
+030,主编号,座椅通风,座椅通风,SeatVentilation.json,116,动态,主题资源
+031,主编号,出汗,出汗,Sweat.json,97,动态,主题资源
+032,主编号,搓手,炉芯升温,jpg_merge/RubHands/RubHands_merged.dat,127,动态,主题资源
+033,主编号,充电 · 开始,充电 · 开始,jpg_merge/StartChargeIn/StartChargeIn_merged.dat,10,动态,主题资源
+034,主编号,充电 · 持续,充电 · 持续,jpg_merge/StartChargeLoop/StartChargeLoop_merged.dat,64,动态,主题资源
+035,主编号,充电 · 收尾,充电 · 收尾,jpg_merge/StartChargeEnd/StartChargeEnd_merged.dat,12,动态,主题资源
+036,主编号,充电完成,充电完成,jpg_merge/ChargeFinish/ChargeFinish_merged.dat,62,动态,主题资源
+037,主编号,安全带提醒,安全带提醒,SafetyBelt.json,72,动态,主题资源
+038,主编号,超速提醒,超速提醒,jpg_merge/Overspeed/Overspeed_merged.dat,126,动态,主题资源
+039,主编号,放风筝,放风筝,jpg_merge/Kite/Kite_merged.dat,126,动态,主题资源
+040,主编号,疲劳提醒,疲劳提醒,FatigueAlert.json,126,动态,主题资源
+041,主编号,分心提醒,分心提醒,DistractionAlert.json,126,动态,主题资源
+042,主编号,向上看,向上看,LookUp.json,108,动态,主题资源
+043,主编号,向下看,向下看,LookDown.json,108,动态,主题资源
+044,主编号,吃水果,吃水果,jpg_merge/EeatFruits/EeatFruits_merged.dat,135,动态,主题资源
+045,主编号,看书,看书,jpg_merge/Book/Book_merged.dat,88,动态,主题资源
+046,主编号,打哈欠,打哈欠,Yawn.json,126,动态,主题资源
+047,主编号,早安,早安,jpg_merge/GoodMorning/GoodMorning_merged.dat,82,动态,主题资源
+048,主编号,午安,午安,jpg_merge/GoodNoon/GoodNoon_merged.dat,82,动态,主题资源
+049,主编号,月亮问候,月亮问候,jpg_merge/GoodAfternoon/GoodAfternoon_merged.dat,82,动态,主题资源
+050,主编号,开心,开心,Happy.json,91,动态,主题资源
+051,主编号,卖萌,卖萌,jpg_merge/ActingCute/ActingCute_merged.dat,133,动态,主题资源
+052,主编号,害羞,害羞,jpg_merge/Shy/Shy_merged.dat,102,动态,主题资源
+053,主编号,香氛,香氛,Aromatherapy.json,116,动态,主题资源
+054,主编号,方向盘加热,方向盘加热,HeatStrWhl.json,116,动态,主题资源
+055,主编号,性能模式,性能模式,jpg_merge/DrivePerformanc/DrivePerformanc_merged.dat,113,动态,主题资源
+056,主编号,经济模式,经济模式,jpg_merge/DriveEconomic/DriveEconomic_merged.dat,113,动态,主题资源
+057,主编号,舒适模式,舒适模式,jpg_merge/DriveComfort/DriveComfort_merged.dat,113,动态,主题资源
+058,主编号,听歌 · 开始,听歌 · 开始,MusicStart.json,34,动态,主题资源
+059,主编号,听歌 · 持续,听歌 · 持续,MusicLoop.json,58,动态,主题资源
+060,主编号,听歌 · 结束,听歌 · 结束,MusicEnd.json,31,动态,主题资源
+061,主编号,打鼓 · 开始,打鼓 · 开始,PlayDrumStart.json,33,动态,主题资源
+062,主编号,打鼓 · 持续,打鼓 · 持续,PlayDrumLoop.json,56,动态,主题资源
+063,主编号,打鼓 · 结束,打鼓 · 结束,PlayDrumEnd.json,12,动态,主题资源
+064,主编号,唱歌 · 开始,唱歌 · 开始,jpg_merge/SingStart/SingStart_merged.dat,23,动态,主题资源
+065,主编号,唱歌 · 持续,唱歌 · 持续,jpg_merge/SingLoop/SingLoop_merged.dat,52,动态,主题资源
+066,主编号,唱歌 · 结束,唱歌 · 结束,jpg_merge/SingEnd/SingEnd_merged.dat,27,动态,主题资源
+067,主编号,哨兵模式,哨兵模式,jpg_merge/SentinelMode/SentinelMode_merged.dat,110,动态,主题资源
+068,主编号,来电提醒,来电提醒,jpg_merge/CallReminder/CallReminder_merged.dat,114,动态,主题资源
+069,主编号,电话中,电话中,Calling.json,85,动态,主题资源
+070,主编号,生日快乐,生日快乐,jpg_merge/Birthday/Birthday_merged.dat,97,动态,主题资源
+071,主编号,中秋节,中秋节,jpg_merge/MidAutumnFestival/MidAutumnFestival_merged.dat,207,动态,主题资源
+072,主编号,劳动节,劳动节,jpg_merge/LabourDay/LabourDay_merged.dat,158,动态,主题资源
+073,主编号,新年,新年,jpg_merge/NewYear/NewYear_merged.dat,112,动态,主题资源
+074,主编号,自适应巡航,自适应巡航,ACC.json,114,动态,主题资源
+075,主编号,红色警示,红色警示,jpg_merge/RCTADOW/RCTADOW_merged.dat,127,动态,主题资源
+076,主编号,敲木鱼,鸣钟报时,jpg_merge/C00000076/C00000076_merged.dat,15,动态,主题资源
+077,主编号,左手托光球,等离子球,jpg_merge/C00000077/C00000077_merged.dat,104,动态,主题资源
+078,主编号,金色星光,金色星光,jpg_merge/C00000078/C00000078_merged.dat,93,动态,主题资源
+079,主编号,彩虹与星环,彩虹与星环,jpg_merge/C00000079/C00000079_merged.dat,178,动态,主题资源
+080,主编号,右手托水晶,水晶蓄能,jpg_merge/C00000080/C00000080_merged.dat,104,动态,主题资源
+081,主编号,金色星光,金色星光,jpg_merge/C00000081/C00000081_merged.dat,93,动态,主题资源
+082,主编号,双手指向,双翼展开,jpg_merge/C00000082/C00000082_merged.dat,36,动态,主题资源
+083,主编号,双手与星光,星徽点亮,jpg_merge/C00000083/C00000083_merged.dat,81,动态,主题资源
+084,主编号,手势收回,双翼收拢,jpg_merge/C00000084/C00000084_merged.dat,27,动态,主题资源
+085,主编号,橙色珠串 · 入场,熔岩珠串 · 入场,jpg_merge/C00000085/C00000085_merged.dat,13,动态,主题资源
+086,主编号,橙色珠串 · 持续,熔岩珠串 · 持续,jpg_merge/C00000086/C00000086_merged.dat,118,动态,主题资源
+087,主编号,橙色珠串 · 退场,熔岩珠串 · 退场,jpg_merge/C00000087/C00000087_merged.dat,12,动态,主题资源
+088,主编号,橙色珠串 · 入场,星芒珠串 · 入场,jpg_merge/C00000088/C00000088_merged.dat,13,动态,主题资源
+089,主编号,橙色珠串与星光,星芒珠串 · 持续,jpg_merge/C00000089/C00000089_merged.dat,118,动态,主题资源
+090,主编号,橙色珠串 · 退场,星芒珠串 · 退场,jpg_merge/C00000090/C00000090_merged.dat,12,动态,主题资源
+091,主编号,金色珠串 · 入场,鎏金珠串 · 入场,jpg_merge/C00000091/C00000091_merged.dat,13,动态,主题资源
+092,主编号,金色珠串 · 持续,鎏金珠串 · 持续,jpg_merge/C00000092/C00000092_merged.dat,118,动态,主题资源
+093,主编号,金色珠串 · 退场,鎏金珠串 · 退场,jpg_merge/C00000093/C00000093_merged.dat,12,动态,主题资源
+094,主编号,歪嘴眨眼,歪嘴眨眼,jpg_merge/C00000094/C00000094_merged.dat,28,动态,主题资源
+095,主编号,撒娇鼓脸,撒娇鼓脸,jpg_merge/C00000095/C00000095_merged.dat,48,动态,主题资源
+096,主编号,愣神,愣神,jpg_merge/C00000096/C00000096_merged.dat,24,动态,主题资源
+097,主编号,偷吃嚼嚼,偷吃嚼嚼,jpg_merge/C00000097/C00000097_merged.dat,28,动态,主题资源
+098,主编号,奶凶,奶凶,jpg_merge/C00000098/C00000098_merged.dat,48,动态,主题资源
+099,主编号,泪眼,泪眼,jpg_merge/C00000099/C00000099_merged.dat,24,动态,主题资源
+100,主编号,主驾播报,主驾播报,L00000100.json,113,动态,主题资源
+101,主编号,副驾播报,副驾播报,L00000101.json,113,动态,主题资源
+102,主编号,疑问,疑问,L00000102.json,81,动态,主题资源
+103,主编号,星星绕圈,星星绕圈,jpg_merge/C00000103/C00000103_merged.dat,156,动态,主题资源
+104,主编号,共情安慰,共情安慰,L00000104.json,106,动态,主题资源
+105,主编号,委屈,委屈,L00000105.json,105,动态,主题资源
+106,主编号,撅嘴,撅嘴,L00000106.json,81,动态,主题资源
+107,主编号,高兴,高兴,L00000107.json,91,动态,主题资源
+108,主编号,搜索,搜索,L00000108.json,98,动态,主题资源
+109,主编号,偷笑,偷笑,C00000109.json,81,动态,主题资源
+110,主编号,蓝色双目镜,蓝色双目镜,jpg_merge/C00000110/C00000110_merged.dat,115,动态,主题资源
+111,主编号,紫色喇叭入场,战术扩音入场,jpg_merge/C00000111/C00000111_merged.dat,45,动态,主题资源
+112,主编号,紫色喇叭喊话,战术扩音喊话,jpg_merge/C00000112/C00000112_merged.dat,53,动态,主题资源
+113,主编号,紫色喇叭退场,战术扩音退场,jpg_merge/C00000113/C00000113_merged.dat,15,动态,主题资源
+114,主编号,紫色喇叭入场,战术扩音入场,jpg_merge/C00000114/C00000114_merged.dat,45,动态,主题资源
+115,主编号,紫色喇叭喊话,战术扩音喊话,jpg_merge/C00000115/C00000115_merged.dat,53,动态,主题资源
+116,主编号,紫色喇叭退场,战术扩音退场,jpg_merge/C00000116/C00000116_merged.dat,15,动态,主题资源
+117,兼容文件,端午龙舟,端午龙舟,jpg_merge/DragonBoatFestival/DragonBoatFestival_merged.dat,135,动态,主题资源
+118,兼容文件,撒娇手势,爱心脉冲,ActingCute.json,133,动态,主题资源
+119,兼容文件,空调送风,空调送风,AirConditioner.json,120,动态,主题资源
+120,兼容文件,配对进度,配对进度,Connect.json,40,动态,主题资源
+121,兼容文件,副驾倾听,副驾倾听,CopilotListenIn.json,99,动态,主题资源
+122,兼容文件,初次唤醒,初次唤醒,FirstActivation.json,91,动态,主题资源
+123,兼容文件,俯视追光,俯视追光,L00000078.json,108,动态,主题资源
+124,兼容文件,抬眼望星,抬眼望星,L00000081.json,108,动态,主题资源
+125,兼容文件,主驾倾听,主驾倾听,MainListenIn.json,99,动态,主题资源
+126,兼容文件,劳动节致意,劳动节致意,LabourDay.json,176,动态,主题资源
+127,兼容文件,萨克斯起奏,萨克斯起奏,SaxStart.json,37,动态,主题资源
+128,兼容文件,萨克斯独奏,萨克斯独奏,SaxLoop.json,75,动态,主题资源
+129,兼容文件,萨克斯收音,萨克斯收音,SaxEnd.json,14,动态,主题资源

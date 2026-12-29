@@ -39,3 +39,14 @@ class CatalogTest(unittest.TestCase):
                 self.assertRegex(entry["ZIP SHA-256"], r"^[0-9a-fA-F]{64}$")
                 for directory in (ROOT, PACKS, folder):
                     self.assertIn(entry["下载地址"], (directory / "README.md").read_text("utf-8"))
+
+    def test_full_motion_and_intro(self):
+        for item in rows(PACKS / '数量核对.csv'):
+            with self.subTest(pack=item['主题']):
+                assets = rows(PACKS / item['主题'] / '表情清单.csv')
+                self.assertEqual([int(a['编号']) for a in assets], list(range(1, 130)))
+                self.assertEqual([int(a['编号']) for a in assets if a['动静'] != '动态'], [1])
+                self.assertEqual([a['位置'] for a in assets], ['主编号']*116 + ['兼容文件']*13)
+                self.assertEqual(len({a['文件名'] for a in assets}), 129)
+                self.assertTrue(assets[25]['文件名'].endswith('PowerOn_merged.dat'))
+                self.assertTrue(all(int(a['帧数']) > 1 for a in assets[1:]))

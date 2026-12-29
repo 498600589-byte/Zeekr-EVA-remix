@@ -6,6 +6,14 @@
 
 谢谢大家把 EVA 带上车，分享孩子看见它眨眼时的笑声，也一次次告诉我们哪里还能做得更好。祝吉利旗下各品牌的车友和家人羊年平安顺遂，出发有好景，回家有灯火，日子红红火火，事业蒸蒸日上！
 
+## 七款登场 · 每套 128 项动态
+
+<a href="https://498600589-byte.github.io/Zeekr-EVA-remix/steel/"><img src="使用说明/assets/steel/intro.gif" width="35%" alt="战锤极限战士登场，点开在线画廊"></a> <a href="表情包/"><img src="使用说明/assets/steel/launch.gif" width="60%" alt="七款 EVA 登场动图，点开查看大图和动作清单"></a>
+
+**[战锤极限战士](表情包/战锤极限战士/)**　翼徽聚合、战盔分片合拢、目镜点亮与面甲排气。大眼猫、奶龙和四款炫卡斗士也各自换上了新的开机动作。
+
+[战锤在线画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/steel/) · [离线画廊](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-gallery.zip) · [下载战锤设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-128.zip) · [七款开机清单与下载](表情包/)
+
 ## 胖布欧上车了！ · 龙珠篇
 
 <a href="https://498600589-byte.github.io/Zeekr-EVA-remix/buu/#026"><img src="使用说明/assets/buu/buu-opening.gif" width="35%" alt="四星球亮起，七颗龙珠聚齐，布欧从粉雾中探出头"></a> <a href="https://498600589-byte.github.io/Zeekr-EVA-remix/buu/Buu-Dragon-Props.mp4"><img src="使用说明/assets/buu/buu-props.gif" width="61%" alt="筋斗云迎宾、战斗力探测器、龙珠雷达、仙豆、如意棒和七星环绕"></a>
@@ -15,6 +23,8 @@
 **[打开表情库](https://498600589-byte.github.io/Zeekr-EVA-remix/buu/#026)** · [开机接待机](https://498600589-byte.github.io/Zeekr-EVA-remix/buu/Buu-EVA-026-004.mp4) · [下载设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip) · [离线画廊](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon-Gallery.zip) · [安装与还原](使用说明/buu.md)
 
 ## EVA Remix 3.0 · 同一个动作，九种表情
+
+这是早期的网页预览。新版设备包的动作和编号请看下方表格。
 
 [![听歌动图，点开九宫格切换六个场景](使用说明/assets/remix3/showcase.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music#gallery)
 
@@ -29,22 +39,23 @@
 
 ## 表情库与设备包
 
-点主题名查表情编号和安装说明，点版本号下载 ZIP。**设备包按实际覆盖的文件计数**，同一动作的开始、持续、结束可能各占一个编号。
+点主题名看安装和还原方法，点版本号下载 ZIP。**本次七款 v2.5.0 设备包适用 EVA 资源版本 0.0.14**。安装前请先完整备份资源盘。奶龙、大眼猫和四款炫卡斗士的旧版画廊及旧包入口保留在各主题页。
 
-| 中文目录 | 查看效果 | 主编号 | 兼容文件 | 动态 | 下载设备包 |
+| 中文目录 | 清单与画廊 | 主编号 | 兼容文件 | 动态 | 下载设备包 |
 | --- | --- | ---: | ---: | ---: | --- |
+| [战锤极限战士](表情包/战锤极限战士/) | [战锤画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/steel/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-128.zip) |
+| [大眼猫](表情包/大眼猫/) | [新版清单](表情包/大眼猫/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/kitten/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-cat-128.zip) |
+| [奶龙](表情包/奶龙/) | [新版清单](表情包/奶龙/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/library.html#library) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-yellow-128.zip) |
+| [炫卡斗士 · 炫蓝闪电](表情包/炫卡斗士-炫蓝闪电/) | [新版清单](表情包/炫卡斗士-炫蓝闪电/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-blue-128.zip) |
+| [炫卡斗士 · 巨力风暴](表情包/炫卡斗士-巨力风暴/) | [新版清单](表情包/炫卡斗士-巨力风暴/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-orange-128.zip) |
+| [炫卡斗士 · 急救卫士](表情包/炫卡斗士-急救卫士/) | [新版清单](表情包/炫卡斗士-急救卫士/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-medic-128.zip) |
+| [炫卡斗士 · 烈火修罗](表情包/炫卡斗士-烈火修罗/) | [新版清单](表情包/炫卡斗士-烈火修罗/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-fire-128.zip) |
 | [胖布欧 · 龙珠篇](表情包/胖布欧/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/buu/#026) | 116 | 13 | 128 | [v1.1 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip) |
-| [奶龙](表情包/奶龙/) | [116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/library.html#library) | 77 | 0 | 76 | [v2.4.2 · 77 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.2/eva-nailoong-v2.4.2.zip) |
 | [蝙蝠侠夜巡](表情包/蝙蝠侠夜巡/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip) |
 | [鬼牌戏法 · 小丑](表情包/鬼牌戏法/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip) |
 | [JOJO 漫画动态版](表情包/JOJO漫画/) | [精选演示](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music&role=manga#gallery) | 116 | 13 | 128 | [v2.0.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip) |
-| [大眼猫](表情包/大眼猫/) | [8 项](https://498600589-byte.github.io/Zeekr-EVA-remix/kitten/) | 8 | 0 | 8 | [v2.3.1 · 8 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.3.1/eva-kitten-v2.3.1.zip) |
-| [炫卡斗士 · 炫蓝闪电](表情包/炫卡斗士-炫蓝闪电/) | [116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 97 | 0 | 97 | [v2.4.0 · 97 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.0/eva-cute-blue-v2.4.0.zip) |
-| [炫卡斗士 · 巨力风暴](表情包/炫卡斗士-巨力风暴/) | [116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 97 | 0 | 97 | [v2.4.0 · 97 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.0/eva-cute-orange-v2.4.0.zip) |
-| [炫卡斗士 · 急救卫士](表情包/炫卡斗士-急救卫士/) | [116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 97 | 0 | 97 | [v2.4.0 · 97 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.0/eva-cute-medic-v2.4.0.zip) |
-| [炫卡斗士 · 烈火修罗](表情包/炫卡斗士-烈火修罗/) | [116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 97 | 0 | 97 | [v2.4.0 · 97 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.0/eva-cute-fire-v2.4.0.zip) |
 
-全量包覆盖 116 个主编号和 13 个兼容文件。单帧为 001 绑定提示。奶龙和机甲的网页预览包含部分设备包未替换的场景。
+每套覆盖 116 个主编号和 13 个兼容文件，共 **128 项动态 + 1 项单帧绑定提示（001）**。同一动作的不同阶段按占用的编号分别计数。奶龙的 128 项动态中含 8 项原厂提示。
 
 车友自制，非官方项目。请先完整备份资源盘，再按各主题说明安装。夜巡的其他资源规格请看[夜巡适配指南](使用说明/night.md#0016-兼容说明)。感谢 [rain-0](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2) 贡献适配工具。
 
