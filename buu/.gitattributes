@@ -1,0 +1,3 @@
+media/** -text
+lib/** -text
+*.mp4 binary

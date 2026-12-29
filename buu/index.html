@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#110f13">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>胖布欧 · 龙珠篇 · EVA Remix</title>
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 12V9a4 4 0 0 1 4-4h11l-3.8-3.5M20 12v3a4 4 0 0 1-4 4H5l3.8 3.5"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M3 5h18M3 12h12M3 19h7"/><path d="M16 14l6 4-6 4Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 5Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4.5" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M5 5v14M19 5l-10 7 10 7Z"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></symbol>
+<symbol id="i-replay" viewBox="0 0 24 24"><path d="M2 4v6h6M2.5 10A9 9 0 1 1 4 18"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zm0 11h7v7h-7zM3 14h7v7H3z"/></symbol>
+</svg>
+<div class="shell">
+<header>
+  <a class="brand" href="../" aria-label="回到 EVA Remix 首页"><svg width="41" height="38" viewBox="0 0 48 44" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17 9Q21 0 29 1c6 0 8 6 6 7-2 1-2-2-4-2q-3 0-4 3c11 1 17 9 18 19 1 12-9 14-21 14S2 40 3 28Q4 14 17 9Z"/><path stroke="#161016" stroke-width="3.6" d="m12 20 8 4m8 0 8-4"/><path fill="#161016" stroke="none" d="M12 21q1 9 8 3Zm24 0q-1 9-8 3Z"/><path stroke="#161016" stroke-width="1.9" d="M21 32q3-4 6 0"/></svg><span>EVA <i>REMIX</i></span></a>
+  <h1>胖布欧 · 龙珠篇</h1>
+  <div class="hotkeys"><a class="guide" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/buu.md">安装与还原 ↗</a>　<kbd>空格</kbd> 播放 / 暂停　<kbd>←</kbd> <kbd>→</kbd> 逐帧</div>
+  <a href="#collection" id="jump"><svg><use href="#i-grid"/></svg>图鉴</a>
+</header>
+<main>
+<section class="player" aria-label="表情播放器" id="stage">
+  <div class="screen-shell">
+    <button id="screen" aria-label="暂停" type="button">
+      <canvas id="canvas" width="448" height="384" aria-label="EVA 屏幕模拟"></canvas>
+      <img id="still" alt="" hidden>
+      <span id="error" role="alert" hidden></span>
+    </button>
+  </div>
+  <div class="caption">
+    <div class="headline"><span id="serial">026</span><h2 id="title">开机</h2><button type="button" id="group" hidden>整段播放</button></div>
+    <p id="detail"></p>
+  </div>
+  <div class="timeline">
+    <span id="clock"></span>
+    <span id="format"></span>
+    <span id="counter"></span>
+    <input type="range" min="0" max="105" value="0" aria-label="定位动画帧" id="seek">
+  </div>
+  <div class="transport">
+    <button type="button" id="repeat" title="当前动作循环" aria-label="切换到列表连播"><svg><use href="#i-loop"/></svg><span>循环</span></button>
+    <div class="order">
+      <button type="button" id="back" title="上一帧" aria-label="上一帧"><svg><use href="#i-prev"/></svg></button>
+      <button type="button" id="play" title="暂停" aria-label="暂停"><svg><use href="#i-pause"/></svg></button>
+      <button type="button" id="forward" title="下一帧" aria-label="下一帧"><svg><use href="#i-next"/></svg></button>
+    </div>
+    <div class="extras">
+      <button type="button" id="rewind" title="从头播放" aria-label="从头播放"><svg><use href="#i-replay"/></svg></button>
+      <button type="button" id="rate" title="切换速度" aria-label="切换播放速度">1×</button>
+    </div>
+  </div>
+</section>
+<section class="library" id="collection" aria-label="动作图鉴">
+  <div class="tabs">
+    <button data-kind="all" aria-pressed="true">全部 <em>129</em></button>
+    <button data-kind="main" aria-pressed="false">主表情 <em>116</em></button>
+    <button data-kind="extra" aria-pressed="false">兼容 <em>13</em></button>
+    <span id="total" aria-live="polite"></span>
+  </div>
+  <div class="filters">
+    <label class="search"><svg><use href="#i-search"/></svg><input type="search" aria-label="搜索表情" id="query" autocomplete="off" placeholder="搜索编号、名称或动作"></label>
+    <label class="categories"><select id="category" aria-label="按场景筛选"><option value="">全部场景</option></select><svg><use href="#i-down"/></svg></label>
+  </div>
+  <div class="scroll" id="scroll">
+    <div class="grid" id="tiles"></div>
+    <div id="empty" hidden><b>没有匹配的表情</b><button type="button" id="clear">清除筛选</button></div>
+  </div>
+</section>
+</main>
+<footer><a class="guide" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/buu.md">安装说明 ↗</a><a class="guide" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.0/EVA-Buu-Dragon-0.0.14.zip">设备包 · 仅 0.0.14 ↓</a><a class="guide" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.0/EVA-Buu-Dragon-Gallery-0.0.14.zip">离线画廊 ↓</a></footer>
+</div>
+<script src="lib/lottie.min.js"></script>
+<script src="rows.js"></script>
+<script src="decoder.js"></script>
+<script src="player.js"></script>
+</body>
+</html>
