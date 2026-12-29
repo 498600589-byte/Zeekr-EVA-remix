@@ -1,10 +1,14 @@
 # 奶龙上屏 · EVA 圆角方屏表情全集
 
-[在线浏览 116 项表情](https://498600589-byte.github.io/Zeekr-EVA-remix/library.html#library) · [四款精选 GIF](media/nailoong-four.gif) · [静态对照图](media/preview.png) · [首批关键帧](media/keyframes.png) · [扩展关键帧](media/extended-keyframes.png)
+**[浏览奶龙圆润版 v2.5.1 的 129 项画面](https://498600589-byte.github.io/Zeekr-EVA-remix/round/)** · [下载与安装](../../表情包/奶龙/) · [核对动作清单](../../表情包/奶龙/表情清单.csv)
+
+## 历史画廊与关键帧
+
+[浏览旧版 116 项表情](https://498600589-byte.github.io/Zeekr-EVA-remix/library.html#library) · [四款精选 GIF](media/nailoong-four.gif) · [静态对照图](media/preview.png) · [首批关键帧](media/keyframes.png) · [扩展关键帧](media/extended-keyframes.png)
 
 ## v2.4.2 奶龙的动作道具
 
-[核对 77 项设备资源](../../表情包/奶龙/表情清单.csv) · [安装与恢复](../family-v2.3.md#在-windows-上安装与恢复)
+[核对 77 项设备资源](https://github.com/498600589-byte/Zeekr-EVA-remix/blob/739bcc4909d591adaa6d24a2844b2b89dbde3110/表情包/奶龙/表情清单.csv) · [安装与恢复](../family-v2.3.md#在-windows-上安装与恢复)
 
 木鱼有开口和软垫，敲击时木槌回弹；奶龙拿起萨克斯时吹嘴贴到嘴边，捧书时书页会翻动。左、右喊话分别把喇叭朝向对应一侧。网页的 101 个带符号场景共用 59 种画法，设备包有 60 项资源更新。
 

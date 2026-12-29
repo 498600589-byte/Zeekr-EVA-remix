@@ -2,7 +2,9 @@
 
 第一次使用，请先阅读 [Windows 连接、备份与还原指南](eva-setup.md)。
 
-## 七款 v2.5.0 设备包
+## 奶龙 v2.5.1 与六款 v2.5.0 设备包
+
+[下载奶龙圆润版 v2.5.1](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip) · [安装与回退](../表情包/奶龙/#安装与还原) · [旧版 v2.5.0 下载](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-yellow-128.zip)
 
 [战锤极限战士、大眼猫、奶龙和四款炫卡斗士](../表情包/) 适用 EVA 资源版本 **0.0.14**。点击主题名查看预检、安装和还原步骤。请先在电脑完整备份资源盘，保留各包独立的备份。
 

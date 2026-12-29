@@ -6,11 +6,19 @@
 
 谢谢大家把 EVA 带上车，分享孩子看见它眨眼时的笑声，也一次次告诉我们哪里还能做得更好。祝吉利旗下各品牌的车友和家人羊年平安顺遂，出发有好景，回家有灯火，日子红红火火，事业蒸蒸日上！
 
-## 七款登场 · 每套 128 项动态
+## 奶龙圆润版 · v2.5.1
+
+[![奶龙圆润版开机与日常动作](使用说明/assets/nailoong/round251.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/round/)
+
+从开机到日常表情，奶龙都鼓着圆圆的脸颊。128 项动态中，导航、安全带等 8 项提示沿用原厂动画。
+
+**[看 129 项实包回放](https://498600589-byte.github.io/Zeekr-EVA-remix/round/)** · [下载圆润版](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip) · [动作清单](表情包/奶龙/表情清单.csv) · [安装与回退](表情包/奶龙/#安装与还原)
+
+## 七款登场 · v2.5.0
 
 <a href="https://498600589-byte.github.io/Zeekr-EVA-remix/steel/"><img src="使用说明/assets/steel/intro.gif" width="35%" alt="战锤极限战士登场，点开在线画廊"></a> <a href="表情包/"><img src="使用说明/assets/steel/launch.gif" width="60%" alt="七款 EVA 登场动图，点开查看大图和动作清单"></a>
 
-**[战锤极限战士](表情包/战锤极限战士/)**　翼徽聚合、战盔分片合拢、目镜点亮与面甲排气。大眼猫、奶龙和四款炫卡斗士也各自换上了新的开机动作。
+**[战锤极限战士](表情包/战锤极限战士/)**　翼徽聚合、战盔分片合拢、目镜点亮与面甲排气。同屏对比保留了 v2.5.0 的七款开机动画，奶龙圆润版请看上方动图。
 
 [战锤在线画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/steel/) · [离线画廊](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-gallery.zip) · [下载战锤设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-128.zip) · [七款开机清单与下载](表情包/)
 
@@ -39,13 +47,13 @@
 
 ## 表情库与设备包
 
-点主题名看安装和还原方法，点版本号下载 ZIP。**本次七款 v2.5.0 设备包适用 EVA 资源版本 0.0.14**。安装前请先完整备份资源盘。奶龙、大眼猫和四款炫卡斗士的旧版画廊及旧包入口保留在各主题页。
+点主题名看安装和还原方法，点版本号下载 ZIP。**奶龙 v2.5.1 和其余六款 v2.5.0 设备包适用 EVA 资源版本 0.0.14**。安装前请先完整备份资源盘。奶龙、大眼猫和四款炫卡斗士的旧版画廊及旧包入口保留在各主题页。
 
 | 中文目录 | 清单与画廊 | 主编号 | 兼容文件 | 动态 | 下载设备包 |
 | --- | --- | ---: | ---: | ---: | --- |
 | [战锤极限战士](表情包/战锤极限战士/) | [战锤画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/steel/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-128.zip) |
 | [大眼猫](表情包/大眼猫/) | [新版清单](表情包/大眼猫/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/kitten/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-cat-128.zip) |
-| [奶龙](表情包/奶龙/) | [新版清单](表情包/奶龙/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/library.html#library) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-yellow-128.zip) |
+| [奶龙 · 圆润版](表情包/奶龙/) | [新版清单](表情包/奶龙/表情清单.csv) · [圆润版回放](https://498600589-byte.github.io/Zeekr-EVA-remix/round/) | 116 | 13 | 128 | [v2.5.1 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip) |
 | [炫卡斗士 · 炫蓝闪电](表情包/炫卡斗士-炫蓝闪电/) | [新版清单](表情包/炫卡斗士-炫蓝闪电/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-blue-128.zip) |
 | [炫卡斗士 · 巨力风暴](表情包/炫卡斗士-巨力风暴/) | [新版清单](表情包/炫卡斗士-巨力风暴/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-orange-128.zip) |
 | [炫卡斗士 · 急救卫士](表情包/炫卡斗士-急救卫士/) | [新版清单](表情包/炫卡斗士-急救卫士/表情清单.csv) · [旧版画廊](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | 116 | 13 | 128 | [v2.5.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-medic-128.zip) |
