@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#161310">
+<meta name="description" content="逐项预览 EVA 奶龙圆润版的开机、待机和日常表情，按名称或编号查找 129 项资源。">
+<link rel="icon" href="data:,">
+<title>奶龙圆润版 · EVA Remix</title>
+<!-- catalog: 8421ac4b90c9ca4cc27285ecb4906b07a33505b99d1eb35420620b5a11037b30 -->
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffda80;--hint:#b8aea2;--ink:#fff6e7;--line:#3c342a;--pane:#211e19}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 23% 0,#35281a 0,transparent 62%),#151310;font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit;border:0;background:transparent;color:inherit}
+button,a{touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{padding:0}
+button:disabled{opacity:.36;cursor:default}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
+.shell{width:min(1120px,92%);margin:auto;padding:0 0 max(20px,env(safe-area-inset-bottom))}
+header,nav,.brand,.download,.intro,.controls,.actions,.name,.find,.tabs,.row,footer{display:flex;align-items:center}
+header,footer,.controls{justify-content:space-between}
+header{min-height:78px;border-bottom:1px solid var(--line);gap:12px}
+.brand{gap:10px;font-size:17px;letter-spacing:.01em;font-weight:700}
+.brand svg{width:32px;height:29px;color:var(--gold)}
+nav{gap:24px;font-size:14px;font-weight:600}
+nav a:first-child,footer{color:var(--hint)}
+.download{gap:7px;background:var(--gold);color:#33220b;border-radius:11px;padding:10px 16px}
+.download svg{height:17px;width:17px}
+.intro{gap:14px;margin:27px 0 19px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(27px,3.1vw,38px);letter-spacing:.01em;line-height:1.24}
+h1 span{color:var(--gold);font-weight:500}
+.version{font:600 13px/1.8 ui-monospace,Consolas,monospace;color:var(--gold);border:1px solid #725932;padding:0 9px;border-radius:8px}
+.intro p{margin-left:auto;font-size:14px;color:var(--hint)}
+main{display:grid;grid-template-columns:1.14fr 1fr;gap:22px}
+.player,.catalog{background:var(--pane);border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.player{min-width:0;box-shadow:0 14px 45px #0003}
+.stage{display:block;position:relative;isolation:isolate;width:100%;height:auto;aspect-ratio:7/6;max-height:56vh;overflow:hidden;background:black}
+.stage video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.stage video.pending{opacity:0}
+.stage:focus-visible{outline-offset:-4px}
+#veil{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;background:#0d0a0670}
+#veil[hidden],.row[hidden],#clear[hidden],#empty[hidden],svg[hidden],#note[hidden]{display:none}
+#hint{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:22px;background:#2c271eed;line-height:1.2;color:var(--gold);font-weight:600}
+#veil.busy #hint:before{content:"";border:2px solid #8d7440;border-top-color:#ffdb89;border-radius:50%;width:13px;height:13px;animation:turn .85s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+#veil.paused{background:transparent;align-items:flex-end;padding-bottom:15px}
+#veil.paused #hint{font-size:13px;padding:10px 15px;background:#221a0fe6}
+#veil.paused #hint:before{content:"";border:5px solid transparent;border-right:0;border-left:8px solid var(--gold)}
+.controls{padding:18px 20px;gap:12px;min-height:96px}
+.name{gap:10px;flex-wrap:wrap}
+#number,.code{font:600 14px ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+#number{color:var(--gold)}
+h2{font-size:20px;line-height:1.4}
+#note{color:var(--hint);font-size:13px;margin-top:4px}
+.actions{gap:8px;flex:none}
+.actions button,#clear{display:grid;place-items:center}
+.actions button{color:var(--gold);width:44px;height:44px;border-radius:50%;border:1px solid #544634;background:#2d281f}
+.actions button:nth-child(2){color:#271c09;background:var(--gold);border-color:var(--gold)}
+.actions button:active,.download:active{transform:scale(.96)}
+.catalog{position:relative;min-width:0}
+.inside{position:absolute;inset:0;display:flex;flex-direction:column}
+.tools{padding:18px 18px 0}
+.find{padding:0 12px;gap:9px;height:46px;border:1px solid var(--line);border-radius:13px;color:var(--hint);background:#181612}
+.find:focus-within{border-color:var(--gold)}
+input{padding:0;width:100%;min-width:0;font-size:16px;outline:none;color:var(--ink)}
+input::placeholder{color:#a89d90}
+input::-webkit-search-cancel-button{display:none}
+#clear{width:34px;height:40px;flex:none}
+.tabs{gap:5px;padding:13px 0}
+.tabs button{flex:1;border-radius:10px;font-weight:500;color:var(--hint);font-size:14px;line-height:38px;white-space:nowrap}
+.tabs button[aria-pressed=true]{background:#493921;color:var(--gold);font-weight:650}
+.tabs small{font-variant-numeric:tabular-nums;font-size:.86em;margin-left:5px}
+.list{overflow-y:auto;position:relative;scrollbar-color:#63533b transparent;scrollbar-width:thin;border-top:1px solid var(--line);padding:6px 10px 12px;flex:1;min-height:0;overscroll-behavior:contain}
+.row{width:100%;min-height:49px;padding:9px 13px;gap:14px;border-radius:11px;color:#e3dcd1;text-align:left}
+.row .code{font-weight:400;font-size:13px;color:#aa9f91}
+.row[aria-current=true]{color:var(--gold);font-weight:650;background:#44351f}
+.row[aria-current=true] .code{color:var(--gold)}
+.badge{font-size:11px;line-height:20px;padding:0 7px;white-space:nowrap;color:#c6b9a8;background:#373028;border-radius:6px;margin-left:auto}
+.badge.stock{background:#253d35;color:#a0dfbf}
+.row[aria-current=true]:after{content:"";height:7px;width:7px;background:var(--gold);border-radius:50%;margin-left:auto;flex:none}
+.row[aria-current=true]:has(.badge):after{margin-left:0}
+#empty{text-align:center;padding:24px 0;color:var(--hint)}
+#empty button{color:var(--gold);margin-left:12px;text-decoration:underline;text-underline-offset:4px}
+footer{padding-top:17px;gap:12px;font-size:13px}
+footer a{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+@media(hover:hover){
+ .row:not([aria-current=true]):hover,.tabs button[aria-pressed=false]:hover{background:#30291f;color:var(--ink)}
+ nav a:first-child:hover{color:var(--ink)}
+ .actions button:hover,.download:hover{filter:brightness(1.12)}
+}
+@media(max-width:870px){
+ .shell{width:94%}main{gap:14px;grid-template-columns:1.05fr 1fr}.controls{padding:15px;gap:8px}.actions{gap:5px}.actions button{width:40px;height:40px}h2{font-size:17px}.tools{padding:14px 12px 0}
+}
+@media(max-width:735px){
+ .shell{width:min(94%,530px)}
+ header{min-height:60px}.brand{gap:6px;font-size:15px}.brand svg{width:25px;height:23px}
+ nav{gap:13px;font-size:13px}.download{padding:9px 11px;gap:4px}.download svg{width:15px;height:15px}
+ .intro{margin:15px 1px 13px;gap:8px}.version{font-size:11px;padding:0 7px}.intro p{font-size:12px}
+ h1{font-size:23px}main{display:flex;flex-direction:column;gap:12px}
+ .stage{max-height:39svh}.player,.catalog{border-radius:18px}
+ .controls{min-height:73px;padding:12px 13px}.name{gap:7px}#number{font-size:12px}#note{font-size:12px;line-height:1.5;margin-top:3px}
+ .catalog{height:clamp(300px,46svh,540px)}.find{height:43px}.find svg{width:18px}.tools{padding:12px 12px 0}
+ .tabs{padding:8px 0;gap:2px}.tabs button{font-size:13px}.tabs small{margin-left:3px}
+ .row{font-size:14px;min-height:46px;gap:12px}.list{padding-inline:6px;overscroll-behavior:auto}
+ footer{font-size:12px;padding:12px 3px 0}footer span{display:none}
+}
+@media(max-width:374px){
+ .brand span,.intro p{display:none}nav{gap:10px}.controls{padding:10px}.actions{gap:4px}.actions button{width:37px;height:37px}
+ .tabs button{font-size:12px}.tabs small{margin-left:2px}.name{gap:5px}h2{font-size:16px}
+}
+@media(max-width:735px) and (max-height:660px){
+ header{min-height:52px}.intro{margin:11px 1px}.stage{max-height:36svh}
+ .controls{min-height:60px}#note{display:none}.tools{padding-top:9px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+ <a class="brand" href="../" aria-label="返回 EVA Remix 主页"><svg viewBox="0 0 36 30" aria-hidden="true"><rect x="1.5" y="2.5" width="33" height="25" rx="10" fill="currentColor" stroke="none"/><path d="M12 13v4m12-4v4" stroke="#35220d" stroke-width="4"/></svg><b><span>Zeekr </span>EVA Remix</b></a>
+ <nav><a href="https://github.com/498600589-byte/Zeekr-EVA-remix">返回项目</a>
+ <a class="download" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载设备包</a></nav>
+</header>
+<div class="intro"><h1>奶龙<span>圆润版</span></h1><span class="version">v2.5.1</span><p>128 项动态 · 1 项单帧</p></div>
+<main>
+ <section class="player" aria-label="视频预览">
+  <button type="button" id="stage" class="stage" aria-label="播放或暂停当前动作">
+   <span id="veil" class="busy"><span id="hint" role="status">载入视频</span></span>
+  </button>
+  <div class="controls">
+   <div aria-live="polite"><div class="name"><span id="number"></span><h2 id="name"></h2></div><p id="note"></p></div>
+   <div class="actions">
+    <button type="button" id="prev" title="上一项（←）" aria-label="上一项"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button type="button" id="toggle" title="播放或暂停" aria-label="播放或暂停">
+     <svg id="pauseIcon" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="3.4"/></svg>
+     <svg id="playIcon" viewBox="0 0 24 24" hidden><path d="M7 5v14l12-7Z" fill="currentColor"/></svg>
+    </button>
+    <button type="button" id="next" title="下一项（→）" aria-label="下一项"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+   </div>
+  </div>
+ </section>
+ <section class="catalog" aria-label="动作列表">
+  <div class="inside">
+   <div class="tools">
+    <div class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 5 5"/></svg><input id="query" type="search" placeholder="搜名称或编号，如 听歌、026" aria-label="搜索动作名称或编号" autocomplete="off" enterkeyhint="search"><button type="button" id="clear" aria-label="清空搜索" hidden><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="tabs" id="tabs" role="group" aria-label="筛选动作"></div>
+   </div>
+   <div class="list" id="list"><div id="empty" hidden>没有匹配的动作<button id="reset">显示全部</button></div></div>
+   <div class="sr" id="result" role="status"></div>
+  </div>
+ </section>
+</main>
+<footer><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情包/奶龙">安装与回退 ↗</a><span>左右键切换 · 点击画面暂停</span><div>EVA 资源版本 0.0.14</div></footer>
+</div>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const data = [["001","绑定提示","未连接","",0],["002","蓝紫边框眨眼","蓝紫边框眨眼","",0],["003","连接中","连接中","",0],["004","眨眼","眨眼","",0],["005","无聊","无聊","",0],["006","主驾聆听 · 开始","主驾聆听 · 开始","",0],["007","主驾聆听 · 持续","主驾聆听 · 持续","",0],["008","主驾聆听 · 结束","主驾聆听 · 结束","",0],["009","副驾聆听 · 开始","副驾聆听 · 开始","",0],["010","副驾聆听 · 持续","副驾聆听 · 持续","",0],["011","副驾聆听 · 结束","副驾聆听 · 结束","",0],["012","主驾迎宾","主驾迎宾","",0],["013","副驾迎宾","副驾迎宾","",0],["014","拜拜","拜拜","",0],["015","跳舞 · 开始","跳舞 · 开始","",0],["016","跳舞 · 持续","跳舞 · 持续","",0],["017","跳舞 · 结束","跳舞 · 结束","",0],["018","萨克斯 · 开始","萨克斯 · 开始","",0],["019","萨克斯 · 持续","萨克斯 · 持续","",0],["020","萨克斯 · 结束","萨克斯 · 结束","",0],["021","风扇送风","风扇送风","",0],["022","左看右看","左看右看","",0],["023","玩游戏","玩游戏","",0],["024","睡觉","睡觉","",0],["025","醒来","醒来","",0],["026","开机登场","开机","彩蛋摇晃、鼓脸破壳大笑、眨眼回到待机",0],["027","地图导航","地图导航","",1],["028","车窗","车窗","",0],["029","座椅","座椅","",0],["030","座椅通风","座椅通风","",0],["031","出汗","出汗","",0],["032","搓手","搓手","",0],["033","充电 · 开始","充电 · 开始","",0],["034","充电 · 持续","充电 · 持续","",0],["035","充电 · 收尾","充电 · 收尾","",0],["036","充电完成","充电完成","",0],["037","安全带提醒","安全带提醒","",1],["038","超速提醒","超速提醒","",1],["039","放风筝","放风筝","",0],["040","疲劳提醒","疲劳提醒","",1],["041","分心提醒","分心提醒","",1],["042","向上看","向上看","",0],["043","向下看","向下看","",0],["044","吃水果","吃水果","",0],["045","看书","看书","",0],["046","打哈欠","打哈欠","",0],["047","早安","早安","",0],["048","午安","午安","",0],["049","月亮问候","月亮问候","",0],["050","开心","开心","",0],["051","卖萌","卖萌","",0],["052","害羞","害羞","",0],["053","香氛","香氛","",0],["054","方向盘加热","方向盘加热","",0],["055","性能模式","性能模式","",0],["056","经济模式","经济模式","",0],["057","舒适模式","舒适模式","",0],["058","听歌 · 开始","听歌 · 开始","",0],["059","听歌 · 持续","听歌 · 持续","",0],["060","听歌 · 结束","听歌 · 结束","",0],["061","打鼓 · 开始","打鼓 · 开始","",0],["062","打鼓 · 持续","打鼓 · 持续","",0],["063","打鼓 · 结束","打鼓 · 结束","",0],["064","唱歌 · 开始","唱歌 · 开始","",0],["065","唱歌 · 持续","唱歌 · 持续","",0],["066","唱歌 · 结束","唱歌 · 结束","",0],["067","哨兵模式","哨兵模式","",1],["068","来电提醒","来电提醒","",0],["069","电话中","电话中","",0],["070","生日快乐","生日快乐","",0],["071","中秋节","中秋节","",0],["072","劳动节","劳动节","",0],["073","新年","新年","",0],["074","自适应巡航","自适应巡航","",1],["075","红色警示","红色警示","",1],["076","敲木鱼","敲木鱼","",0],["077","左手托光球","左手托光球","",0],["078","金色星光","金色星光","",0],["079","彩虹与星环","彩虹与星环","",0],["080","右手托水晶","右手托水晶","",0],["081","金色星光","金色星光","",0],["082","双手指向","双手指向","",0],["083","双手与星光","双手与星光","",0],["084","手势收回","手势收回","",0],["085","橙色珠串 · 入场","橙色珠串 · 入场","",0],["086","橙色珠串 · 持续","橙色珠串 · 持续","",0],["087","橙色珠串 · 退场","橙色珠串 · 退场","",0],["088","橙色珠串 · 入场","橙色珠串 · 入场","",0],["089","橙色珠串与星光","橙色珠串与星光","",0],["090","橙色珠串 · 退场","橙色珠串 · 退场","",0],["091","金色珠串 · 入场","金色珠串 · 入场","",0],["092","金色珠串 · 持续","金色珠串 · 持续","",0],["093","金色珠串 · 退场","金色珠串 · 退场","",0],["094","歪嘴眨眼","歪嘴眨眼","",0],["095","撒娇鼓脸","撒娇鼓脸","",0],["096","愣神","愣神","",0],["097","偷吃嚼嚼","偷吃嚼嚼","",0],["098","奶凶","奶凶","",0],["099","泪眼","泪眼","",0],["100","主驾播报","主驾播报","",0],["101","副驾播报","副驾播报","",0],["102","疑问","疑问","",0],["103","星星绕圈","星星绕圈","",0],["104","共情安慰","共情安慰","",0],["105","委屈","委屈","",0],["106","撅嘴","撅嘴","",0],["107","高兴","高兴","",0],["108","搜索","搜索","",0],["109","偷笑","偷笑","",0],["110","蓝色双目镜","蓝色双目镜","",0],["111","紫色喇叭入场","紫色喇叭入场","",0],["112","紫色喇叭喊话","紫色喇叭喊话","",0],["113","紫色喇叭退场","紫色喇叭退场","",0],["114","紫色喇叭入场","紫色喇叭入场","",0],["115","紫色喇叭喊话","紫色喇叭喊话","",0],["116","紫色喇叭退场","紫色喇叭退场","",0],["117","端午龙舟","端午龙舟","",0],["118","撒娇手势","撒娇手势","",0],["119","空调送风","空调送风","",0],["120","配对进度","配对进度","",0],["121","副驾倾听","副驾倾听","",0],["122","初次唤醒","初次唤醒","",0],["123","俯视追光","俯视追光","",0],["124","抬眼望星","抬眼望星","",0],["125","主驾倾听","主驾倾听","",0],["126","劳动节致意","劳动节致意","",0],["127","萨克斯起奏","萨克斯起奏","",0],["128","萨克斯独奏","萨克斯独奏","",0],["129","萨克斯收音","萨克斯收音","",0]].map(([id,name,original,description,stock])=>{
+ const type = +id > 116 ? '兼容' : '主编号'
+ const label = stock ? '原厂' : id === '001' ? '单帧' : +id > 116 ? type : ''
+ return {id,name,original,description,stock,type,label,
+  keywords:[id,name,original,description,label,type,id==='026'?'开机 登场':'',id==='004'?'待机':''].join(' ').toLowerCase()}
+})
+const groups = [
+ ['全部',()=>true],['主编号',r=>+r.id<=116],['兼容',r=>+r.id>116],['原厂',r=>r.stock]
+]
+const stage=$('stage'),list=$('list'),query=$('query'),veil=$('veil')
+let current, visible=[], group=0, active, pending, mode, timer
+function status(value){
+ mode=value
+ const paused=value==='paused',error=value==='error',busy=value==='busy'
+ const action=error?'重试加载':paused?'播放':busy?'正在加载':'暂停'
+ $('toggle').setAttribute('aria-label',action)
+ $('toggle').title=action
+ $('toggle').disabled=busy
+ $('pauseIcon').toggleAttribute('hidden',value!=='playing')
+ $('playIcon').toggleAttribute('hidden',value==='playing')
+ stage.setAttribute('aria-label',action+' '+current.id+' '+current.name)
+ stage.setAttribute('aria-busy',String(busy))
+ veil.className=value
+ veil.hidden=value==='playing'
+ $('hint').textContent=error?'未能加载，点击重试':paused?'继续播放':busy?'正在加载 '+current.id:''
+}
+function discard(v){
+ if(!v)return
+ v.pause()
+ v.removeAttribute('src')
+ v.load()
+ v.remove()
+}
+function load(row){
+ clearTimeout(timer)
+ const old=pending
+ pending=null
+ discard(old)
+ if(active)active.pause()
+ status('busy')
+ const v=document.createElement('video')
+ pending=v
+ v.className='pending'
+ v.playsInline=true
+ v.loop=true
+ v.defaultMuted=true
+ v.muted=true
+ v.preload='auto'
+ v.setAttribute('aria-hidden','true')
+ v.setAttribute('disablepictureinpicture','')
+ function fail(){
+  if(v!==pending && v!==active)return
+  if(v===active && pending)return
+  clearTimeout(timer)
+  if(v===pending)pending=null
+  if(v===active)active=null
+  discard(v)
+  status('error')
+ }
+ function ready(){
+  if(pending!==v)return
+  clearTimeout(timer)
+  const prior=active
+  active=v
+  pending=null
+  v.className=''
+  discard(prior)
+  status(v.paused?'paused':'playing')
+ }
+ v.addEventListener('error',fail)
+ v.addEventListener('playing',()=>{
+  ready()
+  if(active===v && !pending)status('playing')
+ })
+ v.addEventListener('loadeddata',ready)
+ v.addEventListener('pause',()=>{
+  if(active===v && !pending && v.paused)status('paused')
+ })
+ v.addEventListener('waiting',()=>{
+  if(active===v && !pending && !v.paused)status('busy')
+ })
+ v.addEventListener('canplay',()=>{
+  if(active===v && !pending)status(v.paused?'paused':'playing')
+ })
+ stage.insertBefore(v,veil)
+ v.src='clips/'+row.id+'.mp4'
+ timer=setTimeout(fail,20000)
+ v.play().catch(err=>{
+  if(v!==active && v!==pending)return
+  if(err.name==='NotAllowedError'){
+   if(v.readyState>=2)ready()
+   if(v===active && !pending)status('paused')
+  }else if(err.name!=='AbortError')fail()
+ })
+}
+function toggle(){
+ if(mode==='error'){load(current);return}
+ if(!active || pending)return
+ const v=active
+ if(!v.paused)v.pause()
+ else v.play().catch(()=>{if(active===v && !pending)status('paused')})
+}
+function ensureCurrent(center=false){
+ if(!current||current.el.hidden)return
+ const top=current.el.offsetTop, h=current.el.offsetHeight
+ const room=Math.min(list.clientHeight,window.innerHeight-list.getBoundingClientRect().top)
+ if(center||top<list.scrollTop||top+h>list.scrollTop+room){
+  const above=Math.max(0,Math.floor((room-h)/(2*h)))
+  list.scrollTop=Math.max(0,top-h*above-4)
+ }
+}
+function select(row,updateHash=true){
+ if(!row)return
+ if(current===row){if(mode==='error')load(row);return}
+ if(current)current.el.removeAttribute('aria-current')
+ current=row
+ row.el.setAttribute('aria-current','true')
+ $('number').textContent=row.id
+ $('name').textContent=row.name
+ $('note').textContent=row.description || (row.stock?'原厂提示':row.id==='001'?'绑定提示 · 单帧':row.type==='兼容'?'兼容文件':'主编号 · 循环播放')
+ if(updateHash && location.hash!=='#'+row.id){
+  try{history.replaceState(null,'','#'+row.id)}catch(_){}
+ }
+ load(row)
+ ensureCurrent(!updateHash)
+}
+function step(offset){
+ if(!visible.length)return
+ let i=visible.indexOf(current)
+ if(i<0)i=offset===1?-1:0
+ select(visible[(i+offset+visible.length)%visible.length])
+}
+function filter(reset=false){
+ const text=query.value.trim().toLowerCase().replace(/^#/,'')
+ const words=text.split(/\s+/)
+ const pass=row=>words.every(word=>row.keywords.includes(word))
+ const found=data.filter(pass)
+ const set=new Set(visible=found.filter(groups[group][1]))
+ for(const row of data)row.el.hidden=!set.has(row)
+ groups.forEach(([,fn,btn],i)=>{
+  btn.setAttribute('aria-pressed',String(i===group))
+  btn.querySelector('small').textContent=found.filter(fn).length
+ })
+ $('clear').hidden=!query.value
+ $('empty').hidden=visible.length>0
+ $('result').textContent='匹配 '+visible.length+' 项'
+ $('prev').disabled=$('next').disabled=!visible.length
+ list.scrollTop=0
+ if(!text && !reset)ensureCurrent(true)
+}
+for(const item of groups){
+ const btn=document.createElement('button')
+ btn.textContent=item[0]
+ btn.append(document.createElement('small'))
+ item.push(btn)
+ btn.onclick=()=>{group=groups.indexOf(item);filter(true)}
+ $('tabs').append(btn)
+}
+for(const row of data){
+ const el=document.createElement('button')
+ el.className='row'
+ el.onclick=()=>{
+  query.blur()
+  select(row)
+  if(window.innerWidth<=735 && stage.getBoundingClientRect().top<0)
+   stage.scrollIntoView({block:'start'})
+ }
+ const code=document.createElement('span')
+ code.className='code'
+ code.textContent=row.id
+ el.append(code,document.createTextNode(row.name))
+ if(row.label){
+  const tag=document.createElement('span')
+  tag.className='badge'+(row.stock?' stock':'')
+  tag.textContent=row.label
+  el.append(tag)
+ }
+ row.el=el
+ list.append(el)
+}
+function fromHash(){
+ const id=location.hash.slice(1)
+ return data.find(r=>+r.id===Number(id))||data[25]
+}
+function reset(){
+ group=0;query.value='';filter()
+}
+$('reset').onclick=reset
+$('clear').onclick=()=>{query.value='';filter();query.focus()}
+query.addEventListener('input',()=>filter())
+query.addEventListener('keydown',e=>{
+ if(e.isComposing)return
+ if(e.key==='Enter'){
+  const text=query.value.trim().replace(/^#/,'')
+  const match=visible.find(r=>Number(text)===+r.id)||visible.find(r=>r.name===text)||visible[0]
+  if(match){e.preventDefault();match.el.click()}
+ }else if(e.key==='Escape'){reset();query.blur()}
+})
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+$('toggle').onclick=stage.onclick=toggle
+window.addEventListener('keydown',e=>{
+ if(e.isComposing||e.target===query||e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault()
+  step(e.key==='ArrowRight'?1:-1)
+ }else if(e.key==='/'){e.preventDefault();query.focus()}
+})
+window.addEventListener('hashchange',()=>{reset();select(fromHash(),false)})
+filter()
+select(fromHash(),false)
+</script>
+</body>
+</html>
