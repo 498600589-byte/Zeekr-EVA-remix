@@ -4,7 +4,7 @@ import base64, hashlib, io, json, math, struct, sys
 from playwright.sync_api import sync_playwright
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent.parent
-ASSETS=ROOT/'docs/nailoong/jester/full'
+ASSETS=ROOT/'使用说明/nailoong/jester/full'
 DEST=HERE/'pack'
 def enc(d):return json.dumps(d,ensure_ascii=False,separators=(',',':')).encode()
 def digest(b):return hashlib.sha256(b).hexdigest()

@@ -1,13 +1,13 @@
 * text=auto eol=lf
-examples/** -text
-styles/**/*.json -text
+表情示例/** -text
+风格工具箱/**/*.json -text
 *.png binary
 *.mp4 binary
 *.gif binary
-docs/nailoong/night/pack/** -text
-docs/nailoong/night/posters/*.webp binary
-docs/nailoong/jester/full/pack/local/** -text
-docs/nailoong/jester/full/posters/*.webp binary
-docs/nailoong/jester/full/pack/pack.json -text
+使用说明/nailoong/night/pack/** -text
+使用说明/nailoong/night/posters/*.webp binary
+使用说明/nailoong/jester/full/pack/local/** -text
+使用说明/nailoong/jester/full/posters/*.webp binary
+使用说明/nailoong/jester/full/pack/pack.json -text
 *.jpg binary
 *.webp binary

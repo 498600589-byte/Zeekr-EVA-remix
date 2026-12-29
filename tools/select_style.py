@@ -13,7 +13,9 @@ from replace_lottie import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOG = ROOT / 'styles' / 'catalog.json'
+CATALOG = ROOT / '风格工具箱' / 'catalog.json'
+if not CATALOG.is_file():  # The standalone v2.1 kit ships with the original directory name.
+    CATALOG = ROOT / 'styles' / 'catalog.json'
 SNAPSHOT = 'snapshot.json'
 
 

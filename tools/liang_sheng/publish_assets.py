@@ -36,7 +36,7 @@ def main() -> None:
     expected_ids = {str(number) for number in range(1, 117)} | {"shush", "eyebrow", "sly"} | screen_ids
     if len(entries) != len(expected_ids) or actual_ids != expected_ids:
         raise SystemExit("Every EVA ID, signature action and category screen state must be present.")
-    page_target = repo / "docs" / "nailoong" / "liang-sheng"
+    page_target = repo / "使用说明" / "nailoong" / "liang-sheng"
     code_target = repo / "tools" / "liang_sheng"
     for target in (page_target, code_target):
         if not target.resolve().is_relative_to(repo):
@@ -114,7 +114,7 @@ def main() -> None:
         "Native candidate generation requires a user-provided, matching stock 0.0.14 backup; "
         "read build_native.py --help and the compatibility report before any research use. "
         "These scripts do not provide an installer or claim physical-device validation.\n\n"
-        "The complete browser gallery is in ../../docs/nailoong/liang-sheng/. "
+        "The complete browser gallery is in ../../使用说明/nailoong/liang-sheng/. "
         "The 60 FPS preview does not establish a device frame-rate capability.\n", encoding="utf-8")
     (page_target / "publication-manifest.json").write_text(
         json.dumps({"preview_count": len(entries), "device_tested": False, "sha256": file_hashes},

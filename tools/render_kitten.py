@@ -9,7 +9,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 PAIR=Struct("<II")
-SITE=Path(__file__).resolve().parents[1]/"docs/nailoong/kitten"
+SITE=Path(__file__).resolve().parents[1]/"使用说明/nailoong/kitten"
 PREVIEW_FPS = 60
 REFERENCE_PREVIEW_FPS = 25
 

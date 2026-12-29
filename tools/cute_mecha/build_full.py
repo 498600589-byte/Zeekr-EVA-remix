@@ -19,8 +19,8 @@ from build_native import MAX_BYTES, encoded_frames, importance_order, sequence
 from face_motion import ROLES, frame, prepare, _hold
 
 REPO = Path(__file__).resolve().parents[2]
-CATALOG = REPO / "docs/nailoong/library-data.js"
-MEDIA = REPO / "docs/nailoong/cute-mecha/motions"
+CATALOG = REPO / "使用说明/nailoong/library-data.js"
+MEDIA = REPO / "使用说明/nailoong/cute-mecha/motions"
 SHEET = Path(__file__).with_name("characters.png")
 SYMBOL_FONT = Path("C:/Windows/Fonts/seguisym.ttf")
 EMOJIFONT = Path("C:/Windows/Fonts/seguiemj.ttf")
@@ -277,7 +277,7 @@ def build_role(args):
     info={"style":f"mecha-{role}-full","map_sha256":sha256((roots[0]/"local/EmojiMapList.json").read_bytes()).hexdigest(),"files":assets}
     (out/"pack.json").write_text(json.dumps(info,indent=2),encoding="utf-8")
     shutil.copy(REPO/"tools/family_pack.py",out/"family_pack.py")
-    shutil.copy(REPO/"docs/cardbot-full.md",out/"使用说明.md")
+    shutil.copy(REPO/"使用说明/cardbot-full.md",out/"使用说明.md")
     archive=output/f"eva-cute-{role}-v2.4.0.zip"
     with zipfile.ZipFile(archive,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=4) as z:
         for file in sorted(out.rglob("*")):

@@ -11,4 +11,4 @@ python verify.py
 python gif.py
 ```
 
-所有输出保存在本目录。校验器和动图导出工具复用仓库 docs/nailoong/jester/full 下的播放器。需更改状态牌时，suit-a.js 与 suit-b.js 负责牌面，stage.js 负责眼神、布景和翻牌，vector_src 负责矢量曲线。生成结果供预览和复核，不要直接写入设备。安装请选择 [经过验证的试用包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/jester-v1.0)。
+所有输出保存在本目录。校验器和动图导出工具复用仓库 使用说明/nailoong/jester/full 下的播放器。需更改状态牌时，suit-a.js 与 suit-b.js 负责牌面，stage.js 负责眼神、布景和翻牌，vector_src 负责矢量曲线。生成结果供预览和复核，不要直接写入设备。安装请选择 [经过验证的试用包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/jester-v1.0)。

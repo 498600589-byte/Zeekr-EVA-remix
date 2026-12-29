@@ -5,13 +5,16 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT / '风格工具箱' / 'catalog.json'
+if not CATALOG.is_file():  # Standalone v2.1 layout.
+    CATALOG = ROOT / 'styles' / 'catalog.json'
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--lottie-web', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--catalog', type=Path, default=ROOT / 'styles' / 'catalog.json')
+    parser.add_argument('--catalog', type=Path, default=CATALOG)
     args = parser.parse_args()
     styles = args.catalog.parent
     data = json.loads(args.catalog.read_bytes())

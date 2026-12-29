@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image
 
 
-SITE = Path(__file__).resolve().parents[1] / 'docs' / 'nailoong'
+SITE = Path(__file__).resolve().parents[1] / '使用说明' / 'nailoong'
 MEDIA = SITE / 'media'
 ATLASES = (
     ('keyframes.png', 'stifle neutral nervous calm laugh left cry shock smirk recover pout closed'.split()),

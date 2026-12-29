@@ -5,7 +5,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STYLES = ROOT / 'styles'
+MECHA = ROOT / '风格工具箱' / '机甲配色'
+if not MECHA.is_dir() and (ROOT / 'styles' / 'catalog.json').is_file():
+    MECHA = ROOT / 'styles' / 'mecha'
 PROFILES = {
     'Blink': (390, 450, 100),
     'Look': (384, 448, 81),
@@ -183,7 +185,7 @@ def build(style, expression):
 
 def main():
     for style in PALETTES:
-        directory = STYLES / 'mecha' / style
+        directory = MECHA / style
         directory.mkdir(parents=True, exist_ok=True)
         for expression in PROFILES:
             data = json.dumps(build(style, expression), ensure_ascii=False, separators=(',', ':'))
