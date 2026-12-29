@@ -14,11 +14,20 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
 <link rel="stylesheet" href="remix/home.css">
 <link rel="stylesheet" href="buu/debut.css">
 <script defer src="remix/home.js"></script>
-</head>
+<style>
+ #steel{display:flex;align-items:center;justify-content:center;gap:clamp(30px,6vw,88px);margin-top:28px;padding:26px 4%;border-radius:24px;background:radial-gradient(ellipse at 14% 25%,#162437,transparent 68%),linear-gradient(110deg,#111521,#09131f);box-shadow:inset 0 0 0 1px #d2bf8b35}
+ #steel video{display:block;width:min(39%,364px);height:auto;aspect-ratio:7/6;background:black;border-radius:16px}
+ #steel h2{color:#f4d494;font-size:clamp(25px,3vw,42px);margin:10px 0}
+ #steel p{line-height:1.8;color:#d6dadf;font-size:15px;margin:12px 0}
+ #steel .eyebrow{color:#dcb780}#steel .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+ #steel .actions a{font-size:14px;display:inline-flex;align-items:center;border-radius:11px;padding:10px 17px;border:1px solid #647382;color:#f1e8d2;font-weight:650}
+ #steel .actions .gold{background:#ebc17d;color:#161c21;border-color:#ebc17d}
+ @media(max-width:740px){#steel{flex-direction:column;gap:17px;padding:18px}#steel video{width:100%;max-width:350px}#steel .actions{gap:8px}#steel .actions a{font-size:13px;padding:10px 12px}#steel h2{font-size:25px}}
+ </style></head>
 <body>
 <header>
   <a class="brand" href="./"><img src="remix/eyes.svg" width="37" height="30" alt="">EVA <span>REMIX</span></a>
-  <nav aria-label="主导航"><a href="#gallery">看动作</a><a href="#archive">表情库</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix">GitHub ↗</a></nav>
+  <nav aria-label="主导航"><a href="#steel">新登场</a><a href="#archive">表情库</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix">GitHub ↗</a></nav>
 </header>
 <main>
   <section class="hero" aria-labelledby="greeting">
@@ -29,13 +38,29 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
       <p>谢谢你们把 EVA 带上车，也把一路的欢笑和建议带回来。<br class="wide">愿你出发有好景，回家有灯火。祝大家羊年平安顺遂，<br class="wide">日子红红火火，事业蒸蒸日上！</p>
     </div>
   </section>
+  <section id="steel" aria-labelledby="steel-title">
+    <video muted playsinline controls loop preload="none" poster="steel/poster.jpg" width="448" height="384" aria-label="战锤极限战士开机演示"><source src="steel/intro.mp4" type="video/mp4"></video>
+    <div><div class="eyebrow">EVA REMIX　/　128 项动态 + 1 张绑定提示</div>
+    <h2 id="steel-title">极限战士，战盔就位</h2>
+    <p>战团徽记亮起，战盔合拢，两侧呼出白雾。<br>大眼猫、奶龙和四款机甲也有专属登场。<br>七款设备包按 EVA 资源版本 0.0.14 制作。</p>
+    <div class="actions"><a class="gold" href="steel/">看钢铸版 ↗</a><a href="steel/launch.mp4">七款登场对比</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情包/">下载与安装 ↗</a></div></div>
+  </section>
+  <script>
+  (()=>{
+    const v=document.querySelector('#steel video');
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData && 'IntersectionObserver' in window){
+      const obs=new IntersectionObserver(([e])=>{if(e.isIntersecting){obs.disconnect();v.play().catch(()=>{})}},{threshold:.35});
+      obs.observe(v);
+    }
+  })();
+  </script>
   <section class="debut" id="buu" aria-labelledby="buu-title">
     <video muted playsinline controls loop preload="none" poster="buu/media/026.jpg" width="448" height="384" aria-label="七星聚愿开机与待机连播"><source src="buu/Buu-EVA-026-004.mp4" type="video/mp4"></video>
     <div class="debut-copy">
       <div class="eyebrow">龙珠篇 <b></b> EVA REMIX</div>
       <h2 id="buu-title">胖布欧上车了！</h2>
       <p>七颗龙珠刚聚齐，粉雾里就冒出一根小触角。<br>来看看他怎么坐着<a href="buu/#012">筋斗云</a>迎宾，拿<a href="buu/#set-061">如意棒</a>打鼓，<br class="wide">再趁你不注意<a href="buu/#097">偷吃一口巧克力</a>。</p>
-      <div class="actions"><a class="gold" href="buu/#026">看全部 129 项 ↗</a><a class="soft" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/buu.md">下载与安装 ↗</a></div>
+      <div class="actions"><a class="gold" href="buu/#026">看全部 129 项 ↗</a><a class="soft" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/使用说明/buu.md">下载与安装 ↗</a></div>
     </div>
   </section>
   <script>
@@ -67,17 +92,17 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
   </section>
   <section id="archive" aria-labelledby="archive-title">
     <div class="section-top"><div><div class="eyebrow">EVA COLLECTION</div><h2 id="archive-title">历代表情库</h2></div>
-      <a class="soft" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/eva-setup.md">安装、备份与还原 ↗</a>
+      <a class="soft" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/使用说明/eva-setup.md">安装、备份与还原 ↗</a>
     </div>
     <p class="intro" id="family-styles">把车里等人的几分钟，变成一家人的猜表情时间。爸妈和小朋友一起猜一猜，EVA 下一秒会做什么？</p>
     <div class="shelf">
-      <article><h3>胖布欧 · 龙珠篇</h3><a href="buu/#026">开机与表情库</a><a href="buu/Buu-Dragon-Props.mp4">六款道具</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/buu.md">安装与还原</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip">下载设备包 ↓</a></article>
-      <article id="nailoong"><h3>奶龙</h3><a href="remix/Nailoong-6.mp4">新版六连看</a><a href="library.html#library">看 116 项</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.2/eva-nailoong-v2.4.2.zip">下载 v2.4.2 ↓</a></article>
+      <article><h3>胖布欧 · 龙珠篇</h3><a href="buu/#026">开机与表情库</a><a href="buu/Buu-Dragon-Props.mp4">六款道具</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/使用说明/buu.md">安装与还原</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip">下载设备包 ↓</a></article>
+      <article id="nailoong"><h3>奶龙</h3><a href="remix/Nailoong-6.mp4">新版六连看</a><a href="library.html#library">看 116 项</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.4.2/eva-nailoong-v2.4.2.zip">历史包 v2.4.2 ↓</a></article>
       <article id="night"><h3>夜巡 · 经典版</h3><a href="night/#26">开机登场</a><a href="night/?hands=1#12">手势</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip">下载 v1.0 ↓</a></article>
       <article id="jester"><h3>鬼牌戏法</h3><a href="jester/full/#26">看 116 项</a><a href="jester/full/#set-58">音乐牌</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip">下载 v1.0 ↓</a></article>
-      <article><h3>大眼猫</h3><a href="kitten/">看八个动作</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/v2.3.1">下载 v2.3.1 ↗</a></article>
-      <article><h3>可爱机甲</h3><a href="cute-mecha/">四个角色</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/docs/cardbot-full.md">下载与说明 ↗</a></article>
-      <article><h3>JOJO 漫画眼</h3><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/examples/jojo">早期样例</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/v2.0.0">下载 v2.0 ↗</a></article>
+      <article><h3>大眼猫</h3><a href="kitten/">早期八个动作</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/v2.3.1">历史包 v2.3.1 ↗</a></article>
+      <article><h3>可爱机甲</h3><a href="cute-mecha/">四个角色</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/使用说明/cardbot-full.md">下载与说明 ↗</a></article>
+      <article><h3>JOJO 漫画眼</h3><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情示例/JOJO初版">早期样例</a><a href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/v2.0.0">下载 v2.0 ↗</a></article>
     </div>
     <details id="compare-title"><summary>早期风格横向对比 · 开心</summary>
       <div class="vintage">
@@ -89,7 +114,7 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
     </details>
     <details id="nailoong-startup"><summary>奶龙开机与待绑定 · v2.4.2</summary>
       <div class="boot"><img loading="lazy" alt="双眼旋转的开机动画" src="media/boot/startup.gif"><img loading="lazy" alt="请在极+/极物完成绑定" src="media/boot/binding.png"></div>
-      <a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/docs/nailoong#奶龙开机与待绑定">查看更新说明 ↗</a>
+      <a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/使用说明/nailoong#奶龙开机与待绑定">查看更新说明 ↗</a>
     </details>
   </section>
 </main>
