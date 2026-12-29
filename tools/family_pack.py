@@ -1,7 +1,7 @@
 """Install or restore one EVA family expression pack (Windows, Python 3.9+)."""
 import argparse
 from binascii import crc_hqx
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from hashlib import sha256
 import json
 import os
@@ -23,12 +23,19 @@ EXTRAS = {name.lower() + ".json" for name in (
 )} | {"dragonboatfestival_merged.dat"}
 
 
-def resource_version(volume):
+def read_version(volume):
     versions = [line[8:] for line in (volume / "version.txt").read_text(
         encoding="utf-8-sig").splitlines() if line.startswith("VERSION=")]
-    if len(versions) != 1 or versions[0] not in VERSIONS:
+    if len(versions) != 1 or not versions[0].strip():
         raise ValueError("Unsupported or ambiguous EVA resource version.")
     return versions[0]
+
+
+def resource_version(volume):
+    version = read_version(volume)
+    if version not in VERSIONS:
+        raise ValueError("Unsupported or ambiguous EVA resource version.")
+    return version
 
 
 def pack_version(spec):
@@ -108,20 +115,22 @@ def lock(base):
     finally:
         guard.unlink(missing_ok=True)
 
-def deploy(package,volume,backup,restore=False):
+def deploy(package,volume,backup,restore=False,*,select_layout=None,check_only=False):
     package,volume,backup=(Path(p).resolve() for p in (package,volume,backup))
     if (backup.is_relative_to(volume) or volume.is_relative_to(backup) or
             package.is_relative_to(volume) or volume.is_relative_to(package)):
         raise ValueError("Choose a separate PC folder for the backup.")
     spec=json.loads((package/"pack.json").read_bytes())
-    mapping=(volume/MAP).read_bytes()
-    version = resource_version(volume)
-    if version != pack_version(spec):
+    mapping=checked_path(volume,MAP).read_bytes()
+    # Legacy installers keep their explicit version check. A package-specific
+    # selector must validate the actual files under the lock before backup.
+    version = resource_version(volume) if select_layout is None else read_version(volume)
+    if select_layout is None and version != pack_version(spec):
         raise ValueError(f"EVA {version} does not match pack {pack_version(spec)}.")
     validate_files(spec, mapping)
     base = checked_path(volume, BASE)
     checked_path(base, LIST)
-    with lock(base):
+    with (nullcontext() if check_only else lock(base)):
         original={LIST:(base/LIST).read_bytes()}
         registry=json.loads(original[LIST])
         index={row["file"].lower():row for row in registry["files"]}
@@ -137,6 +146,14 @@ def deploy(package,volume,backup,restore=False):
             row=index.get(p.name.lower())
             if (row is None)!=(original[p] is None) or (row and row["crc"]!=crc_hqx(original[p],0xffff)):
                 raise ValueError(f"Current resource CRC failed: {p}")
+        if select_layout is not None:
+            resolved = select_layout(package, spec, registry["files"], original, files)
+            if resolved.keys() != files.keys():
+                raise ValueError("Selected layout changed the target file list.")
+            files = resolved
+        if check_only:
+            print(f"Matched {len(files)} resources. No changes made.")
+            return
         identity=digest((package/"pack.json").read_bytes())
         if not backup.exists():
             if restore:
