@@ -28,6 +28,6 @@
 | 可爱机甲 | [四个角色各 116 项](https://498600589-byte.github.io/Zeekr-EVA-remix/cute-mecha/) | [全动作下载与说明](docs/cardbot-full.md) |
 | JOJO 漫画眼 | [原始案例](examples/jojo/) · [早期风格对比](https://498600589-byte.github.io/Zeekr-EVA-remix/#compare-title) | [v2.0.0](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/tag/v2.0.0) · [说明](docs/jojo-motion-v2.zh-CN.md) |
 
-车友自制，非官方项目。现有设备包基于 EVA 资源版本 `0.0.14`，请先核对版本并备份。
+车友自制，非官方项目。现有设备包基于 EVA 资源版本 `0.0.14`，请先核对版本并备份。`0.0.16` 车友请先看[夜巡适配指南](docs/night.md#0016-兼容说明)。感谢 [rain-0](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2) 贡献适配工具。
 
 [Windows 安装与还原 / Setup](docs/eva-setup.md) · [所有历史发布 / Releases](https://github.com/498600589-byte/Zeekr-EVA-remix/releases) · 阿糕在路上

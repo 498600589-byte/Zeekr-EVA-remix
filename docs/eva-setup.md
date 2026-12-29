@@ -85,7 +85,23 @@ The tool restores the selected asset and its CRC entry. Keep a fresh full backup
 | `GET` returns no memory report. | Confirm which two ports appeared when EVA was connected. Try the other EVA port and keep the newline in the command. |
 | The ports disappear after `OPEN`. | Give Windows a few seconds to mount the resource drive. Check **This PC** for a new removable drive containing `local/EmojiMapList.json`. |
 | The swap tool reports a CRC or backup mismatch. | Check that the backup came from the same EVA and compare its resource version. If the expression was already customized, restore its saved original before trying another swap. |
+| EVA reports `VERSION=0.0.16` instead of `0.0.14`. | The [contributed 0.0.16 sample](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2) has the same `EmojiMapList.json`, while `C00000111`–`C00000116` moved from `434×500` (`45/53/15` frames) to `384×448` (`27/52/16` frames) and `FirstActivation.json` is `390×450` (`0–125` frames). Run `tools/adapt_pack_compat.py` against your backup to scale and resample mismatched assets into a separate output folder. |
 | EVA still displays the same expression. | Reconnect after safely ejecting the drive, then trigger the selected expression through the paired car. The USB resource view is for accessing files. |
+
+## Adapting packs for EVA `0.0.16`
+
+Run from the repository root with Python 3.9+. Use a source folder containing `pack.json` and a complete stock backup including `version.txt`, the map, the resource list and all available assets. Choose a new output folder outside both inputs. Existing output folders are never reused.
+
+The tool verifies the source hashes and target CRCs. It fits and resamples mismatched JPEG sequences and adjusts canvas size and timing for supported vector Lottie files. The output gets its own manifest and standalone installer. Use `--dry-run` to check the conversion without writing files.
+
+```powershell
+python -m pip install "Pillow>=9.1"
+python tools/adapt_pack_compat.py --pack '.\eva-night' --target '.\eva-backup' --output '.\eva-night-0016'
+```
+
+Review `eva-night-0016/compat-report.json` before deployment. For the [Night example](night.md) expect 113 unchanged, 7 adapted and 9 absent on the stock target. Confirm the EVA drive letter and replace H in `python .\eva-night-0016\install.py install H:\`. Keep the generated folder together with its automatic backup. To restore, use `python .\eva-night-0016\install.py restore H:\` from the same repository root.
+
+The original downloads retain their original installers and version requirements. The adapter uses the resource version in the target backup. Do not change version labels manually.
 
 ## Case study · The first JoJo pack
 

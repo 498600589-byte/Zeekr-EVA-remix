@@ -16,6 +16,64 @@ LIST = Path("EmojiList.json")
 MAP = Path("local/EmojiMapList.json")
 SAFE = re.compile(r"(?:[A-Za-z0-9_]+\.json|jpg_merge/([A-Za-z0-9_]+)/\1_merged\.dat)")
 
+VERSIONS = {"0.0.14", "0.0.16"}
+EXTRAS = {name.lower() + ".json" for name in (
+    "ActingCute", "AirConditioner", "Connect", "CopilotListenIn", "FirstActivation",
+    "L00000078", "L00000081", "LabourDay", "MainListenIn", "SaxStart", "SaxLoop", "SaxEnd"
+)} | {"dragonboatfestival_merged.dat"}
+
+
+def resource_version(volume):
+    versions = [line[8:] for line in (volume / "version.txt").read_text(
+        encoding="utf-8-sig").splitlines() if line.startswith("VERSION=")]
+    if len(versions) != 1 or versions[0] not in VERSIONS:
+        raise ValueError("Unsupported or ambiguous EVA resource version.")
+    return versions[0]
+
+
+def pack_version(spec):
+    # Legacy family packs predate the version field and shipped for .14 only.
+    declared = spec.get("resource_version", "0.0.14")
+    version = spec.get("adapted_for_version", declared)
+    if declared not in VERSIONS or version not in VERSIONS:
+        raise ValueError("Unsupported pack version.")
+    return version
+
+
+def validate_files(spec, mapping):
+    if digest(mapping) != spec["map_sha256"]:
+        raise ValueError("EVA expression map differs.")
+    rows = json.loads(mapping)["data"]
+    allowed = {row["name"].lower() + (".json" if row["type"] == 0 else "_merged.dat")
+               for row in rows}
+    files = spec["files"]
+    if not isinstance(files, dict) or not files:
+        raise ValueError("Empty or invalid pack manifest.")
+    names = set()
+    for key in files:
+        path = Path(key)
+        name = path.name.lower()
+        if not SAFE.fullmatch(key) or name in names or name == LIST.name.lower() or any(
+                part.rstrip(". ").upper().split(".")[0] in RESERVED for part in path.parts):
+            raise ValueError(f"Invalid pack entry {key}")
+        names.add(name)
+    # The thirteen auxiliary assets are a fixed extension of the full 116-slot pack.
+    if not names <= allowed and not (len(allowed) == 116 and names == allowed | EXTRAS):
+        raise ValueError("Unknown or incomplete compatibility file set.")
+
+
+RESERVED = {"CON", "PRN", "AUX", "NUL"} | {
+    f"{kind}{i}" for kind in ("LPT", "COM") for i in range(1, 10)
+}
+
+
+def checked_path(base, path):
+    candidate = base / path
+    if candidate.resolve() != candidate.absolute():
+        raise ValueError(f"Linked resource path: {path}")
+    return candidate
+
+
 def digest(data):
     return sha256(data).hexdigest() if data is not None else None
 
@@ -52,15 +110,17 @@ def lock(base):
 
 def deploy(package,volume,backup,restore=False):
     package,volume,backup=(Path(p).resolve() for p in (package,volume,backup))
-    if backup.is_relative_to(volume) or volume.is_relative_to(backup):
+    if (backup.is_relative_to(volume) or volume.is_relative_to(backup) or
+            package.is_relative_to(volume) or volume.is_relative_to(package)):
         raise ValueError("Choose a separate PC folder for the backup.")
     spec=json.loads((package/"pack.json").read_bytes())
     mapping=(volume/MAP).read_bytes()
-    if digest(mapping)!=spec["map_sha256"] or "VERSION=0.0.14" not in (volume/"version.txt").read_text(encoding="utf-8-sig").splitlines():
-        raise ValueError("EVA version or expression map differs.")
-    rows=json.loads(mapping)["data"]
-    allowed={row["name"].lower()+(".json" if row["type"]==0 else "_merged.dat") for row in rows}
-    base=volume/BASE
+    version = resource_version(volume)
+    if version != pack_version(spec):
+        raise ValueError(f"EVA {version} does not match pack {pack_version(spec)}.")
+    validate_files(spec, mapping)
+    base = checked_path(volume, BASE)
+    checked_path(base, LIST)
     with lock(base):
         original={LIST:(base/LIST).read_bytes()}
         registry=json.loads(original[LIST])
@@ -68,9 +128,8 @@ def deploy(package,volume,backup,restore=False):
         files={}
         for key,expected in spec["files"].items():
             p=Path(key)
-            if not SAFE.fullmatch(key) or p.name.lower() not in allowed or p==LIST:
-                raise ValueError(f"Invalid pack entry {key}")
-            data=(package/BASE/p).read_bytes()
+            checked_path(base, p)
+            data=checked_path(package/BASE, p).read_bytes()
             if digest(data)!=expected:
                 raise ValueError(f"Pack checksum mismatch: {key}")
             files[p]=data
@@ -91,10 +150,10 @@ def deploy(package,volume,backup,restore=False):
                     hashes[p.as_posix()]=digest(data)
                     if data is not None:
                         replace(data,stage/p)
-                (stage/"snapshot.json").write_bytes(encode({"pack":identity,"hashes":hashes}))
+                (stage/"snapshot.json").write_bytes(encode({"pack":identity,"hashes":hashes,"version":version}))
                 os.rename(stage,backup)
         snap=json.loads((backup/"snapshot.json").read_bytes())
-        if snap["pack"]!=identity:
+        if snap["pack"]!=identity or snap.get("version",version)!=version:
             raise ValueError("Select the matching backup folder.")
         saved={p:read(backup/p) for p in original}
         if any(digest(data)!=snap["hashes"][p.as_posix()] for p,data in saved.items()):

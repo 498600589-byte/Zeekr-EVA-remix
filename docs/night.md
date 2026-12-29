@@ -35,7 +35,7 @@ ZIP SHA-256 `506978acc8011d8ed059dcdbba58b47a3af6821185aaa69ebbda5d377b0973dd`
 
 ## 安装与还原
 
-解压到电脑上的单独目录，保留完整目录。Windows 需 Python 3.9 或以上。在 install.py 所在目录打开 PowerShell。下面以 H 盘为例，使用前核对实际 EVA 可移动盘盘符。请在车辆停稳后操作。
+以下命令适用于资源版本 `0.0.14`。`0.0.16` 请先按文末说明生成专用副本。解压到电脑上的单独目录，保留完整目录。Windows 需 Python 3.9 或以上。在 install.py 所在目录打开 PowerShell。下面以 H 盘为例，使用前核对实际 EVA 可移动盘盘符。请在车辆停稳后操作。
 
 ```powershell
 python .\install.py install H:\
@@ -48,3 +48,28 @@ python .\install.py restore H:\
 ```
 
 请勿将 local 文件夹直接覆盖到设备。手工覆盖会漏掉资源清单校验更新。还原操作恢复的是安装前的状态。
+
+## 0.0.16 兼容说明
+
+感谢 [rain-0](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2) 提供设备规格和适配工具。在车友提供的 `0.0.16` 样本中，映射表与 `0.0.14` 相同，以下资源规格有变化。
+
+- `C00000111`～`C00000116`（紫色喇叭）：`0.0.16` 原厂已统一为 `384×448`（`27 / 52 / 16` 帧），而本包按 `0.0.14` 规格为 `434×500`（`45 / 53 / 15` 帧）。
+- `FirstActivation.json`（初次唤醒）：`0.0.16` 原厂为 `390×450`、`0–125` 帧（`25 fps`），本包为 `384×448`、`0–91` 帧（`25 fps`）。
+- 其余 113 个已有文件规格完全一致；9 个补位文件（`SeatVentilation`、`C00000094`～`C00000099`、`L00000106`、`C00000109`）在 `0.0.16` 中同样未投放。
+
+在仓库根目录运行，使用 Python 3.9+。将原版夜巡解压至 `eva-night`，将完整原厂资源盘备份至 `eva-backup`，其中应包含 `version.txt`、`local/EmojiMapList.json` 和 `local/emoji` 下的清单与原始文件。输出目录必须是新的独立目录。
+
+```powershell
+python -m pip install "Pillow>=9.1"
+python tools/adapt_pack_compat.py --pack '.\eva-night' --target '.\eva-backup' --output '.\eva-night-0016'
+```
+
+先查看生成目录里的 `compat-report.json`，上述夜巡样本应有 113 项不变、7 项转换、9 项补位。生成的 `install.py` 支持 116 项主表及 13 项兼容文件。确认盘符后从仓库根目录执行安装，下面以 H 盘为例。
+
+~~~powershell
+python .\eva-night-0016\install.py install H:\
+~~~
+
+保留 `eva-night-0016` 整个目录及其自动生成的 `backup`。需要回退时，运行 `python .\eva-night-0016\install.py restore H:\`。再次转换请另选一个新目录。版本、清单或校验值不匹配时请停止，重新核对完整原包和原厂备份。
+
+离线测试使用正式夜巡包、0.0.14 备份副本和按车友规格构建的 0.0.16 副本，覆盖 129 项安装、回读与还原。
