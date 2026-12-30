@@ -2,6 +2,11 @@
 
 第一次使用，请先阅读 [Windows 连接、备份与还原指南](eva-setup.md)。
 
+## 车友共创与设备适配
+
+- [皮卡丘 131 项完整版](车友共创/皮卡丘.md) · 先确认 0.0.14 资源盘已有两张温度告警图和对应登记，再查看安装与还原步骤。
+- [夜巡 0.0.16 适配](night.md#0016-兼容说明) · 使用自己的原厂备份转换夜巡资源。其他主题按各自的版本说明安装。
+
 ## 奶龙 v2.5.1 与六款 v2.5.0 设备包
 
 [下载奶龙圆润版 v2.5.1](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip) · [安装与回退](../表情包/奶龙/#安装与还原) · [旧版 v2.5.0 下载](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-yellow-128.zip)

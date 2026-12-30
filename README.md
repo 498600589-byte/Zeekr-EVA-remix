@@ -4,6 +4,13 @@
 
 [![一路喜气洋洋。欢迎吉利旗下各品牌的车友，过年好！](使用说明/assets/remix3/welcome.jpg)](https://498600589-byte.github.io/Zeekr-EVA-remix/)
 
+## 特别鸣谢 · 车友共创
+
+| 贡献者 | 带给大家的更新 |
+| :--- | :--- |
+| <a href="https://github.com/heog12ahang2321-boop"><img src="https://avatars.githubusercontent.com/u/365882900?v=4&amp;s=80" alt="" width="36" height="36" align="middle"> <strong>@heog12ahang2321-boop</strong></a> | 分享了[皮卡丘 131 项完整版](使用说明/车友共创/皮卡丘.md)。精灵球从纪念标志中滚出，开球后接上主驾迎宾。[查看投稿](https://github.com/498600589-byte/Zeekr-EVA-remix/issues/3) |
+| <a href="https://github.com/rain-0"><img src="https://avatars.githubusercontent.com/u/47851758?v=4&amp;s=80" alt="" width="36" height="36" align="middle"> <strong>@rain-0</strong></a> | 提供了 EVA 0.0.16 资源规格和[适配工具](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2)，让夜巡表情能按车友自己的原厂备份转换。[查看适配说明](使用说明/night.md#0016-兼容说明) |
+
 谢谢大家把 EVA 带上车，分享孩子看见它眨眼时的笑声，也一次次告诉我们哪里还能做得更好。祝吉利旗下各品牌的车友和家人羊年平安顺遂，出发有好景，回家有灯火，日子红红火火，事业蒸蒸日上！
 
 ## 奶龙圆润版 · v2.5.1
@@ -65,6 +72,6 @@
 
 每套覆盖 116 个主编号和 13 个兼容文件，共 **128 项动态 + 1 项单帧绑定提示（001）**。同一动作的不同阶段按占用的编号分别计数。奶龙的 128 项动态中含 8 项原厂提示。
 
-车友自制，非官方项目。请先完整备份资源盘，再按各主题说明安装。夜巡的其他资源规格请看[夜巡适配指南](使用说明/night.md#0016-兼容说明)。感谢 [rain-0](https://github.com/498600589-byte/Zeekr-EVA-remix/pull/2) 贡献适配工具。
+车友自制，非官方项目。请先完整备份资源盘，再按各主题说明安装。夜巡的其他资源规格请看[夜巡适配指南](使用说明/night.md#0016-兼容说明)。
 
 [Windows 安装与还原 / Setup](使用说明/eva-setup.md) · [所有历史发布 / Releases](https://github.com/498600589-byte/Zeekr-EVA-remix/releases) · 阿糕在路上
