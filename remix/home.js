@@ -9,7 +9,33 @@ let running = !reduced.matches, scene = scenes.has(params.get('scene')) ? params
 let night = params.get('night') === 'trial' ? 'trial' : 'classic'
 let clips, originals, detail, slow = false
 const selected = (role, id) => role === 'night' && night === 'classic' ? originals.find(d=>d.id===id) : clips.find(d=>d.role===role && d.id===id)
-const label = d => d.role==='night' ? (night==='classic' ? '夜巡 · 经典版' : '夜巡 · 新版试作') : d.roleTitle
+const label = d => {
+  if(d.role==='night')return night==='classic' ? '夜巡 · 经典版' : '夜巡 · 新版试作'
+  if(d.role==='manga')return d.roleTitle+' · 六幕概念版'
+  return d.roleTitle
+}
+function setupJojoPreview(){
+  const motion=$('jojo-motion'), still=$('jojo-still'), toggle=$('jojo-toggle')
+  if(!motion || !still || !toggle)return
+  const context=still.getContext('2d')
+  if(!context)return
+  function display(stopped){
+    // A GIF drawn into a canvas supplies its default frame.
+    if(stopped)context.drawImage(motion,0,0,still.width,still.height)
+    motion.hidden=stopped
+    still.hidden=!stopped
+    toggle.textContent=stopped?'看动图':'看静帧'
+  }
+  function ready(){
+    display(reduced.matches)
+    toggle.hidden=false
+    toggle.onclick=()=>display(!motion.hidden)
+    reduced.addEventListener('change',e=>display(e.matches))
+  }
+  if(motion.complete && motion.naturalWidth)ready()
+  else motion.addEventListener('load',ready,{once:true})
+}
+setupJojoPreview()
 function persist(){
   const url = new URL(location.href)
   url.searchParams.set('scene',scene)
@@ -73,7 +99,7 @@ function changeCard(card,role){
   monitor.observe(clip)
   preview.setAttribute('aria-label','放大查看'+label(d)+' · '+d.name)
   preview.onclick=()=>openViewer(d)
-  card.querySelector('strong').textContent=d.roleTitle
+  card.querySelector('strong').textContent=role==='manga' ? 'JOJO · 概念版' : d.roleTitle
   if(role!=='night')card.querySelector('small').textContent=d.name
   else card.querySelectorAll('.tags button').forEach(b=>b.setAttribute('aria-pressed',b.value===night))
 }

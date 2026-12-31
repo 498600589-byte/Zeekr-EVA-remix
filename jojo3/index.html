@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JOJO 漫画动态版 3.0 · Zeekr EVA Remix</title>
+<meta name="description" content="按编号和名称查找 JOJO 3.0 的 128 段动态表情与一张绑定提示。用实包回放开机、迎宾、听歌等场景。">
+<meta name="theme-color" content="#18161e">
+<style>
+*{box-sizing:border-box}html{--ink:#18161e;--paper:#fffbf0;--gold:#ffdd4e;--pink:#f1486b;color:var(--ink);background:#efeadd;font:16px/1.5 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif}body,h1,h2,p{margin:0}body{background:radial-gradient(#18161e18 .7px,transparent 1px) 0 0/5px 5px;min-height:100vh;padding-bottom:26px}
+button,input{font:inherit;color:inherit}button,a{touch-action:manipulation;cursor:pointer;text-decoration:none;color:inherit}button{border:none;background:none;padding:0;font-weight:650}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid #4283ec;outline-offset:2px}a:hover{text-decoration:underline}svg{width:1.2em;height:1.2em;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1160px,92vw);margin:auto}.row,nav,.brand,.cta,.player-head,.controls,.catalog-head,.search,.entry,.filters,.quick,.subline{display:flex;align-items:center}header{background:var(--ink);color:var(--paper)}nav{min-height:64px;justify-content:space-between;gap:15px;font-size:14px;font-weight:650}.brand,.cta{gap:10px}.brand b{font:italic 900 18px/1.15 Arial,sans-serif;letter-spacing:.015em}.brand b span{color:var(--gold)}.cta{padding:8px 16px;color:var(--ink);background:var(--gold);border-radius:5px;font-size:14px}
+.row{justify-content:space-between;gap:12px;padding:25px 0 18px}h1{font-size:clamp(24px,3vw,38px);font-weight:950;line-height:1.2;letter-spacing:-.03em}h1 i{font:italic 1000 1.23em/1 Impact,"Arial Black",sans-serif;letter-spacing:-.03em}h1 span{display:inline-block;transform:rotate(-4deg);background:var(--pink);padding:4px 9px 3px;vertical-align:middle;color:white;font:bold italic 18px/1.1 Arial;letter-spacing:0;border:2px solid var(--ink);box-shadow:2px 2px var(--ink);margin-left:6px}
+.subline{gap:8px;font-weight:600;font-size:14px}main{display:grid;grid-template-columns:1.12fr 1fr;gap:24px}.panel{background:var(--paper);border:3px solid var(--ink);border-radius:12px;box-shadow:4px 5px var(--ink);min-width:0;overflow:hidden}
+.viewer{background:var(--ink);color:var(--paper)}.player-head{min-height:66px;padding:12px 19px;gap:14px;justify-content:space-between}.player-head h2{font-size:22px;line-height:1.2;flex:1}.id{font:bold italic 23px/1.2 Arial;padding:3px 11px;color:var(--ink);background:var(--gold);transform:skew(-8deg)}
+#meta{font-size:13px;color:#d0cdd9;font-variant-numeric:tabular-nums}
+.stage{position:relative;display:grid;place-items:center;padding:14px 5%;background:radial-gradient(#fdf7ae40 .8px,transparent 1.4px) 0 0/5px 5px,repeating-conic-gradient(from 22deg,#e84161 0deg 5deg,#ff6581 5deg 8deg,#e84161 8deg 12deg,#a32243 12deg 14deg)}
+#screen{width:min(97%,490px);display:grid;place-items:center;aspect-ratio:7/6;border-radius:14%;position:relative;background:black;box-shadow:0 0 0 4px var(--ink),0 0 0 6px #fff8d2;overflow:hidden}
+#screen>*{width:100%;height:100%;position:absolute;object-fit:contain}.status{display:none;position:absolute;bottom:8px;max-width:85%;text-align:center;padding:4px 13px;font-size:13px;background:#19151fe8;color:white;border-radius:6px}.status:not(:empty){display:block}
+.controls{padding:14px 12px 12px;gap:8px;justify-content:center}.controls button{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:42px;border-radius:5px;min-width:50px;font-size:14px;padding:0 10px}.controls button:not(:disabled):hover{box-shadow:inset 0 0 0 1px var(--gold)}#play{background:var(--gold);color:var(--ink);min-width:95px}#cycle{background:#33303b}#cycle[aria-pressed=true]{color:var(--gold);outline:1px solid var(--gold)}
+.quick{justify-content:center;gap:12px;flex-wrap:wrap;border-top:1px solid #48444d;padding:12px 9px;font-size:13px;color:#eee8de}.quick button{padding:4px 5px}.quick button[aria-current=true],.quick button:hover{color:var(--gold)}
+.catalog{display:flex;flex-direction:column;padding:20px;position:relative}.catalog-head{justify-content:space-between;gap:8px;margin-bottom:13px}.catalog-head h2{font-size:21px}#total{font:bold 16px Consolas,monospace;color:#685e65}.search{background:white;border:2px solid var(--ink);border-radius:7px;gap:8px;padding:0 12px;height:45px}#search{background:none;border:none;min-width:0;flex:1;padding:8px 0}#search:focus{outline:none}.search:focus-within{box-shadow:0 0 0 3px #f9cf32}
+.filters{gap:6px;flex-wrap:wrap;margin:13px 0 15px}.filters button{font-size:13px;min-height:32px;background:#ede8dc;padding:4px 11px;border-radius:5px}.filters button[aria-pressed=true]{background:var(--ink);color:var(--gold)}.filters button:hover{box-shadow:inset 0 0 0 1px}
+#results{flex:1;position:relative;border-top:2px solid var(--ink);min-height:228px}#entries{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;scrollbar-color:#827a70 #f0eadf;scrollbar-width:thin;padding-right:6px}.entry{width:100%;gap:13px;min-height:48px;text-align:left;padding:8px 12px;border-bottom:1px solid #ded9ce;font-size:15px}.entry:focus-visible{outline-offset:-3px}.entry .n{font:italic 700 15px/1.4 Consolas,monospace;color:#726977;letter-spacing:.04em}.entry .time{margin-left:auto;color:#746976;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}.entry[aria-current=true]{background:var(--gold);box-shadow:inset 5px 0 var(--ink)}.entry[aria-current=true] span{color:var(--ink)}.entry:hover:not([aria-current=true]){background:#f4efdd}.empty{text-align:center;padding:34px 0;color:#655c59}.empty button{margin-top:8px;text-decoration:underline}
+footer{display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;font-size:13px;color:#5d5558;padding:24px 0 0}footer a{text-decoration:underline;text-underline-offset:3px;font-weight:bold}
+@media(max-width:920px){main{gap:16px;grid-template-columns:1.1fr 1fr}.catalog{padding:14px}.player-head{gap:10px;padding:10px 12px;min-height:56px}.player-head h2{font-size:17px}.id{font-size:18px}#meta{font-size:11px}.controls{gap:3px;padding:11px 3px}.controls button{padding:0 7px;font-size:13px}#play{min-width:75px}.quick{gap:7px;padding:9px 4px}.filters{gap:5px}.filters button{padding:4px 8px}.entry{gap:8px;padding:8px;font-size:14px}.subline{font-size:12px}.stage{padding:15px 6%}}
+@media(max-width:760px){.wrap{width:min(92vw,540px)}nav{min-height:54px}.cta{padding:7px 10px;gap:5px;font-size:12px}.brand{gap:5px}.brand b{font-size:15px}main{display:flex;flex-direction:column;gap:18px}.row{flex-wrap:wrap;padding:17px 0 12px;gap:7px}.subline{width:100%}.panel{border-width:2px;box-shadow:3px 4px var(--ink)}.stage{padding:13px 5%}#screen{width:min(92%,385px)}.catalog{padding:13px}#results{min-height:315px}.catalog-head{margin-bottom:10px}.catalog-head h2{font-size:18px}.quick{justify-content:space-evenly;gap:0}.quick button{font-size:12px}.filters{margin:10px 0}.controls{justify-content:space-evenly}.controls button{font-size:13px;padding:0 4px;min-width:42px}.controls button svg{width:14px}#play{min-width:68px}.entry{min-height:44px}footer{font-size:12px}h1 span{font-size:15px}}
+@media(max-width:370px){#meta{font-size:10px}.player-head h2{font-size:15px}.player-head{gap:6px;padding:9px 7px}.id{padding:3px 7px}.controls button{gap:0}.catalog{padding:11px}.entry{font-size:13px}.filters button{font-size:12px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="../" aria-label="返回 Zeekr EVA Remix 主页"><svg viewBox="0 0 24 24"><path d="M19 12H4m7-7-7 7 7 7"/></svg><b>EVA <span>REMIX</span></b></a><a class="cta" href="https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>下载设备包</a></nav></header>
+<div class="wrap">
+<div class="row"><h1><i>JOJO</i> 漫画动态版 <span>3.0</span></h1><p class="subline">实包回放　128 项动态 · 1 张绑定提示</p></div>
+<main>
+<section aria-label="表情回放" class="viewer panel">
+<div class="player-head"><span class="id" id="number">026</span><h2 id="title">开机</h2><span id="meta"></span></div>
+<div class="stage"><div id="screen" role="img" aria-label="开机"></div><div role="status" id="status" class="status"></div></div>
+<div class="controls">
+<button id="prev" aria-label="上一条"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>上一条</button>
+<button id="play" disabled>载入中</button>
+<button id="next" aria-label="下一条">下一条<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<button id="cycle" aria-pressed="false" title="按当前筛选结果连续播放">连播</button>
+</div>
+<div class="quick" id="quick" aria-label="常用场景"></div>
+</section>
+<section class="panel catalog" aria-labelledby="catalog">
+<div class="catalog-head"><h2 id="catalog">表情目录</h2><div id="total" aria-live="polite"></div></div>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="搜编号、名称，如 026、听歌" aria-label="按编号或名称搜索" autocomplete="off"></label>
+<div class="filters" id="filters" aria-label="场景分类"></div>
+<div id="results"><div id="entries" tabindex="-1"></div></div>
+</section>
+</main>
+<footer><p>适用 EVA 资源版本 0.0.14 · 安装前请完整备份资源盘</p><a href="https://github.com/498600589-byte/Zeekr-EVA-remix">Zeekr EVA Remix · GitHub ↗</a></footer>
+</div>
+<script src="lottie.min.js"></script>
+<script>
+'use strict';
+const slots = [{"id":1,"title":"未连接","group":"开机待机","frames":1,"fps":25,"path":"001-7e9f6a1e5a.json","w":448,"h":384,"name":"Disconnect"},{"id":2,"title":"蓝紫边框眨眼","group":"开机待机","frames":125,"fps":25,"path":"002-cd95dc185b.mp4","w":448,"h":384,"name":"scjh"},{"id":3,"title":"连接中","group":"开机待机","frames":40,"fps":25,"path":"003-e415664249.mp4","w":448,"h":384,"name":"ljz"},{"id":4,"title":"眨眼","group":"开机待机","frames":100,"fps":25,"path":"004-eb1daf3443.json","w":450,"h":390,"name":"Blink"},{"id":5,"title":"无聊","group":"开机待机","frames":56,"fps":25,"path":"005-bdc22f1e5e.json","w":450,"h":390,"name":"Boring"},{"id":6,"title":"主驾聆听 · 开始","group":"问候聆听","frames":42,"fps":25,"path":"006-dbf9aa2318.json","w":448,"h":384,"name":"DriverListenStart"},{"id":7,"title":"主驾聆听 · 持续","group":"问候聆听","frames":43,"fps":25,"path":"007-37e37222b1.json","w":448,"h":384,"name":"DriverListenLoop"},{"id":8,"title":"主驾聆听 · 结束","group":"问候聆听","frames":14,"fps":25,"path":"008-cd1936a77e.json","w":448,"h":384,"name":"DriverListenEnd"},{"id":9,"title":"副驾聆听 · 开始","group":"问候聆听","frames":42,"fps":25,"path":"009-7c13729049.json","w":448,"h":384,"name":"CopilotListenStart"},{"id":10,"title":"副驾聆听 · 持续","group":"问候聆听","frames":43,"fps":25,"path":"010-4d8413886b.json","w":448,"h":384,"name":"CopilotListenLoop"},{"id":11,"title":"副驾聆听 · 结束","group":"问候聆听","frames":14,"fps":25,"path":"011-bd0f0dfe8b.json","w":448,"h":384,"name":"CopilotListenEnd"},{"id":12,"title":"主驾迎宾","group":"问候聆听","frames":112,"fps":25,"path":"012-acc9d58775.json","w":450,"h":390,"name":"MainWelcome"},{"id":13,"title":"副驾迎宾","group":"问候聆听","frames":112,"fps":25,"path":"013-a620964b1a.json","w":450,"h":390,"name":"CopilotWelcome"},{"id":14,"title":"拜拜","group":"问候聆听","frames":49,"fps":25,"path":"014-4381243c2a.json","w":450,"h":390,"name":"ByeBye"},{"id":15,"title":"跳舞 · 开始","group":"音乐舞蹈","frames":33,"fps":25,"path":"015-01d497380d.mp4","w":448,"h":384,"name":"DanceStart"},{"id":16,"title":"跳舞 · 持续","group":"音乐舞蹈","frames":45,"fps":25,"path":"016-2bcab315f9.mp4","w":448,"h":384,"name":"DanceLoop"},{"id":17,"title":"跳舞 · 结束","group":"音乐舞蹈","frames":12,"fps":25,"path":"017-7b1b8cafae.mp4","w":448,"h":384,"name":"DanceEnd"},{"id":18,"title":"萨克斯 · 开始","group":"音乐舞蹈","frames":43,"fps":25,"path":"018-63f9c19810.mp4","w":448,"h":384,"name":"saxstart"},{"id":19,"title":"萨克斯 · 持续","group":"音乐舞蹈","frames":74,"fps":25,"path":"019-69b062fab7.mp4","w":448,"h":384,"name":"saxloop"},{"id":20,"title":"萨克斯 · 结束","group":"音乐舞蹈","frames":14,"fps":25,"path":"020-2126ba079f.mp4","w":448,"h":384,"name":"saxend"},{"id":21,"title":"风扇送风","group":"用车提示","frames":121,"fps":25,"path":"021-ecec958964.mp4","w":448,"h":384,"name":"kt"},{"id":22,"title":"左看右看","group":"心情日常","frames":81,"fps":25,"path":"022-261f700349.json","w":448,"h":384,"name":"Look"},{"id":23,"title":"玩游戏","group":"心情日常","frames":102,"fps":25,"path":"023-607b6312cf.mp4","w":448,"h":384,"name":"PlayGames"},{"id":24,"title":"睡觉","group":"开机待机","frames":127,"fps":25,"path":"024-34987a407f.json","w":448,"h":384,"name":"Sleeping"},{"id":25,"title":"醒来","group":"开机待机","frames":62,"fps":25,"path":"025-88a981c2ef.json","w":448,"h":384,"name":"WakingUp"},{"id":26,"title":"开机","group":"开机待机","frames":106,"fps":25,"path":"026-17e30c203c.mp4","w":448,"h":384,"name":"PowerOn"},{"id":27,"title":"地图导航","group":"用车提示","frames":81,"fps":25,"path":"027-25cf4619da.json","w":448,"h":384,"name":"NavigationMap"},{"id":28,"title":"车窗","group":"用车提示","frames":116,"fps":25,"path":"028-d386556dda.json","w":448,"h":384,"name":"CarWindow"},{"id":29,"title":"座椅","group":"用车提示","frames":116,"fps":25,"path":"029-8e43e571de.json","w":448,"h":384,"name":"Seat"},{"id":30,"title":"座椅通风","group":"用车提示","frames":116,"fps":25,"path":"030-716140851e.json","w":448,"h":384,"name":"SeatVentilation"},{"id":31,"title":"出汗","group":"心情日常","frames":97,"fps":25,"path":"031-c7b0295204.json","w":448,"h":384,"name":"Sweat"},{"id":32,"title":"搓手","group":"心情日常","frames":127,"fps":25,"path":"032-04911a0d2f.mp4","w":448,"h":384,"name":"RubHands"},{"id":33,"title":"充电 · 开始","group":"用车提示","frames":10,"fps":25,"path":"033-c0d6471ee2.mp4","w":448,"h":384,"name":"StartChargeIn"},{"id":34,"title":"充电 · 持续","group":"用车提示","frames":64,"fps":25,"path":"034-31a933c9f7.mp4","w":448,"h":384,"name":"StartChargeLoop"},{"id":35,"title":"充电 · 收尾","group":"用车提示","frames":12,"fps":25,"path":"035-5a5a635b14.mp4","w":448,"h":384,"name":"StartChargeEnd"},{"id":36,"title":"充电完成","group":"用车提示","frames":62,"fps":25,"path":"036-16161eb1f2.mp4","w":448,"h":384,"name":"ChargeFinish"},{"id":37,"title":"安全带提醒","group":"用车提示","frames":72,"fps":25,"path":"037-6f956ed283.json","w":448,"h":384,"name":"SafetyBelt"},{"id":38,"title":"超速提醒","group":"用车提示","frames":126,"fps":25,"path":"038-4e0f81fb54.mp4","w":448,"h":384,"name":"Overspeed"},{"id":39,"title":"放风筝","group":"心情日常","frames":126,"fps":25,"path":"039-44108f6619.mp4","w":448,"h":384,"name":"Kite"},{"id":40,"title":"疲劳提醒","group":"用车提示","frames":126,"fps":25,"path":"040-b3fd2bfad3.json","w":448,"h":384,"name":"FatigueAlert"},{"id":41,"title":"分心提醒","group":"用车提示","frames":126,"fps":25,"path":"041-35744aee4c.json","w":448,"h":384,"name":"DistractionAlert"},{"id":42,"title":"向上看","group":"心情日常","frames":108,"fps":25,"path":"042-d5b88b8b20.json","w":448,"h":384,"name":"LookUp"},{"id":43,"title":"向下看","group":"心情日常","frames":108,"fps":25,"path":"043-7827f4c75d.json","w":448,"h":384,"name":"LookDown"},{"id":44,"title":"吃水果","group":"心情日常","frames":135,"fps":25,"path":"044-4d26b01f60.mp4","w":448,"h":384,"name":"EeatFruits"},{"id":45,"title":"看书","group":"心情日常","frames":88,"fps":25,"path":"045-47013b638e.mp4","w":448,"h":384,"name":"Book"},{"id":46,"title":"打哈欠","group":"心情日常","frames":126,"fps":25,"path":"046-b119581e21.json","w":448,"h":384,"name":"Yawn"},{"id":47,"title":"早安","group":"问候聆听","frames":82,"fps":25,"path":"047-2facea4d75.mp4","w":448,"h":384,"name":"GoodMorning"},{"id":48,"title":"午安","group":"问候聆听","frames":82,"fps":25,"path":"048-b281202982.mp4","w":448,"h":384,"name":"GoodNoon"},{"id":49,"title":"月亮问候","group":"问候聆听","frames":82,"fps":25,"path":"049-735b24dd0f.mp4","w":448,"h":384,"name":"GoodAfternoon"},{"id":50,"title":"开心","group":"心情日常","frames":91,"fps":25,"path":"050-0afdb9aec7.json","w":448,"h":384,"name":"Happy"},{"id":51,"title":"卖萌","group":"心情日常","frames":133,"fps":25,"path":"051-90e3f4cde4.mp4","w":448,"h":384,"name":"ActingCute"},{"id":52,"title":"害羞","group":"心情日常","frames":102,"fps":25,"path":"052-44ad337e6a.mp4","w":448,"h":384,"name":"Shy"},{"id":53,"title":"香氛","group":"用车提示","frames":116,"fps":25,"path":"053-f3c56531c6.json","w":448,"h":384,"name":"Aromatherapy"},{"id":54,"title":"方向盘加热","group":"用车提示","frames":116,"fps":25,"path":"054-b771cbb57c.json","w":448,"h":384,"name":"HeatStrWhl"},{"id":55,"title":"性能模式","group":"用车提示","frames":113,"fps":25,"path":"055-51bb417aef.mp4","w":448,"h":384,"name":"DrivePerformanc"},{"id":56,"title":"经济模式","group":"用车提示","frames":113,"fps":25,"path":"056-4b9d95d627.mp4","w":448,"h":384,"name":"DriveEconomic"},{"id":57,"title":"舒适模式","group":"用车提示","frames":113,"fps":25,"path":"057-3e6c39d571.mp4","w":448,"h":384,"name":"DriveComfort"},{"id":58,"title":"听歌 · 开始","group":"音乐舞蹈","frames":34,"fps":25,"path":"058-8db4582efa.json","w":448,"h":384,"name":"MusicStart"},{"id":59,"title":"听歌 · 持续","group":"音乐舞蹈","frames":58,"fps":25,"path":"059-eef5637ef7.json","w":448,"h":384,"name":"MusicLoop"},{"id":60,"title":"听歌 · 结束","group":"音乐舞蹈","frames":31,"fps":25,"path":"060-1f03a4a410.json","w":448,"h":384,"name":"MusicEnd"},{"id":61,"title":"打鼓 · 开始","group":"音乐舞蹈","frames":33,"fps":25,"path":"061-f4e2175840.json","w":448,"h":384,"name":"PlayDrumStart"},{"id":62,"title":"打鼓 · 持续","group":"音乐舞蹈","frames":56,"fps":25,"path":"062-74cebe9cb5.json","w":448,"h":384,"name":"PlayDrumLoop"},{"id":63,"title":"打鼓 · 结束","group":"音乐舞蹈","frames":12,"fps":25,"path":"063-1da5739418.json","w":448,"h":384,"name":"PlayDrumEnd"},{"id":64,"title":"唱歌 · 开始","group":"音乐舞蹈","frames":23,"fps":25,"path":"064-70744749cc.mp4","w":448,"h":384,"name":"SingStart"},{"id":65,"title":"唱歌 · 持续","group":"音乐舞蹈","frames":52,"fps":25,"path":"065-53a6295e05.mp4","w":448,"h":384,"name":"SingLoop"},{"id":66,"title":"唱歌 · 结束","group":"音乐舞蹈","frames":27,"fps":25,"path":"066-5ee2abf232.mp4","w":448,"h":384,"name":"SingEnd"},{"id":67,"title":"哨兵模式","group":"用车提示","frames":110,"fps":25,"path":"067-698266f0a0.mp4","w":448,"h":384,"name":"SentinelMode"},{"id":68,"title":"来电提醒","group":"用车提示","frames":114,"fps":25,"path":"068-068b1fb7a3.mp4","w":448,"h":384,"name":"CallReminder"},{"id":69,"title":"电话中","group":"用车提示","frames":85,"fps":25,"path":"069-295a56e1fc.json","w":448,"h":384,"name":"Calling"},{"id":70,"title":"生日快乐","group":"节日","frames":97,"fps":25,"path":"070-af62a6c367.mp4","w":448,"h":384,"name":"Birthday"},{"id":71,"title":"中秋节","group":"节日","frames":207,"fps":25,"path":"071-30c8d59acb.mp4","w":448,"h":384,"name":"MidAutumnFestival"},{"id":72,"title":"劳动节","group":"节日","frames":158,"fps":25,"path":"072-5b9fd48818.mp4","w":448,"h":384,"name":"LabourDay"},{"id":73,"title":"新年","group":"节日","frames":112,"fps":25,"path":"073-10ae762060.mp4","w":448,"h":384,"name":"NewYear"},{"id":74,"title":"自适应巡航","group":"用车提示","frames":114,"fps":25,"path":"074-10941bcf8f.json","w":448,"h":384,"name":"ACC"},{"id":75,"title":"红色警示","group":"用车提示","frames":127,"fps":25,"path":"075-09f0da078d.mp4","w":448,"h":384,"name":"RCTADOW"},{"id":76,"title":"敲木鱼","group":"道具手势","frames":15,"fps":25,"path":"076-796afe7c82.mp4","w":448,"h":384,"name":"C00000076"},{"id":77,"title":"左手托光球","group":"道具手势","frames":104,"fps":25,"path":"077-17f435824a.mp4","w":448,"h":384,"name":"C00000077"},{"id":78,"title":"金色星光","group":"道具手势","frames":93,"fps":25,"path":"078-9d8f90eb90.mp4","w":448,"h":384,"name":"C00000078"},{"id":79,"title":"彩虹与星环","group":"道具手势","frames":178,"fps":25,"path":"079-9cf074bde5.mp4","w":448,"h":384,"name":"C00000079"},{"id":80,"title":"右手托水晶","group":"道具手势","frames":104,"fps":25,"path":"080-4fd51da34e.mp4","w":448,"h":384,"name":"C00000080"},{"id":81,"title":"金色星光","group":"道具手势","frames":93,"fps":25,"path":"081-437706741d.mp4","w":448,"h":384,"name":"C00000081"},{"id":82,"title":"双手指向","group":"道具手势","frames":36,"fps":25,"path":"082-59d4cefed7.mp4","w":448,"h":384,"name":"C00000082"},{"id":83,"title":"双手与星光","group":"道具手势","frames":81,"fps":25,"path":"083-a8df50c88d.mp4","w":448,"h":384,"name":"C00000083"},{"id":84,"title":"手势收回","group":"道具手势","frames":27,"fps":25,"path":"084-c11a7dde37.mp4","w":448,"h":384,"name":"C00000084"},{"id":85,"title":"橙色珠串 · 入场","group":"道具手势","frames":13,"fps":25,"path":"085-d2dd986e4d.mp4","w":448,"h":384,"name":"C00000085"},{"id":86,"title":"橙色珠串 · 持续","group":"道具手势","frames":118,"fps":25,"path":"086-287fedd56e.mp4","w":448,"h":384,"name":"C00000086"},{"id":87,"title":"橙色珠串 · 退场","group":"道具手势","frames":12,"fps":25,"path":"087-14ffc66cd9.mp4","w":448,"h":384,"name":"C00000087"},{"id":88,"title":"橙色珠串 · 入场","group":"道具手势","frames":13,"fps":25,"path":"088-7370a17993.mp4","w":448,"h":384,"name":"C00000088"},{"id":89,"title":"橙色珠串与星光","group":"道具手势","frames":118,"fps":25,"path":"089-cd501c9471.mp4","w":448,"h":384,"name":"C00000089"},{"id":90,"title":"橙色珠串 · 退场","group":"道具手势","frames":12,"fps":25,"path":"090-d5042defe4.mp4","w":448,"h":384,"name":"C00000090"},{"id":91,"title":"金色珠串 · 入场","group":"道具手势","frames":13,"fps":25,"path":"091-bdcdd0757d.mp4","w":448,"h":384,"name":"C00000091"},{"id":92,"title":"金色珠串 · 持续","group":"道具手势","frames":118,"fps":25,"path":"092-7c6ee98bb6.mp4","w":448,"h":384,"name":"C00000092"},{"id":93,"title":"金色珠串 · 退场","group":"道具手势","frames":12,"fps":25,"path":"093-ccc2645b94.mp4","w":448,"h":384,"name":"C00000093"},{"id":94,"title":"歪嘴眨眼","group":"心情日常","frames":28,"fps":25,"path":"094-11e875404d.mp4","w":448,"h":384,"name":"C00000094"},{"id":95,"title":"撒娇鼓脸","group":"心情日常","frames":48,"fps":25,"path":"095-1a69730fef.mp4","w":448,"h":384,"name":"C00000095"},{"id":96,"title":"愣神","group":"心情日常","frames":24,"fps":25,"path":"096-9a104ce4d0.mp4","w":448,"h":384,"name":"C00000096"},{"id":97,"title":"偷吃嚼嚼","group":"心情日常","frames":28,"fps":25,"path":"097-0e2781716f.mp4","w":448,"h":384,"name":"C00000097"},{"id":98,"title":"奶凶","group":"心情日常","frames":48,"fps":25,"path":"098-b6d99a75e1.mp4","w":448,"h":384,"name":"C00000098"},{"id":99,"title":"泪眼","group":"心情日常","frames":24,"fps":25,"path":"099-68703b6f21.mp4","w":448,"h":384,"name":"C00000099"},{"id":100,"title":"主驾播报","group":"问候聆听","frames":113,"fps":25,"path":"100-3a7ac3c864.json","w":448,"h":384,"name":"L00000100"},{"id":101,"title":"副驾播报","group":"问候聆听","frames":113,"fps":25,"path":"101-f38ac69139.json","w":448,"h":384,"name":"L00000101"},{"id":102,"title":"疑问","group":"心情日常","frames":81,"fps":25,"path":"102-b4af135c77.json","w":448,"h":384,"name":"L00000102"},{"id":103,"title":"星星绕圈","group":"心情日常","frames":156,"fps":25,"path":"103-cc7bf8a263.mp4","w":448,"h":384,"name":"C00000103"},{"id":104,"title":"共情安慰","group":"心情日常","frames":106,"fps":25,"path":"104-3397e20c3e.json","w":448,"h":384,"name":"L00000104"},{"id":105,"title":"委屈","group":"心情日常","frames":105,"fps":25,"path":"105-f26648c2ab.json","w":448,"h":384,"name":"L00000105"},{"id":106,"title":"撅嘴","group":"心情日常","frames":81,"fps":25,"path":"106-52ad4b5240.json","w":448,"h":384,"name":"L00000106"},{"id":107,"title":"高兴","group":"心情日常","frames":91,"fps":25,"path":"107-ce3f4f4834.json","w":448,"h":384,"name":"L00000107"},{"id":108,"title":"搜索","group":"心情日常","frames":98,"fps":25,"path":"108-76fe4f9d38.json","w":448,"h":384,"name":"L00000108"},{"id":109,"title":"偷笑","group":"心情日常","frames":81,"fps":25,"path":"109-0cf4e01ee1.json","w":448,"h":384,"name":"C00000109"},{"id":110,"title":"蓝色双目镜","group":"道具手势","frames":115,"fps":25,"path":"110-48f7714992.mp4","w":448,"h":384,"name":"C00000110"},{"id":111,"title":"紫色喇叭入场","group":"道具手势","frames":45,"fps":25,"path":"111-32c8d317e1.mp4","w":500,"h":434,"name":"C00000111"},{"id":112,"title":"紫色喇叭喊话","group":"道具手势","frames":53,"fps":25,"path":"112-7d467132ca.mp4","w":500,"h":434,"name":"C00000112"},{"id":113,"title":"紫色喇叭退场","group":"道具手势","frames":15,"fps":25,"path":"113-c4725048e4.mp4","w":500,"h":434,"name":"C00000113"},{"id":114,"title":"紫色喇叭入场","group":"道具手势","frames":45,"fps":25,"path":"114-9e4f2c5a24.mp4","w":500,"h":434,"name":"C00000114"},{"id":115,"title":"紫色喇叭喊话","group":"道具手势","frames":53,"fps":25,"path":"115-1fbba2fd0f.mp4","w":500,"h":434,"name":"C00000115"},{"id":116,"title":"紫色喇叭退场","group":"道具手势","frames":15,"fps":25,"path":"116-ffbaff5c0d.mp4","w":500,"h":434,"name":"C00000116"},{"id":117,"title":"端午龙舟","group":"节日","frames":135,"fps":25,"path":"117-29b9228fd4.mp4","w":448,"h":384,"name":"DragonBoatFestival"},{"id":118,"title":"撒娇手势","group":"心情日常","frames":133,"fps":25,"path":"118-e9e1ffc3a1.json","w":448,"h":384,"name":"ActingCute"},{"id":119,"title":"空调送风","group":"用车提示","frames":120,"fps":25,"path":"119-7ef0188671.json","w":450,"h":390,"name":"AirConditioner"},{"id":120,"title":"配对进度","group":"开机待机","frames":40,"fps":25,"path":"120-ec5b9f9e3f.json","w":448,"h":384,"name":"Connect"},{"id":121,"title":"副驾倾听","group":"问候聆听","frames":99,"fps":25,"path":"121-e6b972ba3c.json","w":450,"h":390,"name":"CopilotListenIn"},{"id":122,"title":"初次唤醒","group":"开机待机","frames":91,"fps":25,"path":"122-b31fd65d73.json","w":448,"h":384,"name":"FirstActivation"},{"id":123,"title":"俯视追光","group":"心情日常","frames":108,"fps":25,"path":"123-9bc68bb90c.json","w":448,"h":384,"name":"L00000078"},{"id":124,"title":"抬眼望星","group":"心情日常","frames":108,"fps":25,"path":"124-876ff1af29.json","w":448,"h":384,"name":"L00000081"},{"id":125,"title":"主驾倾听","group":"问候聆听","frames":99,"fps":25,"path":"125-80dbd3b7b9.json","w":450,"h":390,"name":"MainListenIn"},{"id":126,"title":"劳动节致意","group":"节日","frames":176,"fps":25,"path":"126-6c52bb55b1.json","w":448,"h":384,"name":"LabourDay"},{"id":127,"title":"萨克斯起奏","group":"音乐舞蹈","frames":37,"fps":25,"path":"127-053650ce1c.json","w":450,"h":390,"name":"SaxStart"},{"id":128,"title":"萨克斯独奏","group":"音乐舞蹈","frames":75,"fps":25,"path":"128-cb2b5f500c.json","w":450,"h":390,"name":"SaxLoop"},{"id":129,"title":"萨克斯收音","group":"音乐舞蹈","frames":14,"fps":25,"path":"129-eb5697bf85.json","w":450,"h":390,"name":"SaxEnd"}];
+
+const $=id=>document.getElementById(id), code=i=>String(i).padStart(3,'0');
+const player=$('screen'), play=$('play'), entries=$('entries'), filters=$('filters'), search=$('search');
+let shown=slots, category='全部', id=0, current=null, request=null, rolling=false, busy=false, ghost;
+const hot={'26':'开机','4':'待机','12':'迎宾','50':'开心','102':'疑问','59':'听歌'};
+function makeButton(text,action,parent){
+ const b=document.createElement('button'); b.textContent=text; b.onclick=action; parent.append(b); return b;
+}
+function matches(row){
+ const q=search.value.trim().toLowerCase().replace(/^#/,'');
+ if(/^\d+$/.test(q))return (category==='全部'||row.group===category)&&code(row.id).includes(q);
+ return (category==='全部'||row.group===category) && (!q||code(row.id).includes(q)||
+   [row.title,row.name,row.group,hot[row.id]||'',row.id===1?'绑定提示 单帧':''].some(s=>s.toLowerCase().includes(q)));
+}
+function reset(){
+ search.value=''; category='全部'; refresh();
+}
+function refresh(){
+ shown=slots.filter(matches);
+ $('total').textContent=shown.length+' / '+slots.length;
+ [...filters.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===category));
+ entries.replaceChildren();
+ if(!shown.length){
+  const empty=document.createElement('div'); empty.className='empty';
+  empty.innerHTML='<p>没有找到匹配的表情</p>';makeButton('清空筛选',reset,empty);entries.append(empty);
+ }
+ for(const row of shown){
+  const b=makeButton('',()=>pick(row.id),entries);b.className='entry';b.dataset.id=row.id;
+  const span=(text,cls)=>{const s=document.createElement('span');s.className=cls;s.textContent=text;b.append(s)};
+  span(code(row.id),'n');span(row.title,'label');span(row.frames===1?'单帧':(row.frames/row.fps).toFixed(2)+' 秒','time');
+ }
+ entries.scrollTop=0;mark(false);
+}
+function mark(scroll){
+ for(const b of document.querySelectorAll('button[data-id]')){
+  const match=Number(b.dataset.id)===id;
+  b.setAttribute('aria-current',match);
+  if(match&&scroll&&b.parentNode===entries){
+   const box=b.getBoundingClientRect(),panel=entries.getBoundingClientRect();
+   if(box.bottom>panel.bottom||box.top<panel.top)entries.scrollTop+=box.top-panel.top-(panel.height-box.height)/2;
+  }
+ }
+ $('next').disabled=$('prev').disabled=!shown.length;
+}
+function step(dir){
+ const i=shown.findIndex(s=>s.id===id);
+ if(shown.length)select(shown[(i<0?dir>0?0:shown.length-1:(i+dir+shown.length)%shown.length)].id);
+}
+function pick(n){
+ select(n);
+ if(innerWidth<=760&&player.getBoundingClientRect().top<0)
+  document.querySelector('.viewer').scrollIntoView({block:'start'});
+}
+function label(){
+ play.disabled=busy||(!current&&!!id)||!!(current&&current.still);
+ play.textContent=busy?'载入中':!current?'重试':current.still?'单帧':current.paused?'播放':'暂停';
+ if(!current&&!busy)play.disabled=false;
+}
+function replay(){
+ if(rolling&&shown.length>1){step(1);return}
+ if(current&&!current.still)current.resume();
+}
+function observe(signal,subscribe){
+ return new Promise((resolve,reject)=>{
+  const finish=()=>{clearTimeout(timer);signal.removeEventListener('abort',cancel)};
+  const fail=()=>{finish();reject(new Error('载入失败'))},done=()=>{finish();resolve()};
+  const cancel=()=>{finish();reject(new Error('cancelled'))};
+  const timer=setTimeout(fail,20000);signal.addEventListener('abort',cancel,{once:true});subscribe(done,fail);
+ });
+}
+async function video(row,url,signal){
+ const el=document.createElement('video');
+ el.playsInline=true;el.muted=true;el.preload='auto';
+ const clean=()=>{el.pause();el.removeAttribute('src');el.load()};
+ try{
+  await observe(signal,(ok,fail)=>{el.onloadeddata=ok;el.onerror=fail;el.src=url;el.load()});
+ }catch(e){clean();throw e}
+ el.onerror=el.onloadeddata=null;
+ const instance={el,paused:true,still:false,
+  resume(){el.loop=!rolling||shown.length<2;instance.paused=false;el.play().catch(()=>{if(current===instance){instance.paused=true;label()}})},
+  pause(){instance.paused=true;el.pause()},
+  close(){el.onended=null;clean()}
+ };
+ el.onended=()=>{if(current===instance)replay()};
+ return instance;
+}
+async function vector(row,url,signal){
+ const response=await fetch(url,{signal});if(!response.ok)throw Error('未取得表情');
+ const data=await response.json();if(signal.aborted)throw Error('cancelled');
+ const raw=document.createElement('canvas'),el=document.createElement('canvas');
+ raw.width=data.w;raw.height=data.h;el.width=row.w;el.height=row.h;
+ const ctx=el.getContext('2d',{alpha:false});ctx.translate(0,el.height);ctx.rotate(-Math.PI/2);
+ const anim=lottie.loadAnimation({renderer:'canvas',animationData:data,autoplay:false,loop:false,rendererSettings:{context:raw.getContext('2d',{alpha:false}),clearCanvas:true}});
+ try{
+  if(!anim.isLoaded)await observe(signal,(ok,fail)=>{anim.addEventListener('DOMLoaded',ok);anim.addEventListener('data_failed',fail)});
+ }catch(e){anim.destroy();throw e}
+ anim.setSubframe(false);
+ let frame=-1,handle,origin,elapsed=0;
+ const draw=i=>{if(frame!==i){anim.goToAndStop(i,true);ctx.clearRect(0,0,raw.width,raw.height);ctx.drawImage(raw,0,0);frame=i}};
+ const duration=row.frames===1?2300:row.frames*1000/row.fps;
+ function tick(now){
+  if(instance.paused)return;
+  elapsed=Math.max(0,now-origin);
+  if(elapsed>=duration){
+   elapsed=0;origin=now;
+   if(rolling&&shown.length>1){step(1);return}
+  }
+  draw(row.frames===1?0:Math.min(row.frames-1,Math.floor(elapsed*row.fps/1000)));
+  handle=requestAnimationFrame(tick);
+ }
+ const instance={el,still:row.frames===1,paused:true,
+  resume(){if(!instance.paused)return;instance.paused=false;origin=performance.now()-elapsed;handle=requestAnimationFrame(tick)},
+  pause(){instance.paused=true;cancelAnimationFrame(handle)},close(){instance.pause();anim.destroy()}};
+ draw(0);return instance;
+}
+async function select(num,auto=true){
+ if(!Number.isInteger(num)||num<1||num>129)return;
+ if(request)request.abort();
+ const signal=(request=new AbortController()).signal;
+ if(current)current.pause();
+ id=num;const row=slots[id-1],url='clips/'+row.path;
+ busy=true;label();mark(true);
+ if(location.hash!=='#'+code(id))history.replaceState(null,'','#'+code(id));
+ $('number').textContent=code(id);$('title').textContent=row.title;
+ $('meta').textContent=row.frames===1?'绑定提示 · 单帧':row.frames+' 帧 · '+(row.frames/row.fps).toFixed(2)+' 秒';
+ $('status').textContent='';clearTimeout(ghost);
+ ghost=setTimeout(()=>{$('status').textContent='正在载入 '+code(num)},240);
+ try{
+  const upcoming=await (row.path.endsWith('.mp4')?video:vector)(row,url,signal);
+  if(signal.aborted){upcoming.close();return}
+  const old=current;current=upcoming;player.replaceChildren(current.el);
+  player.setAttribute('aria-label',row.title);if(old)old.close();
+  if(auto&&(!current.still||rolling))current.resume();
+  $('status').textContent='';
+ }catch(e){
+  if(signal.aborted)return;
+  if(current)current.close();current=null;player.replaceChildren();
+  $('status').textContent='载入失败，请检查网络并重试';
+ }finally{if(!signal.aborted){busy=false;clearTimeout(ghost);label()}}
+}
+for(const [n,t] of [[26,'开机'],[4,'待机'],[12,'迎宾'],[50,'开心'],[102,'疑问'],[59,'听歌']]){
+ makeButton(t,()=>{reset();select(n)},$('quick')).dataset.id=n;
+}
+for(const cat of ['全部',...new Set(slots.map(s=>s.group))])makeButton(cat,()=>{category=cat;refresh()},filters);
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+play.onclick=()=>{if(!current){select(id);return}if(current.paused)current.resume();else current.pause();label()};
+$('cycle').onclick=()=>{
+ rolling=!rolling;$('cycle').setAttribute('aria-pressed',rolling);
+ if(rolling&&shown.length&&!shown.some(row=>row.id===id)){step(1);return}
+ if(current&&!busy){
+  if(current.el.tagName==='VIDEO')current.el.loop=!rolling;
+  if(rolling&&current.paused)current.resume();
+  if(!rolling&&current.still)current.pause();
+  label();
+ }
+};
+search.oninput=refresh;
+search.onkeydown=e=>{if(e.key==='Enter'&&shown.length){search.blur();pick(shown[0].id)}};
+document.addEventListener('keydown',e=>{
+ if(e.target===search||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+ if(e.code==='Space'&&e.target===document.body){e.preventDefault();play.click()}
+});
+const hash=()=>{const i=Number(location.hash.slice(1));return Number.isInteger(i)&&i>0&&i<=129?i:26};
+window.onhashchange=()=>{reset();select(hash())};
+refresh();select(hash(),!matchMedia('(prefers-reduced-motion: reduce)').matches);
+</script>
+</body></html>
