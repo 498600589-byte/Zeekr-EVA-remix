@@ -13,6 +13,14 @@
 
 谢谢大家把 EVA 带上车，分享孩子看见它眨眼时的笑声，也一次次告诉我们哪里还能做得更好。祝吉利旗下各品牌的车友和家人羊年平安顺遂，出发有好景，回家有灯火，日子红红火火，事业蒸蒸日上！
 
+## JOJO 漫画 3.0 · 闪电登场
+
+[![从设备包回放开机、待机、迎宾、开心、疑问和听歌](使用说明/assets/jojo3/highlights.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/)
+
+一道闪电劈开黑场，EVA 挑眉眨眼，跟着唱片打起节拍。点动图进入画廊，按名字或编号逐个看。**128 项动效 + 1 张绑定提示**，适用 EVA 资源版本 **0.0.14**。
+
+**[回放全部 129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/)** · [下载设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip) · [安装与还原](表情包/JOJO漫画/安装与还原.md) · [动作清单](表情包/JOJO漫画/表情清单.csv)
+
 ## 奶龙圆润版 · v2.5.1
 
 [![奶龙圆润版开机与日常动作](使用说明/assets/nailoong/round251.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/round/)
@@ -68,7 +76,7 @@
 | [胖布欧 · 龙珠篇](表情包/胖布欧/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/buu/#026) | 116 | 13 | 128 | [v1.1 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip) |
 | [蝙蝠侠夜巡](表情包/蝙蝠侠夜巡/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip) |
 | [鬼牌戏法 · 小丑](表情包/鬼牌戏法/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip) |
-| [JOJO 漫画动态版](表情包/JOJO漫画/) | [精选演示](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music&role=manga#gallery) | 116 | 13 | 128 | [v2.0.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip) |
+| [JOJO 漫画](表情包/JOJO漫画/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/) | 116 | 13 | 128 | [v3.0.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip) |
 
 每套覆盖 116 个主编号和 13 个兼容文件，共 **128 项动态 + 1 项单帧绑定提示（001）**。同一动作的不同阶段按占用的编号分别计数。奶龙的 128 项动态中含 8 项原厂提示。
 

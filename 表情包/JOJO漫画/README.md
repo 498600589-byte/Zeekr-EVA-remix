@@ -1,22 +1,32 @@
-# JOJO 漫画动态版 · v2.0.0
+# JOJO 漫画 3.0 · 闪电登场
 
-[查看效果](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music&role=manga#gallery) · **[下载设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip)** · [安装说明](../../使用说明/jojo-motion-v2.zh-CN.md) · [按编号查表情](表情清单.csv)
+**[回放全部 129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/)** · **[下载 3.0.0 设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip)** · [安装与还原](安装与还原.md) · [按编号查表情](表情清单.csv) · [全部表情大图](全部表情.jpg)
 
-共 **129 项**，其中主编号 116 项，兼容文件 13 项。可动 128 项，001 绑定提示为单帧。
+[![实包回放，依次为开机、待机、迎宾、开心、疑问、听歌](../../使用说明/assets/jojo3/highlights.gif)](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/)
 
-128 项动画中有 57 个 Lottie 和 71 个 DAT。ZIP 内的「动态对照.html」提供 6 组新旧对照。仓库另有 [3 个初版与 4 个动态版示例](../../表情示例/)和[工具箱的 6 个样例](../../风格工具箱/JOJO漫画/motion-v2/)。
+从早期六段预览扩展到整套 EVA。眼睑、瞳孔、粗眉和网点阴影分层运动，拟声字跟着动作起落。推荐先看这几组。
 
-![JOJO 动态版对照](../../使用说明/jojo-motion-v2.gif)
+| 编号 | 动作 | 画面 |
+| --- | --- | --- |
+| 026 → 004 | 开机接待机 | 闪电撕开黑场，双眼亮起，眨眼后视线追着星光走 |
+| 006–011 | 主副驾聆听 | 眼神转向说话的一侧，麦克风两边的声波依次起伏 |
+| 012–014 | 上下车 | 左右迎宾比出剪刀手，告别时伸开手掌挥动 |
+| 058–063 | 唱片与打鼓 | 唱针落盘，唱片转动。切到打鼓时双槌交替落下 |
+| 102、108 | 疑问与搜索 | 问号伴随挑眉弹出，搜索时放大镜扫过双眼 |
+| 127–129 | 萨克斯 | 金色弯管抬起，音符随摆动跳出，再收回 |
 
-清单按设备编号排列，同一动作的开始、持续与结束可能分别占用不同编号。安装前请备份原有资源。
+## 安装前
 
-<details>
-<summary>核对下载文件</summary>
+本包适用 **0.0.14**，请先按[操作说明](安装与还原.md)检查版本并完成备份。其他资源版本请勿直接套用。本包不含固件。
 
-文件名 `EVA_JOJO_Motion_v2.0.0.zip`
+116 个主编号与 13 个兼容文件合计 **129 项**。其中 57 个动态 Lottie 和 71 个 DAT 共 **128 项动画**，另有 001 原版单帧绑定提示。每组动作的开始、循环和结束按实际占用的文件分别计数。设备保持原有 25 fps，026 共 106 帧，时长 4.24 秒。
 
-SHA-256 `fad92c6f0c4e7c9cd8c4034615f321526101c2568ea1cc12ca8c05b4f4e8f3da`
+- 预览取自安装包，已逐帧解码 10,109 帧，检查空画面、重复序列和分段衔接。[制作工具](../../tools/jojo3/)
+- 文件名 `eva-jojo-3.0.0.zip`
+- SHA-256 `1c3df5be3f8222914da4c1722993cb2a11e0b6d837309c43a40a8a53ff205afd`
 
-</details>
+## 以前的版本
 
-[返回全部表情包](../) · [连接 EVA 与备份](../../使用说明/eva-setup.md) · [历史版本](https://github.com/498600589-byte/Zeekr-EVA-remix/releases)
+[2.0.0 设备包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip) · [2.0 安装说明](../../使用说明/jojo-motion-v2.zh-CN.md) · [2.0 对比动图](../../使用说明/jojo-motion-v2.gif) · [早期示例](../../表情示例/) · [六幕概念版](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music&role=manga#gallery)
+
+[返回全部表情包](../) · [连接 EVA 与备份](../../使用说明/eva-setup.md)

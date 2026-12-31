@@ -23,6 +23,6 @@
 | 奶龙旧版 | [画廊与版本记录](nailoong/README.md) |
 | 炫卡斗士旧版 | [四款机甲与下载](cardbot-full.md) |
 | 大眼猫旧版 | [八个动作与安装指南](family-v2.3.md) |
-| JOJO 漫画 | [动态版与复原步骤](jojo-motion-v2.zh-CN.md) |
+| JOJO 漫画 | [3.0 安装与还原](../表情包/JOJO漫画/安装与还原.md) · [2.0 旧版说明](jojo-motion-v2.zh-CN.md) |
 
 制作表情时可以参考 [表情示例](../表情示例/)、[风格工具箱](../风格工具箱/README.zh-CN.md) 和 [DAT 文件格式](dat-format.md)。

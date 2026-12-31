@@ -40,7 +40,7 @@
 | [胖布欧 · 龙珠篇](胖布欧/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/buu/#026) | 116 | 13 | 128 | [v1.1 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip) |
 | [蝙蝠侠夜巡](蝙蝠侠夜巡/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/night/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip) |
 | [鬼牌戏法 · 小丑](鬼牌戏法/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jester/full/#26) | 116 | 13 | 128 | [v1.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip) |
-| [JOJO 漫画动态版](JOJO漫画/) | [精选演示](https://498600589-byte.github.io/Zeekr-EVA-remix/?scene=music&role=manga#gallery) | 116 | 13 | 128 | [v2.0.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip) |
+| [JOJO 漫画](JOJO漫画/) | [129 项](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/) | 116 | 13 | 128 | [v3.0.0 · 129 项](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip) |
 
 每套覆盖 116 个主编号和 13 个兼容文件，共 **128 项动态 + 1 项单帧绑定提示（001）**。同一动作的不同阶段按占用的编号分别计数。奶龙的 128 项动态中含 8 项原厂提示。
 

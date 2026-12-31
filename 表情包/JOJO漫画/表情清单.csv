@@ -1,130 +1,130 @@
-﻿编号,位置,原厂场景,文件名,帧数,动静
-001,主编号,未连接,Disconnect.json,1,静态
-002,主编号,蓝紫边框眨眼,jpg_merge/scjh/scjh_merged.dat,125,动态
-003,主编号,连接中,jpg_merge/ljz/ljz_merged.dat,40,动态
-004,主编号,眨眼,Blink.json,100,动态
-005,主编号,无聊,Boring.json,56,动态
-006,主编号,主驾聆听 · 开始,DriverListenStart.json,42,动态
-007,主编号,主驾聆听 · 持续,DriverListenLoop.json,43,动态
-008,主编号,主驾聆听 · 结束,DriverListenEnd.json,14,动态
-009,主编号,副驾聆听 · 开始,CopilotListenStart.json,42,动态
-010,主编号,副驾聆听 · 持续,CopilotListenLoop.json,43,动态
-011,主编号,副驾聆听 · 结束,CopilotListenEnd.json,14,动态
-012,主编号,主驾迎宾,MainWelcome.json,112,动态
-013,主编号,副驾迎宾,CopilotWelcome.json,112,动态
-014,主编号,拜拜,ByeBye.json,49,动态
-015,主编号,跳舞 · 开始,jpg_merge/DanceStart/DanceStart_merged.dat,33,动态
-016,主编号,跳舞 · 持续,jpg_merge/DanceLoop/DanceLoop_merged.dat,45,动态
-017,主编号,跳舞 · 结束,jpg_merge/DanceEnd/DanceEnd_merged.dat,12,动态
-018,主编号,萨克斯 · 开始,jpg_merge/saxstart/saxstart_merged.dat,43,动态
-019,主编号,萨克斯 · 持续,jpg_merge/saxloop/saxloop_merged.dat,74,动态
-020,主编号,萨克斯 · 结束,jpg_merge/saxend/saxend_merged.dat,14,动态
-021,主编号,风扇送风,jpg_merge/kt/kt_merged.dat,121,动态
-022,主编号,左看右看,Look.json,81,动态
-023,主编号,玩游戏,jpg_merge/PlayGames/PlayGames_merged.dat,102,动态
-024,主编号,睡觉,Sleeping.json,127,动态
-025,主编号,醒来,WakingUp.json,62,动态
-026,主编号,开机,jpg_merge/PowerOn/PowerOn_merged.dat,106,动态
-027,主编号,地图导航,NavigationMap.json,81,动态
-028,主编号,车窗,CarWindow.json,116,动态
-029,主编号,座椅,Seat.json,116,动态
-030,主编号,座椅通风,SeatVentilation.json,116,动态
-031,主编号,出汗,Sweat.json,97,动态
-032,主编号,搓手,jpg_merge/RubHands/RubHands_merged.dat,127,动态
-033,主编号,充电 · 开始,jpg_merge/StartChargeIn/StartChargeIn_merged.dat,10,动态
-034,主编号,充电 · 持续,jpg_merge/StartChargeLoop/StartChargeLoop_merged.dat,64,动态
-035,主编号,充电 · 收尾,jpg_merge/StartChargeEnd/StartChargeEnd_merged.dat,12,动态
-036,主编号,充电完成,jpg_merge/ChargeFinish/ChargeFinish_merged.dat,62,动态
-037,主编号,安全带提醒,SafetyBelt.json,72,动态
-038,主编号,超速提醒,jpg_merge/Overspeed/Overspeed_merged.dat,126,动态
-039,主编号,放风筝,jpg_merge/Kite/Kite_merged.dat,126,动态
-040,主编号,疲劳提醒,FatigueAlert.json,126,动态
-041,主编号,分心提醒,DistractionAlert.json,126,动态
-042,主编号,向上看,LookUp.json,108,动态
-043,主编号,向下看,LookDown.json,108,动态
-044,主编号,吃水果,jpg_merge/EeatFruits/EeatFruits_merged.dat,135,动态
-045,主编号,看书,jpg_merge/Book/Book_merged.dat,88,动态
-046,主编号,打哈欠,Yawn.json,126,动态
-047,主编号,早安,jpg_merge/GoodMorning/GoodMorning_merged.dat,82,动态
-048,主编号,午安,jpg_merge/GoodNoon/GoodNoon_merged.dat,82,动态
-049,主编号,月亮问候,jpg_merge/GoodAfternoon/GoodAfternoon_merged.dat,82,动态
-050,主编号,开心,Happy.json,91,动态
-051,主编号,卖萌,jpg_merge/ActingCute/ActingCute_merged.dat,133,动态
-052,主编号,害羞,jpg_merge/Shy/Shy_merged.dat,102,动态
-053,主编号,香氛,Aromatherapy.json,116,动态
-054,主编号,方向盘加热,HeatStrWhl.json,116,动态
-055,主编号,性能模式,jpg_merge/DrivePerformanc/DrivePerformanc_merged.dat,113,动态
-056,主编号,经济模式,jpg_merge/DriveEconomic/DriveEconomic_merged.dat,113,动态
-057,主编号,舒适模式,jpg_merge/DriveComfort/DriveComfort_merged.dat,113,动态
-058,主编号,听歌 · 开始,MusicStart.json,34,动态
-059,主编号,听歌 · 持续,MusicLoop.json,58,动态
-060,主编号,听歌 · 结束,MusicEnd.json,31,动态
-061,主编号,打鼓 · 开始,PlayDrumStart.json,33,动态
-062,主编号,打鼓 · 持续,PlayDrumLoop.json,56,动态
-063,主编号,打鼓 · 结束,PlayDrumEnd.json,12,动态
-064,主编号,唱歌 · 开始,jpg_merge/SingStart/SingStart_merged.dat,23,动态
-065,主编号,唱歌 · 持续,jpg_merge/SingLoop/SingLoop_merged.dat,52,动态
-066,主编号,唱歌 · 结束,jpg_merge/SingEnd/SingEnd_merged.dat,27,动态
-067,主编号,哨兵模式,jpg_merge/SentinelMode/SentinelMode_merged.dat,110,动态
-068,主编号,来电提醒,jpg_merge/CallReminder/CallReminder_merged.dat,114,动态
-069,主编号,电话中,Calling.json,85,动态
-070,主编号,生日快乐,jpg_merge/Birthday/Birthday_merged.dat,97,动态
-071,主编号,中秋节,jpg_merge/MidAutumnFestival/MidAutumnFestival_merged.dat,207,动态
-072,主编号,劳动节,jpg_merge/LabourDay/LabourDay_merged.dat,158,动态
-073,主编号,新年,jpg_merge/NewYear/NewYear_merged.dat,112,动态
-074,主编号,自适应巡航,ACC.json,114,动态
-075,主编号,红色警示,jpg_merge/RCTADOW/RCTADOW_merged.dat,127,动态
-076,主编号,敲木鱼,jpg_merge/C00000076/C00000076_merged.dat,15,动态
-077,主编号,左手托光球,jpg_merge/C00000077/C00000077_merged.dat,104,动态
-078,主编号,金色星光,jpg_merge/C00000078/C00000078_merged.dat,93,动态
-079,主编号,彩虹与星环,jpg_merge/C00000079/C00000079_merged.dat,178,动态
-080,主编号,右手托水晶,jpg_merge/C00000080/C00000080_merged.dat,104,动态
-081,主编号,金色星光,jpg_merge/C00000081/C00000081_merged.dat,93,动态
-082,主编号,双手指向,jpg_merge/C00000082/C00000082_merged.dat,36,动态
-083,主编号,双手与星光,jpg_merge/C00000083/C00000083_merged.dat,81,动态
-084,主编号,手势收回,jpg_merge/C00000084/C00000084_merged.dat,27,动态
-085,主编号,橙色珠串 · 入场,jpg_merge/C00000085/C00000085_merged.dat,13,动态
-086,主编号,橙色珠串 · 持续,jpg_merge/C00000086/C00000086_merged.dat,118,动态
-087,主编号,橙色珠串 · 退场,jpg_merge/C00000087/C00000087_merged.dat,12,动态
-088,主编号,橙色珠串 · 入场,jpg_merge/C00000088/C00000088_merged.dat,13,动态
-089,主编号,橙色珠串与星光,jpg_merge/C00000089/C00000089_merged.dat,118,动态
-090,主编号,橙色珠串 · 退场,jpg_merge/C00000090/C00000090_merged.dat,12,动态
-091,主编号,金色珠串 · 入场,jpg_merge/C00000091/C00000091_merged.dat,13,动态
-092,主编号,金色珠串 · 持续,jpg_merge/C00000092/C00000092_merged.dat,118,动态
-093,主编号,金色珠串 · 退场,jpg_merge/C00000093/C00000093_merged.dat,12,动态
-094,主编号,歪嘴眨眼,jpg_merge/C00000094/C00000094_merged.dat,28,动态
-095,主编号,撒娇鼓脸,jpg_merge/C00000095/C00000095_merged.dat,48,动态
-096,主编号,愣神,jpg_merge/C00000096/C00000096_merged.dat,24,动态
-097,主编号,偷吃嚼嚼,jpg_merge/C00000097/C00000097_merged.dat,28,动态
-098,主编号,奶凶,jpg_merge/C00000098/C00000098_merged.dat,48,动态
-099,主编号,泪眼,jpg_merge/C00000099/C00000099_merged.dat,24,动态
-100,主编号,主驾播报,L00000100.json,113,动态
-101,主编号,副驾播报,L00000101.json,113,动态
-102,主编号,疑问,L00000102.json,81,动态
-103,主编号,星星绕圈,jpg_merge/C00000103/C00000103_merged.dat,156,动态
-104,主编号,共情安慰,L00000104.json,106,动态
-105,主编号,委屈,L00000105.json,105,动态
-106,主编号,撅嘴,L00000106.json,81,动态
-107,主编号,高兴,L00000107.json,91,动态
-108,主编号,搜索,L00000108.json,98,动态
-109,主编号,偷笑,C00000109.json,81,动态
-110,主编号,蓝色双目镜,jpg_merge/C00000110/C00000110_merged.dat,115,动态
-111,主编号,紫色喇叭入场,jpg_merge/C00000111/C00000111_merged.dat,45,动态
-112,主编号,紫色喇叭喊话,jpg_merge/C00000112/C00000112_merged.dat,53,动态
-113,主编号,紫色喇叭退场,jpg_merge/C00000113/C00000113_merged.dat,15,动态
-114,主编号,紫色喇叭入场,jpg_merge/C00000114/C00000114_merged.dat,45,动态
-115,主编号,紫色喇叭喊话,jpg_merge/C00000115/C00000115_merged.dat,53,动态
-116,主编号,紫色喇叭退场,jpg_merge/C00000116/C00000116_merged.dat,15,动态
-117,兼容文件,端午龙舟,jpg_merge/DragonBoatFestival/DragonBoatFestival_merged.dat,135,动态
-118,兼容文件,撒娇手势,ActingCute.json,133,动态
-119,兼容文件,空调送风,AirConditioner.json,120,动态
-120,兼容文件,配对进度,Connect.json,40,动态
-121,兼容文件,副驾倾听,CopilotListenIn.json,99,动态
-122,兼容文件,初次唤醒,FirstActivation.json,91,动态
-123,兼容文件,俯视追光,L00000078.json,108,动态
-124,兼容文件,抬眼望星,L00000081.json,108,动态
-125,兼容文件,主驾倾听,MainListenIn.json,99,动态
-126,兼容文件,劳动节致意,LabourDay.json,176,动态
-127,兼容文件,萨克斯起奏,SaxStart.json,37,动态
-128,兼容文件,萨克斯独奏,SaxLoop.json,75,动态
-129,兼容文件,萨克斯收音,SaxEnd.json,14,动态
+﻿编号,位置,原厂场景,文件名,帧数,动静,格式,宽,高,入点,出点,资源字节,SHA-256
+001,主编号,未连接,Disconnect.json,1,静态,Lottie,384,448,0,1,45120,7e9f6a1e5a88e2f90c60503371b86675b71b89b2db7750921f8499d8ec311323
+002,主编号,蓝紫边框眨眼,jpg_merge/scjh/scjh_merged.dat,125,动态,DAT,384,448,0,125,1704305,cd95dc185b38a1ac0f914035b19042316e76a55d7c38e504b2c96f187efd990f
+003,主编号,连接中,jpg_merge/ljz/ljz_merged.dat,40,动态,DAT,384,448,0,40,545502,e4156642491b72775d93d45e704ab14ecf8d5ae75f20aa1d5024f928f1004498
+004,主编号,眨眼,Blink.json,100,动态,Lottie,390,450,0,100,179679,eb1daf3443353386153cc66d12b5de875c988ab31338fa24ed8b99b9d1a96227
+005,主编号,无聊,Boring.json,56,动态,Lottie,390,450,0,56,172608,bdc22f1e5ec2c03d02a9c2ad16c300a973cba1ad88e6a8cb561490b7364f101e
+006,主编号,主驾聆听 · 开始,DriverListenStart.json,42,动态,Lottie,384,448,0,42,129585,dbf9aa2318366740cbdcb4f0f5aa6f0b1a231a841e52650bbd60bd851382d17a
+007,主编号,主驾聆听 · 持续,DriverListenLoop.json,43,动态,Lottie,384,448,42,85,149190,37e37222b1240a9ca32e98b0d810176bc21e4bf204a05f78bb20f57d65655288
+008,主编号,主驾聆听 · 结束,DriverListenEnd.json,14,动态,Lottie,384,448,85,99,113907,cd1936a77eb5efccaf8361243dde256ec91360f83ae97ec0ffc19c116ae3277f
+009,主编号,副驾聆听 · 开始,CopilotListenStart.json,42,动态,Lottie,384,448,0,42,130622,7c13729049db7bf871c82e6685784cccf57e266a26499ede38f8d70cfca96464
+010,主编号,副驾聆听 · 持续,CopilotListenLoop.json,43,动态,Lottie,384,448,42,85,162949,4d8413886b0658969c21d991f6e4280bcbfb2b789e153fae1976099358fed8dd
+011,主编号,副驾聆听 · 结束,CopilotListenEnd.json,14,动态,Lottie,384,448,85,99,115268,bd0f0dfe8ba23b4799df64977c37e014750148420fbbf4377ebcae46df2a2aeb
+012,主编号,主驾迎宾,MainWelcome.json,112,动态,Lottie,390,450,0,112,219824,acc9d58775d25b19b12e5c82a2c62a8202896116e04af21a540e7da8f6a31230
+013,主编号,副驾迎宾,CopilotWelcome.json,112,动态,Lottie,390,450,0,112,219876,a620964b1acf5a7f610ca98b732cb5841cc83352877164ae0419eb893cde68cf
+014,主编号,拜拜,ByeBye.json,49,动态,Lottie,390,450,0,49,204273,4381243c2a958659716c78d85ff4d52c1359e150b4bf73a18899479344fad486
+015,主编号,跳舞 · 开始,jpg_merge/DanceStart/DanceStart_merged.dat,33,动态,DAT,384,448,0,33,448435,01d497380d9c042991177a9fc22bf511d2c75049c60cbfffac1a1d40087596ca
+016,主编号,跳舞 · 持续,jpg_merge/DanceLoop/DanceLoop_merged.dat,45,动态,DAT,384,448,0,45,610456,2bcab315f9e12f40134374922371a919e52002c4e93366b056e0381bf58ed190
+017,主编号,跳舞 · 结束,jpg_merge/DanceEnd/DanceEnd_merged.dat,12,动态,DAT,384,448,0,12,163075,7b1b8cafae7c6c234ab1fe007f47863fe97fdadeebbb0a8f2e4a0c83834b877e
+018,主编号,萨克斯 · 开始,jpg_merge/saxstart/saxstart_merged.dat,43,动态,DAT,384,448,0,43,585847,63f9c1981004d04b1a4aadeac6194526c7b9be0cfbfd1cfdcfe129d3a0a10ddf
+019,主编号,萨克斯 · 持续,jpg_merge/saxloop/saxloop_merged.dat,74,动态,DAT,384,448,0,74,1009064,69b062fab7c6c09007270aa995f9a5c698ee2bd6ed1cfcf8f8372fcd26135eff
+020,主编号,萨克斯 · 结束,jpg_merge/saxend/saxend_merged.dat,14,动态,DAT,384,448,0,14,191751,2126ba079f9fa1953798a7458eb9c9adf8e5d887ca4911c1d8d5219d81de7221
+021,主编号,风扇送风,jpg_merge/kt/kt_merged.dat,121,动态,DAT,384,448,0,121,1645379,ecec9589643bbb56ea058077f8ff2c4cfd34a4768e7582cba2f83db9359a7e40
+022,主编号,左看右看,Look.json,81,动态,Lottie,384,448,0,81,178805,261f700349d66e4604ab4991b9ec24ed4df60944d12e8bc266cf19ac5990be8d
+023,主编号,玩游戏,jpg_merge/PlayGames/PlayGames_merged.dat,102,动态,DAT,384,448,0,102,1391830,607b6312cfecf8268446523c4093fdd739b7de1772311529bf3cd2d7d15b4cf6
+024,主编号,睡觉,Sleeping.json,127,动态,Lottie,384,448,0,127,184050,34987a407f0936ac2ec634519d8e63283db096cb7fc397cc55f84a58fc9fb4f3
+025,主编号,醒来,WakingUp.json,62,动态,Lottie,384,448,0,62,197860,88a981c2ef6d6c30296427d220b1a6eeed4cc54f0fedc1b50f1c551c88f8ee6c
+026,主编号,开机,jpg_merge/PowerOn/PowerOn_merged.dat,106,动态,DAT,384,448,0,106,755936,17e30c203c0b63a9406c1924e00859a82c131989091a62992d47fe51e891a18e
+027,主编号,地图导航,NavigationMap.json,81,动态,Lottie,384,448,0,81,164319,25cf4619da339ee5e7b68134fa2c11a9f5c22fabfc95640c508f2f4795d6c1f9
+028,主编号,车窗,CarWindow.json,116,动态,Lottie,384,448,0,116,161991,d386556ddacb8b627718ad676c77dcd075b5a32670825f6402a87aa2a70da3f3
+029,主编号,座椅,Seat.json,116,动态,Lottie,384,448,0,116,161296,8e43e571de2afa5343df06945b532c732288e3a7e99ed85bd03b179a8f5d6216
+030,主编号,座椅通风,SeatVentilation.json,116,动态,Lottie,384,448,0,116,161459,716140851e5a94a02604ead35f4f7c85c35901eb680db75e530188f97e791c69
+031,主编号,出汗,Sweat.json,97,动态,Lottie,384,448,0,97,197324,c7b0295204463a6123b973899daffa10f64617823c568488f7f4d76ccac4a81b
+032,主编号,搓手,jpg_merge/RubHands/RubHands_merged.dat,127,动态,DAT,384,448,0,127,1732826,04911a0d2fb652d5278ef1c4c50f9f3bf9d4692cdef16330e2b4e73dc74c87de
+033,主编号,充电 · 开始,jpg_merge/StartChargeIn/StartChargeIn_merged.dat,10,动态,DAT,384,448,0,10,136883,c0d6471ee2594b1d436b475a0e571cd93bc4e81dcdfe1d76051a98d8b13b0a8c
+034,主编号,充电 · 持续,jpg_merge/StartChargeLoop/StartChargeLoop_merged.dat,64,动态,DAT,384,448,0,64,871261,31a933c9f7d4b57740c11a62146d5dda66a95a160d5821b57c4a5bd811222f07
+035,主编号,充电 · 收尾,jpg_merge/StartChargeEnd/StartChargeEnd_merged.dat,12,动态,DAT,384,448,0,12,164290,5a5a635b146eb7abfa089b03f7e0940908be6e23691e461c1a6853f2c915f89d
+036,主编号,充电完成,jpg_merge/ChargeFinish/ChargeFinish_merged.dat,62,动态,DAT,384,448,0,62,843341,16161eb1f233d608dfc896098db1ae33c135e3273b051e974c42e2f64e3537db
+037,主编号,安全带提醒,SafetyBelt.json,72,动态,Lottie,384,448,0,72,173096,6f956ed28359b9d354828f43d70252de20b2544b1409a8a1862cde2f23faa68f
+038,主编号,超速提醒,jpg_merge/Overspeed/Overspeed_merged.dat,126,动态,DAT,384,448,0,126,1716218,4e0f81fb5465784ac238d696c73e027a0e89297284f8c089c02e4b2ad43df61e
+039,主编号,放风筝,jpg_merge/Kite/Kite_merged.dat,126,动态,DAT,384,448,0,126,1720344,44108f661923ccdfa3b1db40c40b6c1ca396193a6d415edc5b3262e77a8430aa
+040,主编号,疲劳提醒,FatigueAlert.json,126,动态,Lottie,384,448,0,126,164333,b3fd2bfad3e2e02cce384e857306e0a0c5458091a7d1c0f015d8a41f09abf88f
+041,主编号,分心提醒,DistractionAlert.json,126,动态,Lottie,384,448,0,126,167777,35744aee4c32a3b9fd4dfd7332a0c5c349f2b247753c517df66b6c3a5223b4f5
+042,主编号,向上看,LookUp.json,108,动态,Lottie,384,448,0,108,168930,d5b88b8b20de6235b751cd5d6a197ca626228e85a47fc0d81b64bf77db09ac81
+043,主编号,向下看,LookDown.json,108,动态,Lottie,384,448,0,108,175413,7827f4c75df8f2e2dce955878dbc85feca21aae55b7b66fe1cb05fd21df08ec2
+044,主编号,吃水果,jpg_merge/EeatFruits/EeatFruits_merged.dat,135,动态,DAT,384,448,0,135,1839157,4d26b01f60d2330e67589a7a9206d7ff8ac98109e621f467719fcdba4ea7c2c7
+045,主编号,看书,jpg_merge/Book/Book_merged.dat,88,动态,DAT,384,448,0,88,1199339,47013b638e270f1aeacc26accb7ddff190b2383f94e09ed31dfb8462a36f1279
+046,主编号,打哈欠,Yawn.json,126,动态,Lottie,384,448,0,126,206437,b119581e21fc9cebe59ba9928e0e5c2d7b5ee8acc1aad5d21ed179592f27bff5
+047,主编号,早安,jpg_merge/GoodMorning/GoodMorning_merged.dat,82,动态,DAT,384,448,0,82,1119788,2facea4d75a21f3871cc768681534837e9edda09265aeeb9de21e6b46a45c780
+048,主编号,午安,jpg_merge/GoodNoon/GoodNoon_merged.dat,82,动态,DAT,384,448,0,82,1117658,b28120298231452205eec46e63c1288798257f2770ec242cd8d92c3b6c04998a
+049,主编号,月亮问候,jpg_merge/GoodAfternoon/GoodAfternoon_merged.dat,82,动态,DAT,384,448,0,82,1120652,735b24dd0f366f0b5ddfc8e68736c72e812d22a8d02ecd0d03d793675b6bf6d2
+050,主编号,开心,Happy.json,91,动态,Lottie,384,448,0,91,226600,0afdb9aec7b9da315fb21de64d9593a89f444f770ec638c1d00f164730eb2c7e
+051,主编号,卖萌,jpg_merge/ActingCute/ActingCute_merged.dat,133,动态,DAT,384,448,0,133,1812112,90e3f4cde4d28a2c15c609e1ff61d2c1cd2c77313fa36ec1e85a0807f508f264
+052,主编号,害羞,jpg_merge/Shy/Shy_merged.dat,102,动态,DAT,384,448,0,102,1390692,44ad337e6afcaf2b29a3509235703493218280c29f0e69e6891c91d48d72b1f6
+053,主编号,香氛,Aromatherapy.json,116,动态,Lottie,384,448,0,116,228506,f3c56531c66c9a1244cb93051a0ad0e8433642be3b2e676ecb7d487e5e315c8d
+054,主编号,方向盘加热,HeatStrWhl.json,116,动态,Lottie,384,448,0,116,215895,b771cbb57c53bbebce6cbcc2a2b26e49e35125c638db44daf789331d23eb3e71
+055,主编号,性能模式,jpg_merge/DrivePerformanc/DrivePerformanc_merged.dat,113,动态,DAT,384,448,0,113,1532927,51bb417aef536064cee31021992f6001ecd80dab47807d2719b18bcf8fd3a29d
+056,主编号,经济模式,jpg_merge/DriveEconomic/DriveEconomic_merged.dat,113,动态,DAT,384,448,0,113,1543390,4b9d95d627e7bf0d179c68bf95270fb6d4e21ca3c7364a39b94a3ac939bec646
+057,主编号,舒适模式,jpg_merge/DriveComfort/DriveComfort_merged.dat,113,动态,DAT,384,448,0,113,1540479,3e6c39d5716b4e21374e9078160d084c227e5ec51ba96b13f564f3d0513865b5
+058,主编号,听歌 · 开始,MusicStart.json,34,动态,Lottie,384,448,0,34,214144,8db4582efab45b047f3b1bdf535f03be407d0ad48a7149ea91beded3fc725988
+059,主编号,听歌 · 持续,MusicLoop.json,58,动态,Lottie,384,448,34,92,239686,eef5637ef7aedc4c25774419dead9ad9616b836d7f80bd2e92a7671f2eed0105
+060,主编号,听歌 · 结束,MusicEnd.json,31,动态,Lottie,384,448,92,123,191289,1f03a4a410897428df97a46dfe070134ddaa57a57013e330f018672868e13ac4
+061,主编号,打鼓 · 开始,PlayDrumStart.json,33,动态,Lottie,384,448,0,33,166433,f4e2175840894044eb6d0ac315a076132f61a4017eb6ab6ccd53f1b408785051
+062,主编号,打鼓 · 持续,PlayDrumLoop.json,56,动态,Lottie,384,448,33,89,225907,74cebe9cb5d0512cf769b0b4fa376cfc97960cd254f2d445ac5013ef7913dbb4
+063,主编号,打鼓 · 结束,PlayDrumEnd.json,12,动态,Lottie,384,448,89,101,124500,1da5739418251f07fda05525dbabb7f675c7b396884061cc7dc504859c0c3091
+064,主编号,唱歌 · 开始,jpg_merge/SingStart/SingStart_merged.dat,23,动态,DAT,384,448,0,23,314351,70744749cc97d7cf681a97391289d64403e0cbaecb80f368a5c6b6596f972a44
+065,主编号,唱歌 · 持续,jpg_merge/SingLoop/SingLoop_merged.dat,52,动态,DAT,384,448,0,52,707362,53a6295e050cf92dd53df33ed12ce21a2588381e877f53918b73c778543d1e71
+066,主编号,唱歌 · 结束,jpg_merge/SingEnd/SingEnd_merged.dat,27,动态,DAT,384,448,0,27,369092,5ee2abf232b52be2e6c24541ddb09baaee5d11c6eac9c07a246adf216bed1f7f
+067,主编号,哨兵模式,jpg_merge/SentinelMode/SentinelMode_merged.dat,110,动态,DAT,384,448,0,110,1494375,698266f0a0cd4734cf54093f056860c7cf40368508ead6c92e8e68a25da963fe
+068,主编号,来电提醒,jpg_merge/CallReminder/CallReminder_merged.dat,114,动态,DAT,384,448,0,114,1556188,068b1fb7a332bb2fc55f631dd529473faeee7ba78e0e2ee18c1273a27b0ca936
+069,主编号,电话中,Calling.json,85,动态,Lottie,384,448,0,85,239564,295a56e1fcefb0d72269cb3eb429091620e4c261d00fbb0f4f0cc2986ddf7cc0
+070,主编号,生日快乐,jpg_merge/Birthday/Birthday_merged.dat,97,动态,DAT,384,448,0,97,1322397,af62a6c367bf44ae8860df1f1bed1adec3f48b08f54c0de83f18d43282633b9d
+071,主编号,中秋节,jpg_merge/MidAutumnFestival/MidAutumnFestival_merged.dat,207,动态,DAT,384,448,0,207,2815418,30c8d59acb172e7227b7ababd05467ef7fe81520c89e2a5759c7bd9ca270321d
+072,主编号,劳动节,jpg_merge/LabourDay/LabourDay_merged.dat,158,动态,DAT,384,448,0,158,2158078,5b9fd488185c85957db1b07122fe18cc142ed61c9b21d959b540a65bd8668724
+073,主编号,新年,jpg_merge/NewYear/NewYear_merged.dat,112,动态,DAT,384,448,0,112,1522730,10ae762060b858f89301177f7d8ee1ed4fc239f61401254ce7617a07f5d60ef5
+074,主编号,自适应巡航,ACC.json,114,动态,Lottie,384,448,0,114,164878,10941bcf8f0ced0aee148150ffe9d6cd2aa02069c826799604caee76339bc50a
+075,主编号,红色警示,jpg_merge/RCTADOW/RCTADOW_merged.dat,127,动态,DAT,384,448,0,127,1733299,09f0da078db3b823627e78a98f47289e905c681f05fd6937924594d274a7f2a1
+076,主编号,敲木鱼,jpg_merge/C00000076/C00000076_merged.dat,15,动态,DAT,384,448,0,15,204545,796afe7c82995863496d88018385d25f618d73942ffefd893c38e71561a29f0b
+077,主编号,左手托光球,jpg_merge/C00000077/C00000077_merged.dat,104,动态,DAT,384,448,0,104,1418585,17f435824ab0523afbf073071dba786e86ce1bc0dc9406c3af61851a26c209db
+078,主编号,金色星光,jpg_merge/C00000078/C00000078_merged.dat,93,动态,DAT,384,448,0,93,1270278,9d8f90eb905a42422d29dcc89fc65b11ee27c12e8b968304030e66b9dc20e897
+079,主编号,彩虹与星环,jpg_merge/C00000079/C00000079_merged.dat,178,动态,DAT,384,448,0,178,2425426,9cf074bde5162c1add22b2658e319740d5aa1dfd9f40e710afc41b103dcb858b
+080,主编号,右手托水晶,jpg_merge/C00000080/C00000080_merged.dat,104,动态,DAT,384,448,0,104,1421409,4fd51da34ebdf9b915166bf79af3062cae1f7afeca37a5558ea5ff14814ca2f2
+081,主编号,金色星光,jpg_merge/C00000081/C00000081_merged.dat,93,动态,DAT,384,448,0,93,1267077,437706741d2b55878953599aa1c8f2bbaaa34f84605dbb414a911d1ee4d947bc
+082,主编号,双手指向,jpg_merge/C00000082/C00000082_merged.dat,36,动态,DAT,384,448,0,36,491820,59d4cefed76a2f772b0b9794080ce3a18d67f2525f4d14482282d10ab36cdc86
+083,主编号,双手与星光,jpg_merge/C00000083/C00000083_merged.dat,81,动态,DAT,384,448,0,81,1104849,a8df50c88dff15bd9508ae5040dad9e0c60483f0df3008de1965fabf87377fc6
+084,主编号,手势收回,jpg_merge/C00000084/C00000084_merged.dat,27,动态,DAT,384,448,0,27,368721,c11a7dde3725aea921177cd8f9b5502dad84b9f888ab99f508b6ee8511499bf8
+085,主编号,橙色珠串 · 入场,jpg_merge/C00000085/C00000085_merged.dat,13,动态,DAT,384,448,0,13,177407,d2dd986e4d76d078d64e12bac472fdf51eaa38a893929eee53c0c285dec8c32f
+086,主编号,橙色珠串 · 持续,jpg_merge/C00000086/C00000086_merged.dat,118,动态,DAT,384,448,0,118,1609513,287fedd56e3c5dd4226adfa98afa145266f22332cd29e196f3dc2d050662034c
+087,主编号,橙色珠串 · 退场,jpg_merge/C00000087/C00000087_merged.dat,12,动态,DAT,384,448,0,12,163909,14ffc66cd9826cfae19efb033cdc79543dd5326eeb9064ea0b3888e96dc83c15
+088,主编号,橙色珠串 · 入场,jpg_merge/C00000088/C00000088_merged.dat,13,动态,DAT,384,448,0,13,177599,7370a179930baaa0b8e91707112438eef15ac343332a1ecb78acdfcb843215db
+089,主编号,橙色珠串与星光,jpg_merge/C00000089/C00000089_merged.dat,118,动态,DAT,384,448,0,118,1614475,cd501c94716680516701832e7427f11ec28068a69c9a39da038b8159115948d7
+090,主编号,橙色珠串 · 退场,jpg_merge/C00000090/C00000090_merged.dat,12,动态,DAT,384,448,0,12,163577,d5042defe4e4df5d69a054c60fc3140fc52e77b82003c69645dfa360b3843ec8
+091,主编号,金色珠串 · 入场,jpg_merge/C00000091/C00000091_merged.dat,13,动态,DAT,384,448,0,13,177973,bdcdd0757d4001d62a9cd7d62b46d254aa6a0f5e4ab3a4bf3ce29924acafad15
+092,主编号,金色珠串 · 持续,jpg_merge/C00000092/C00000092_merged.dat,118,动态,DAT,384,448,0,118,1612738,7c6ee98bb6fac80c821cdb46b91d808a71cb9e60113917cf93c06426446e005f
+093,主编号,金色珠串 · 退场,jpg_merge/C00000093/C00000093_merged.dat,12,动态,DAT,384,448,0,12,163845,ccc2645b9457e958c44ec4c679e5d2387ac5cb9e73fd947be43a2dc7ec98e06f
+094,主编号,歪嘴眨眼,jpg_merge/C00000094/C00000094_merged.dat,28,动态,DAT,384,448,0,28,382338,11e875404d17968044a54f7a18740e1c192c0cf68d9ebbc5df39d747830da25d
+095,主编号,撒娇鼓脸,jpg_merge/C00000095/C00000095_merged.dat,48,动态,DAT,384,448,0,48,655074,1a69730fef7d5dced7d94e9e7eed6d15f895bc5848539b2d12081fca6a6a6bec
+096,主编号,愣神,jpg_merge/C00000096/C00000096_merged.dat,24,动态,DAT,384,448,0,24,328299,9a104ce4d01433ee4d96cd40a1d500cfd2eb0d2820746a77d1f60d0f7d3f20f1
+097,主编号,偷吃嚼嚼,jpg_merge/C00000097/C00000097_merged.dat,28,动态,DAT,384,448,0,28,382669,0e2781716f84878b44dd62dbbf3039ca9bdeae93648d719ce72c4443ea6414af
+098,主编号,奶凶,jpg_merge/C00000098/C00000098_merged.dat,48,动态,DAT,384,448,0,48,654806,b6d99a75e12e0aa8e00adef5f86ad79cc2506a9e3873beb94826543be3361927
+099,主编号,泪眼,jpg_merge/C00000099/C00000099_merged.dat,24,动态,DAT,384,448,0,24,329070,68703b6f21084d63dbe370c59a4b31cfb6210bbca04a52e07165aab025fb318a
+100,主编号,主驾播报,L00000100.json,113,动态,Lottie,384,448,0,113,230300,3a7ac3c864d3767ed2f4455fc68a56c3d90f169f775dbe7a6499e0183481dd99
+101,主编号,副驾播报,L00000101.json,113,动态,Lottie,384,448,0,113,234222,f38ac6913998ff89cd007b33f2429773910e911a53b9f445b420aaff2ffb1214
+102,主编号,疑问,L00000102.json,81,动态,Lottie,384,448,0,81,183961,b4af135c77b73145d2bc7475350e4bb75566d8a7c1c37b51f122c69da8ad3b90
+103,主编号,星星绕圈,jpg_merge/C00000103/C00000103_merged.dat,156,动态,DAT,384,448,0,156,2130923,cc7bf8a263e01df680a0b5b7e37bef0dae5c260b7d56f848d96e3d4f913c7ad7
+104,主编号,共情安慰,L00000104.json,106,动态,Lottie,384,448,0,106,207775,3397e20c3e8d6f06dff74f6dffa77fdf9db94f451cf38c35f4035013df0bcbea
+105,主编号,委屈,L00000105.json,105,动态,Lottie,384,448,0,105,196974,f26648c2ab436b1ad14c299c26bd3260c3b20d97fdca9a384a451496499ef9e6
+106,主编号,撅嘴,L00000106.json,81,动态,Lottie,384,448,0,81,187973,52ad4b52407ea6720764237ab5135963b78e7497dadcb6a0e055c699498c303a
+107,主编号,高兴,L00000107.json,91,动态,Lottie,384,448,0,91,232715,ce3f4f4834fe2b99910bd767bdf67528ee001c4eb845f720ed8bbdfb90e84bf8
+108,主编号,搜索,L00000108.json,98,动态,Lottie,384,448,0,98,192936,76fe4f9d38ba70e58666868729d1adb8c0f89c473c2b463dd3820430df790a4d
+109,主编号,偷笑,C00000109.json,81,动态,Lottie,384,448,0,81,215352,0cf4e01ee1574e6f7bb11462e3e7bb11506544f429467d1d4a6f2f7a7db9145a
+110,主编号,蓝色双目镜,jpg_merge/C00000110/C00000110_merged.dat,115,动态,DAT,384,448,0,115,1563870,48f77149921cb8050eafbfa719b7410c8917286366a18d18c2fa5213fd1fb09f
+111,主编号,紫色喇叭入场,jpg_merge/C00000111/C00000111_merged.dat,45,动态,DAT,434,500,0,45,613669,32c8d317e11ea01f3b97219818bdd624feb5d4ad47e8fb5b14d61084b37ae24f
+112,主编号,紫色喇叭喊话,jpg_merge/C00000112/C00000112_merged.dat,53,动态,DAT,434,500,0,53,719407,7d467132cac4db5837899c49b8dc2b3506515f869280c96adf478775026e0aaf
+113,主编号,紫色喇叭退场,jpg_merge/C00000113/C00000113_merged.dat,15,动态,DAT,434,500,0,15,203465,c4725048e46c94883edfd6b0e34a7499f0429b3d7b7f9202b42156e6a9e0f2ed
+114,主编号,紫色喇叭入场,jpg_merge/C00000114/C00000114_merged.dat,45,动态,DAT,434,500,0,45,610621,9e4f2c5a2480ddfd27dbb69dbffbf111649428476a1a6d4edc8e76b4e7593d22
+115,主编号,紫色喇叭喊话,jpg_merge/C00000115/C00000115_merged.dat,53,动态,DAT,434,500,0,53,715075,1fbba2fd0f34bf3dcb31965e3d13ed3bdbb65f866c5df21c1319dd111e6ccf0b
+116,主编号,紫色喇叭退场,jpg_merge/C00000116/C00000116_merged.dat,15,动态,DAT,434,500,0,15,203040,ffbaff5c0d021113cb997ed47b1c4b6e46aef4b000994649cac6a75c06a94997
+117,兼容文件,端午龙舟,jpg_merge/DragonBoatFestival/DragonBoatFestival_merged.dat,135,动态,DAT,384,448,0,135,1834387,29b9228fd4433991e655cff48db0f9a1fbb5b667a377738c840b26496eee8447
+118,兼容文件,撒娇手势,ActingCute.json,133,动态,Lottie,384,448,0,133,210727,e9e1ffc3a1491c0bb523bd6c18cb3921015a46db49e8ddf5eb70bd07f0e5b88f
+119,兼容文件,空调送风,AirConditioner.json,120,动态,Lottie,390,450,0,120,234636,7ef0188671deea588bf232b76d79ad3e9cde77b0237bede63f2c98425e75eade
+120,兼容文件,配对进度,Connect.json,40,动态,Lottie,384,448,0,40,181581,ec5b9f9e3f4b5b7a739e2f15e9e6d825da0624289fe8ebbf5cd9c1177a5c075f
+121,兼容文件,副驾倾听,CopilotListenIn.json,99,动态,Lottie,390,450,0,99,225044,e6b972ba3c19bc5162c81728487d1ccf293376f868322e332c83d365ac19b6a5
+122,兼容文件,初次唤醒,FirstActivation.json,91,动态,Lottie,384,448,0,91,203443,b31fd65d73401c30cc4a416b6684d814689ad64285f2b50bf8df06ce872da72f
+123,兼容文件,俯视追光,L00000078.json,108,动态,Lottie,384,448,0,108,165426,9bc68bb90c17ab9fdd06164edc51a2a5161a32d7f0033a3032968d3585f0dfa6
+124,兼容文件,抬眼望星,L00000081.json,108,动态,Lottie,384,448,0,108,175834,876ff1af29dd732c9c51dbf6ec3886bd149d486240f129060396810595604162
+125,兼容文件,主驾倾听,MainListenIn.json,99,动态,Lottie,390,450,0,99,228637,80dbd3b7b9adb1ec92a3cc898255f4696d31f436487f611434b5361bf28d707a
+126,兼容文件,劳动节致意,LabourDay.json,176,动态,Lottie,384,448,0,176,224177,6c52bb55b19122265ae0bbf0e320daa8a0703f38214020660c8f34b9d5141183
+127,兼容文件,萨克斯起奏,SaxStart.json,37,动态,Lottie,390,450,5,42,182199,053650ce1cf8a3363dbf0634b05aef8f0053da88e2d8c4344b26b134e237abcf
+128,兼容文件,萨克斯独奏,SaxLoop.json,75,动态,Lottie,390,450,42,117,236340,cb2b5f500c06af32b473d8fa2e59f47f53e3724616d17d4703e65d85d50f0f58
+129,兼容文件,萨克斯收音,SaxEnd.json,14,动态,Lottie,390,450,117,131,145778,eb5697bf857fec21c86ae473bab6840f021095ddd30bcbbdd9e3ace258477e80
