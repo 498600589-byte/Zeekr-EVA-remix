@@ -9,6 +9,16 @@
 | Windows | [本地包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?os=windows) | [项目入口](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&os=windows) | 先认盘和核验，备份并确认后再按主题说明操作 |
 | macOS | [本地包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?os=mac) | [项目入口](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&os=mac) | 下载、核验，在访达和系统信息中只读查看。安装与还原请转到 Windows |
 
+## 怎么下载
+
+[![下载设备包和离线助手的两条路径](../assets/start/下载指引.jpg)](../../表情包/#全部设备包)
+
+1. **想给 EVA 换表情**　从[全部设备包](../../表情包/#全部设备包)找到喜欢的主题，核对资源版本，再点同一行的下载链接。比如 [JOJO 漫画眼 3.0](https://498600589-byte.github.io/Zeekr-EVA-remix/jojo3/) 可以先看开机和待机，再点「下载设备包」。GitHub 的 Code → Download ZIP 下载的是仓库源码。
+2. **想先让 AI 帮你挑**　点[先挑表情](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&goal=pick)，选电脑系统，复制提示词到常用 AI。挑风格、对比开机效果，用默认模式即可。确认主题后回到设备包列表下载。
+3. **想离线用助手**　点[下载离线助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)，解压后打开里面的 HTML。这个压缩包只带助手和提示词，表情设备包需要另下。
+
+Windows 打开文件资源管理器，Mac 打开访达，先看「下载」。另选了保存位置时，从浏览器下载记录定位文件。已有设备包就回到新手助手，选「已有压缩包」再选「安装表情」。保留原 ZIP，先核对版本和备份。需要回到原厂表情时请查看[还原说明](../原厂还原/)。
+
 ## 不方便打开网页？
 
 [第一次使用](第一次使用.txt) · [单文件离线助手](index.html)

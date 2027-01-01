@@ -2,6 +2,10 @@
 
 ## [新手助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/)
 
+[![EVA 表情包在哪下载？点图按主题找设备包，Windows 和 Mac 都能下载。](使用说明/assets/start/download.jpg)](表情包/#全部设备包)
+
+**[按主题下载设备包](表情包/#全部设备包)**　·　[看下载指引](使用说明/新手助手/#怎么下载)　·　安装和还原请用 Windows。
+
 **第一次给 EVA 换表情？**　[我有压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/)　·　[我只有 GitHub 地址](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git)　·　[先挑表情](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&goal=pick)　·　[Windows 与 Mac 指南](使用说明/新手助手/)　·　[下载离线助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)
 
 **[原厂表情还原](使用说明/原厂还原/)**　·　[下载 0.0.14 还原包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-stock-0.0.14-v1/eva-stock-0.0.14.zip)　·　先只读检查，再备份还原。仅恢复表情，保留设备绑定。
