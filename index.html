@@ -26,6 +26,15 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
  #round{background:radial-gradient(ellipse at 20% 45%,#493120,#211812 79%);box-shadow:inset 0 0 0 1px #d9a55155}
  #round .gold{background:#ffd364;color:#21180d}#round h2{font-size:clamp(22px,2.4vw,37px);line-height:1.25}
  #round .actions a{border-color:#816141}#round .actions a:hover{border-color:#ffc459}
+ .device-banner{display:block;margin-top:24px;border-radius:clamp(12px,2vw,24px);overflow:hidden;background:#edfaf6}
+ .device-banner img{width:100%;height:auto;display:block}
+ .device-banner:focus-visible{outline:3px solid #d8fc76;outline-offset:4px}
+ .device-banner+#first-steps{margin-top:12px}
+ #first-steps>div:first-child{flex:1 1 42%}
+ #first-steps .start-actions{flex:1 1 56%}
+ @media(max-width:660px){#first-steps .start-actions{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #first-steps .start-actions a{white-space:normal;font-size:13px;padding:11px 4px;display:flex;justify-content:center;align-items:center;line-height:1.35}}
+ @media(max-width:380px){#first-steps .start-actions{grid-template-columns:1fr}}
  </style></head>
 <body>
 <header>
@@ -57,11 +66,13 @@ if (location.hash === '#library' || new URLSearchParams(location.search).has('ex
       <a class="credit-work" href="https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/使用说明/night.md#0016-兼容说明">EVA 0.0.16 · 夜巡适配工具 <span aria-hidden="true">↗</span></a>
     </div>
   </section>
+  <a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情包#全部设备包" class="device-banner" aria-label="按主题下载 EVA 设备包"><img src="start/download.jpg" alt="EVA 表情包在哪下载？点图进入全部设备包，或从新手助手先挑表情" loading="lazy" decoding="async" width="1920" height="736"></a>
   <section id="first-steps" aria-labelledby="start-title">
     <div><h2 id="start-title">EVA 插好了，下一步呢？</h2>
       <p>选 Windows 或 macOS。Mac 可下载验包，安装与还原请用 Windows。</p></div>
     <div class="start-actions">
-      <a class="start-zip" href="start/">已有压缩包 ↗</a>
+      <a class="start-zip" href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情包#全部设备包">按主题下载设备包 ↗</a>
+      <a href="start/">已有压缩包 ↗</a>
       <a href="start/?src=git">用 GitHub 地址 ↗</a>
       <a href="start/?src=git&amp;goal=pick">先挑表情 ↗</a>
       <a href="https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/使用说明/原厂还原">还原原厂表情 · 0.0.14 ↗</a>
