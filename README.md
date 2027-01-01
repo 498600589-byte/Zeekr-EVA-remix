@@ -4,6 +4,8 @@
 
 **第一次给 EVA 换表情？**　[我有压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/)　·　[我只有 GitHub 地址](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git)　·　[先挑表情](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&goal=pick)　·　[Windows 与 Mac 指南](使用说明/新手助手/)　·　[下载离线助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)
 
+**[原厂表情还原](使用说明/原厂还原/)**　·　[下载 0.0.14 还原包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-stock-0.0.14-v1/eva-stock-0.0.14.zip)　·　先只读检查，再备份还原。仅恢复表情，保留设备绑定。
+
 **[按中文名称找表情包](表情包/)**　·　[安装与还原](使用说明/)　·　[数量与校验值](表情包/数量核对.csv)　·　[表情示例](表情示例/)　·　[风格工具箱](风格工具箱/README.zh-CN.md)
 
 [![一路喜气洋洋。欢迎吉利旗下各品牌的车友，过年好！](使用说明/assets/remix3/welcome.jpg)](https://498600589-byte.github.io/Zeekr-EVA-remix/)

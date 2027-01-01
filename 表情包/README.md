@@ -4,6 +4,8 @@
 
 下载好了却不知道下一步？[打开新手助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/)，在本机选 ZIP 识别主题，然后复制操作提示词给 AI。[无法访问 GitHub 时可用离线版](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)。
 
+**[原厂表情还原](../使用说明/原厂还原/)**　·　[下载 0.0.14 还原包](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-stock-0.0.14-v1/eva-stock-0.0.14.zip)　·　先只读检查，再备份还原。仅恢复表情，保留设备绑定。
+
 ## 车友共创
 
 [皮卡丘 · 131 项完整版](../使用说明/车友共创/皮卡丘.md)　由 [@heog12ahang2321-boop](https://github.com/heog12ahang2321-boop) 分享。128 项动态、1 张绑定提示，另有 2 张温度告警图。适用于已有高低温告警图和对应登记的 EVA 0.0.14 资源盘。可在[作品页](../使用说明/车友共创/皮卡丘.md)看开机动图、核对条件并下载原包。
