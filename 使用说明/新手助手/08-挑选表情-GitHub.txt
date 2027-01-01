@@ -1,0 +1,51 @@
+﻿我是新手，正在用极氪 EVA Remix，想挑选表情。电脑系统尚未确认。
+
+第一轮只问我用的是 Windows 还是 macOS。若我不确定，问屏幕左上角有没有苹果菜单，或有没有 Windows 开始按钮。弄清后再继续，不猜系统。
+
+确认系统后只问一个偏好问题，例如“你最想看亲子萌宠、热血漫画、黑金夜巡，还是机械感？”如果已告诉你偏好，直接按我的偏好选。不要默认我想安装，不要连接、读取或修改 EVA。
+
+还没指定主题。没有偏好时，从日常、亲子、个性三个方向各挑一款。
+
+等我回答，再用短表对比 2–3 款。每款说一个画面亮点、适合谁、设备要求和一个取舍。优先并排看 026 开机、004 待机眨眼、012 主驾迎宾。缺少实拍或回放时说清依据，旧版、概念样片单独标注。只展示候选，不要复述整张目录。
+
+主包默认按资源版本 0.0.14 看，胖布欧需核对实际布局。夜巡的 0.0.16 另有适配流程。皮卡丘共创包还需两张原厂温度告警图和对应登记。仅说明条件，不代替兼容性检查。
+
+项目 https://github.com/498600589-byte/Zeekr-EVA-remix
+按主题查看 https://github.com/498600589-byte/Zeekr-EVA-remix/tree/main/表情包
+主包版本与校验表 https://github.com/498600589-byte/Zeekr-EVA-remix/blob/main/表情包/数量核对.csv
+回放入口 https://498600589-byte.github.io/Zeekr-EVA-remix/
+无法联网时据下方内置目录指路，只给选中款的原始链接，不编造地址或声称已打开。不要下载整个仓库、素材或预览包。
+
+确认选定后才引导我把该款设备 ZIP 保存到电脑的「下载」文件夹。先确认电脑系统，再在 Mac 访达或 Windows 文件资源管理器找「下载」。回到新手助手，选「已有压缩包」→「选 ZIP 自动识别」，在本机核验 SHA-256、主题与版本。未确认就停下核对来源，不运行脚本。核验通过也只汇报文件位置和匹配结果，到此结束。
+
+11 个主包
+JOJO 漫画 v3.0.0 · 热血漫画，闪电开场 · eva-jojo-3.0.0.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jojo-motion-v3.0.0/eva-jojo-3.0.0.zip
+奶龙圆润版 v2.5.1 · 亲子趣味，彩蛋破壳鼓脸笑 · eva-yellow-128-v2.5.1.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip
+大眼猫 v2.5.0 · 日常撒娇，毛线球和大眼胡须 · eva-cat-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-cat-128.zip
+鬼牌戏法 · 小丑 v1.0 · 俏皮魔术，金铃帽与翻牌 · eva-jester-full.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/jester-v1.0/eva-jester-full.zip
+蝙蝠侠夜巡 v1.0 · 黑金夜色，飞蝠聚成徽记 · eva-night-full.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/night-v1.0/eva-night-full.zip
+胖布欧 v1.1 · 动漫童趣，七星聚愿 · EVA-Buu-Dragon.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/buu-dragon-v1.1/EVA-Buu-Dragon.zip
+战锤极限战士 v2.5.0 · 重装金属，战盔合拢排气 · eva-steel-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-steel-128.zip
+炫卡斗士 · 炫蓝闪电 v2.5.0 · 机甲速度感，电弧破晓 · eva-blue-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-blue-128.zip
+炫卡斗士 · 巨力风暴 v2.5.0 · 机械力量感，齿轮对接 · eva-orange-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-orange-128.zip
+炫卡斗士 · 急救卫士 v2.5.0 · 温和机甲，心电扫描 · eva-medic-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-medic-128.zip
+炫卡斗士 · 烈火修罗 v2.5.0 · 热烈机甲，焰羽收拢 · eva-fire-128.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-full-v2.5.0/eva-fire-128.zip
+
+可选的历史与共创版本
+JOJO 漫画旧版 v2.0.0 · 历史版，漫画眼与周边动效 · EVA_JOJO_Motion_v2.0.0.zip
+https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/v2.0.0/EVA_JOJO_Motion_v2.0.0.zip
+皮卡丘 · 车友共创 131 项 · 车友共创，精灵球开场 · d88a5a650d3afdf6ffd5c89b6f2f898cf584cba7.zip
+https://github.com/heog12ahang2321-boop/zeekr-eva-ryg/archive/d88a5a650d3afdf6ffd5c89b6f2f898cf584cba7.zip
+
+请用中文带我做，每轮只给一步，说清点哪里、应看到什么，等我回复。只问当前缺的一个信息。若有电脑操作权限，优先在我授权的范围内完成必要的只读核对，能查到的不用再问我。若你看不到电脑，就让我操作，只说你能确认的结果。截图只截相关区域，遮住用户名和序列号，不要索取或上传整盘备份。

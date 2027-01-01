@@ -1,6 +1,6 @@
 # EVA 使用说明
 
-**第一次使用**　[我有压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/) · [我只有 GitHub 地址](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git) · [两份中文标准提示词](新手助手/) · [离线压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)
+**第一次使用**　[我有压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/) · [我只有 GitHub 地址](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git) · [先挑表情](https://498600589-byte.github.io/Zeekr-EVA-remix/start/?src=git&goal=pick) · [Windows 与 Mac 提示词](新手助手/) · [离线压缩包](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)
 
 EVA 插好后，先选择你在电脑上看到的情况，再将助手生成的内容粘贴给 AI。也可直接阅读[中文入门指南](新手助手/第一次使用.txt)或 [Windows 连接、备份与还原指南（英文）](eva-setup.md)。
 
