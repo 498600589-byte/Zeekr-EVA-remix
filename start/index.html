@@ -59,7 +59,10 @@ footer a{font-weight:bold}noscript{padding:18px;display:block;text-align:center}
 @media(max-width:860px){main,header,footer{width:min(92%,620px)}.layout{grid-template-columns:1fr}.heading{gap:5px}.heading p{font-size:14px}.mascot{width:22%}#more{display:block}.tools button{padding:8px}.preview{height:244px}textarea{height:100%;font-size:15px}header{height:61px}}
 @media(max-width:560px){.heading{padding:23px 0 19px;display:block}.heading h1{font-size:clamp(25px,6.9vw,36px);letter-spacing:-.9px}.mascot{position:absolute;width:87px;right:-2px;top:9px}.heading p{margin-top:10px;max-width:350px;font-size:13px}article,aside{border-radius:18px;padding:17px}.brand{font-size:16px}.brand svg{width:30px;margin-right:3px}.secondary{font-size:12px;padding:7px 10px}.choice small{font-size:11px}.choices{gap:7px}.choice{padding:12px 6px 10px;display:block}.choice>svg{width:19px;margin-bottom:6px;height:19px}.choice b{font-size:13px}.tools{display:grid;grid-template-columns:repeat(6,1fr)}.tools button{grid-column:span 2;font-size:13px;padding:8px 2px}.tools button:nth-last-child(-n+2){grid-column:span 3}.head label,h2{font-size:15px}.group+.group{margin-top:16px}.file-zone{flex-wrap:wrap;gap:5px}.file-zone button{font-size:12px}#result{font-size:11px}.bar h2{font-size:17px}select{font-size:14px}.head small{font-size:12px}.extra{font-size:12px}.heading p{padding-right:8px}}
 @media(max-width:360px){.mascot{width:66px;top:13px}.brand{font-size:14px}.secondary{padding:6px 8px}.file-zone{padding:7px 6px}article,aside{padding:14px}}
-@media(max-width:560px){.mascot{width:16%;right:0;top:16px}.heading h1{font-size:6.5vw}}@media(max-width:360px){.heading h1{font-size:7.15vw}.mascot{display:none}}</style>
+@media(max-width:560px){.mascot{width:16%;right:0;top:16px}.heading h1{font-size:6.5vw}}@media(max-width:360px){.heading h1{font-size:7.15vw}.mascot{display:none}}.os-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tools.os-picker button{grid-column:auto;min-width:0}
+#os-note{font-size:13px;color:#475f59;line-height:1.6;margin-top:7px}
+</style>
 </head>
 <body>
 <header><a class="brand" href="https://498600589-byte.github.io/Zeekr-EVA-remix/" aria-label="返回 EVA Remix 项目主页"><svg width="40" height="32" viewBox="0 0 40 32"><rect x="1" y="2" width="38" height="28" rx="11" fill="#102b2b"/><g fill="#d8fc76"><rect x="10" y="9" width="6" height="13" rx="3" transform="rotate(-7 13 15)"/><rect x="24" y="9" width="6" height="13" rx="3" transform="rotate(7 27 15)"/></g></svg>EVA <em>REMIX</em></a>
@@ -84,6 +87,10 @@ footer a{font-weight:bold}noscript{padding:18px;display:block;text-align:center}
 <div class="group"><div class="head"><h2>你手里有什么？</h2><small>选一项就能开始</small></div>
 <div class="choices"><button class="choice" data-src="zip" aria-pressed="true"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 2h12l6 6v18H5zM17 2v7h6M11 3v3h3v3h-3v3h3v3h-3v6h4v-4h-4"/></svg><span><b>已有压缩包</b><small>不依赖 GitHub</small></span></button>
 <button class="choice" data-src="git" aria-pressed="false"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 16a6 6 0 0 1 0-8l4-4a6 6 0 0 1 9 9l-4 4M17 12a6 6 0 0 1 0 8l-4 4a6 6 0 0 1-9-9l4-4"/></svg><span><b>用 GitHub 地址</b><small>自动带上项目链接</small></span></button></div></div>
+<div class="group"><div class="head"><h2 id="os-label">你的电脑</h2></div>
+<div class="tools os-picker" role="group" aria-labelledby="os-label">
+<button data-os="unknown" aria-pressed="true">还不确定</button><button data-os="windows" aria-pressed="false">Windows</button><button data-os="mac" aria-pressed="false">macOS</button>
+</div><p id="os-note">不确定也能继续，AI 会先帮你认出电脑系统。</p></div>
 <div class="group"><div class="head"><h2>你想做什么？</h2></div><div class="tools">
 <button data-goal="install" aria-pressed="true">安装表情</button><button data-goal="pick" aria-pressed="false">挑选表情</button><button data-goal="create" aria-pressed="false">自己创作</button><button data-goal="fix" aria-pressed="false">排查问题</button><button data-goal="restore" aria-pressed="false">还原表情</button>
 </div></div>
@@ -103,7 +110,7 @@ footer a{font-weight:bold}noscript{padding:18px;display:block;text-align:center}
 <div id="notice" role="status">粘贴到 AI 对话框发送，再按提示一步步操作。</div></aside>
 </div>
 <section id="more" aria-label="常见问题">
-<details><summary>刚插上，没出现新盘怎么办？</summary><p>先用支持数据传输的 USB 线直连 Windows 电脑。打开设备管理器查看「端口」。只看到两个端口也可能正常，选择上方对应状态，让 AI 带你确认设备后再挂载。看到格式化提示请取消。</p></details>
+<details><summary>刚插上，没出现新盘怎么办？</summary><p>Windows 在「此电脑」和设备管理器查看新盘或端口。Mac 在访达的「位置」和「系统信息 → USB」查看新增设备。两端都不要格式化、初始化或抹掉。Mac 只做查看与验包，设备安装与还原请使用 Windows。</p></details>
 <details><summary>下载的是源码还是设备包？</summary><p>项目主页的 Download ZIP 通常是整个仓库。设备包有对应版本说明、资源和安装脚本。先用上方的本地识别功能核对原包。名称、目录或校验不符时先停下，不要直接覆盖文件。</p></details>
 <details><summary>AI 看不到我电脑里的文件怎么办？</summary><p>把压缩包里的顶层文件名、版本信息或报错文字发给它。截图只保留必要区域，遮住个人信息。不要上传设备备份。助手本身不连接 EVA，也不执行脚本。</p></details>
 <details><summary>断网时怎么继续？</summary><p>提前保存离线助手。电脑上双击打开 HTML，就能生成、复制和保存提示词。AI 对话是否需要网络取决于你使用的工具。没有聊天工具时可先阅读离线包中的《第一次使用》。</p></details>
@@ -283,10 +290,50 @@ function spec(p,restore){
 }
 const quick='未确认包时，先只看来源、文件名、解压后顶层文件列表和说明。若能识别主题，请依据包内说明确认 Python 版本、正确的脚本目录、预检和回退入口。看到仓库目录、视频或网页不代表已有设备包。仅凭文件名不能判断版本。无法确定就停，先别运行。';
 const ref='离线辨认提示（需和原包说明交叉核对）\n• 战锤、大眼猫、奶龙圆润版及四款炫卡斗士新版使用 check_pack.py 做只读检查，family_pack.py 负责安装和还原。\n• JOJO 3.0 的 install.py 支持 verify 和 check。老版 2.0 用「部署与复原.py」。胖布欧 1.1 用外层 install.py check 匹配实际规格。\n• 夜巡、鬼牌、皮卡丘共创原包的 install.py 没有单独预检。0.0.16 不可套用 0.0.14 原包，夜巡有单独的适配流程。';
-function makePrompt({src='zip',goal='install',id='unknown',stage='unknown',matched=false,mismatch=false}={}){
- const p=findPack(id), local=src==='zip', restore=goal==='restore', operate=['install','fix','restore'].includes(goal);
- const lines=['我是新手，正在用极氪 EVA Remix，想'+goals[goal]+'。'+(operate?'EVA 已经用 USB 接上电脑。现在'+stages[stage]+'。':'')];
- lines.push(local?'我手上有 ZIP 或解压目录。按离线方式指导，不能访问 GitHub 也要能继续，不要让我上传压缩包。':'项目地址是 '+repo+' 。先读中文表情包目录和对应说明。若你打不开，直接告诉我需要的最少信息，改用本地 ZIP 方式，不要编造链接或假设能联网。');
+const platform={unknown:'系统待确认',windows:'Windows',mac:'macOS'};
+const macStages={unknown:'还不知道电脑是否认出了 EVA',disk:'访达的「位置」出现新卷，还未核实身份',port:'系统信息里出现 USB 设备，访达里没有新卷',none:'插上后电脑没有明显反应'};
+const genericStages={...stages,disk:'电脑出现新盘或卷，还未确认身份',port:'有新设备，但没有新盘'};
+const askOS='第一轮只问我用的是 Windows 还是 macOS。若我不确定，问屏幕左上角有没有苹果菜单，或有没有 Windows 开始按钮。弄清后再继续，不猜系统。';
+const macLimit='Mac 上只用访达（Finder）查看、下载和只读核验。不运行设备脚本，不写设备，不发送串口命令，不初始化、修复或抹掉磁盘。安装或还原需转到 Windows 重新核对，保留原目录和同机备份。';
+const styles={
+ jojo:'热血漫画，闪电开场',yellow:'亲子趣味，彩蛋破壳鼓脸笑',cat:'日常撒娇，毛线球和大眼胡须',
+ jester:'俏皮魔术，金铃帽与翻牌',night:'黑金夜色，飞蝠聚成徽记',buu:'动漫童趣，七星聚愿',
+ steel:'重装金属，战盔合拢排气',blue:'机甲速度感，电弧破晓',orange:'机械力量感，齿轮对接',
+ medic:'温和机甲，心电扫描',fire:'热烈机甲，焰羽收拢',v2:'历史版，漫画眼与周边动效',pika:'车友共创，精灵球开场'
+};
+function picking(p,local,os,matched){
+ const rows=[
+  '第一步只问一个偏好问题，例如“你最想看亲子萌宠、热血漫画、黑金夜巡，还是机械感？”如果已告诉你偏好，直接按我的偏好选。不要默认我想安装，不要连接、读取或修改 EVA。',
+  p?(matched?'本机已核对到 ':'我感兴趣的是 ')+p.title+' '+p.version+'，请优先拿它作对照。':'还没指定主题。没有偏好时，从日常、亲子、个性三个方向各挑一款。',
+  '等我回答，再用短表对比 2–3 款。每款说一个画面亮点、适合谁、设备要求和一个取舍。优先并排看 026 开机、004 待机眨眼、012 主驾迎宾。缺少实拍或回放时说清依据，旧版、概念样片单独标注。只展示候选，不要复述整张目录。',
+  '主包默认按资源版本 0.0.14 看，胖布欧需核对实际布局。夜巡的 0.0.16 另有适配流程。皮卡丘共创包还需两张原厂温度告警图和对应登记。仅说明条件，不代替兼容性检查。',
+  local?'我已有 ZIP 或解压目录，全程离线。只看我提供的本地说明、表情清单和预览，不上传、不列网址。下面是收录目录，不代表电脑里都有。缺包时先记下名称和版本，可向分享人索取对应原始 ZIP。':
+  '项目 '+repo+'\n按主题查看 '+repo+'/tree/main/表情包\n主包版本与校验表 '+repo+'/blob/main/表情包/数量核对.csv\n回放入口 '+gallery+'\n无法联网时据下方内置目录指路，只给选中款的原始链接，不编造地址或声称已打开。不要下载整个仓库、素材或预览包。',
+  '确认选定后才'+(local?'指导我在本机找到原 ZIP，已有相同文件不必再下载。':'引导我把该款设备 ZIP 保存到电脑的「下载」文件夹。')+
+  (os==='mac'?'在访达（Finder）左栏点「下载」，保留原始 ZIP。':os==='windows'?'在文件资源管理器左栏点「下载」。':'先确认电脑系统，再在 Mac 访达或 Windows 文件资源管理器找「下载」。')+
+  '回到新手助手，选「已有压缩包」→「选 ZIP 自动识别」，在本机核验 SHA-256、主题与版本。未确认就停下核对来源，不运行脚本。核验通过也只汇报文件位置和匹配结果，到此结束。'
+ ];
+ const entry=q=>{
+  const label=q.title+' '+q.version+' · '+styles[q.id];
+  return label+(local?'': ' · '+q.url.split('/').pop()+'\n'+q.url);
+ };
+ const extra=q=>q.kind==='pika'||q.kind==='v2';
+ rows.push('11 个主包\n'+catalog.filter(q=>!extra(q)).map(entry).join('\n'));
+ rows.push('可选的历史与共创版本\n'+catalog.filter(extra).map(entry).join('\n'));
+ if(p)rows.push((local?'':'所选主题说明 '+p.doc+'\n')+'当前候选的原始 ZIP 校验值 SHA-256 '+p.sha);
+ return rows;
+}
+function makePrompt({src='zip',goal='install',id='unknown',stage='unknown',os='unknown',matched=false,mismatch=false}={}){
+ const p=findPack(id),local=src==='zip',restore=goal==='restore',operate=['install','fix','restore'].includes(goal);
+ const state=os==='mac'?macStages:os==='windows'?stages:genericStages;
+ const lines=['我是新手，正在用极氪 EVA Remix，想'+goals[goal]+'。'+(os==='unknown'?'电脑系统尚未确认。':'电脑系统为 '+platform[os]+'。')+(operate?'EVA 已经用 USB 接上电脑。现在'+state[stage]+'。':'')];
+ if(os==='unknown')lines.push(askOS);
+ if(goal==='pick'&&!mismatch){
+  const steps=picking(p,local,os,matched);
+  if(os==='unknown')steps[0]=steps[0].replace('第一步','确认系统后');
+  return lines.concat(steps,guide).join('\n\n');
+ }
+ lines.push(local?'我手上有 ZIP 或解压目录。按离线方式指导，不能访问 GitHub 也要能继续，不要让我上传压缩包。':'项目地址是 '+repo+' 。按主题核对说明。若打不开，告诉我需要的最少信息，不要编造链接或假设能联网。');
  if(p){
   lines.push((matched?'助手在本机匹配到原包 ':'我选择的主题是 ')+p.title+' '+p.version+'。');
   if(!local)lines.push('对应版本说明 '+p.doc+(goal==='install'?'\n指定设备包 '+p.url:''));
@@ -295,10 +342,20 @@ function makePrompt({src='zip',goal='install',id='unknown',stage='unknown',match
  lines.push(guide);
  if(mismatch)lines.push('尚未确认所选文件是否为已收录的原包。停止运行或写入，只帮我辨别文件来源和版本。');
  if(mismatch)return lines.join('\n\n');
- if(goal==='pick'){
-  lines.push('先问我喜欢什么风格或使用场景，再推荐两三款，说明画风、开机动作和设备要求。只预览，别连接或修改设备。'+(local?'先看本地说明和预览文件。':'可查看 '+gallery));
-  lines.push('项目有漫画眼、机甲、亲子萌宠等主题。举例，JOJO 漫画 3.0 有闪电开场，奶龙圆润版会从彩蛋探头。原包版本要求看各自说明。');
- }else if(goal==='create'){
+ if(operate&&os!=='windows'){
+  if(os==='unknown'){
+   lines.push('确认系统后请让我在新手助手「你的电脑」选对应系统，保留主题、选择实际连接状态，再复制针对这台电脑的提示词。若只拿到 TXT，按确认的系统继续。Windows 可在文件资源管理器查看下载文件与新增可移动盘，Mac 在访达查看下载与外接卷。系统未明确时不要给命令或动设备。');
+  }
+  const firstMac={unknown:'打开访达，查看侧栏「位置」是否有新卷。',disk:'先核对访达「位置」里的新卷，不能把任意外接卷当成 EVA。',port:'在「系统信息」的 USB 列表核对设备名称，只有 USB 条目不代表已经有资源卷。',none:'打开「系统信息」→「硬件」→ USB，查看有没有对应设备。'};
+  lines.push(goal==='fix'?'先问是否仍在写入。写入中不要拔线。保留报错、原安装目录和备份，先排查，不重试写入。':restore?'先找这台 EVA 当次安装目录和配套备份。新下载的包不能替代原备份。缺失就停，不能混用其他设备的备份。':
+   (local?'从本机原始 ZIP 开始。':'先确认主题，只下载对应版本的设备 ZIP 到「下载」文件夹。没有主题时先用新手助手的「挑选表情」，不要下载仓库源码。')+
+   '在新手助手点「已有压缩包」→「选 ZIP 自动识别」，在本机核对原包的 SHA-256 校验值。未匹配就先确认来源和版本。');
+  lines.push((os==='mac'?'在 Mac 上打开访达（Finder）的「下载」查看本地文件。':'若为 Mac，')+firstMac[stage]+'访达没有卷时，仅查看「系统信息」→ USB。有卷才只读核对 version.txt、local/EmojiMapList.json 和 local/emoji/EmojiList.json。不要将文件复制进设备。');
+  lines.push(macLimit);
+  if(os==='unknown')lines.push('若为 Windows，请按对应版本说明只读检查可移动盘、本机文件和设备映射，确认完整备份、还原办法并等我明确同意后，才可以进入下一步。');
+  return lines.join('\n\n');
+ }
+ if(goal==='create'){
   lines.push('只在新文件夹制作我自己的 EVA 表情预览，原包只读。先问我想要的五官和一个动作。先做黑底方屏上的开机、待机、迎宾三段草稿，眼睛和道具分层，动效连续，检查黑帧与首尾。');
   lines.push('先给我看预览，未经确认不做安装或发布。后续适配必须以实际映射、文件名、尺寸、时间轴和格式为准，保留绑定提示和警示信息。');
  }else if(goal==='fix'){
@@ -307,28 +364,32 @@ function makePrompt({src='zip',goal='install',id='unknown',stage='unknown',match
  }else{
   if(restore)lines.push('第一步帮我找到当时用的安装目录和这台设备的备份。新下载的包不能代替旧备份。任何一项缺失就停下，不试装、不从其他设备恢复。');
   else lines.splice(1,0,({unknown:'请从这一步开始。Windows 上按 Win + E 查看「此电脑」有没有新盘，提示格式化就取消。若系统不同，先确认电脑系统。',disk:'第一步只帮我核实这个新盘，不要默认为 EVA，提示格式化要取消。',port:'第一步只帮我确认新出现的端口是不是 EVA，不能盲发命令。',none:'第一步只帮我确认数据线能传数据、USB 直连以及设备管理器有无变化。'})[stage]);
+  if(!restore&&!local)lines.push('选定主题后引导我把该版本原始设备 ZIP 保存到文件资源管理器的「下载」文件夹，先用新手助手在本机识别原 ZIP 并核对 SHA-256。');
   lines.push(stage!=='disk'?serial:'',paths,restore?'恢复前也要在电脑新建目录，单独备份当前整盘并核对，原安装目录和备份保持不动。':shared+hold);
-  if(mismatch)lines.push(quick);
-  else if(p)lines.push(spec(p,restore));
+  if(p)lines.push(spec(p,restore));
   else lines.push(!local&&!restore?'先帮我选定主题，查「表情包/数量核对.csv」的下载地址、版本和 SHA-256，使用对应的发布设备包。不要下载整个项目代替设备包。选好后再按主题说明核对预检、安装与还原方式。':'',quick,ref);
-  if(!mismatch)lines.push(restore?'先汇报盘符、版本、原安装器、同机备份和风险。等我明确确认还原才写入。校验异常立即停止。完成后回读核对，无报错才安全弹出重连。':finish);
+  lines.push(restore?'先汇报盘符、版本、原安装器、同机备份和风险。等我明确确认还原才写入。校验异常立即停止。完成后回读核对，无报错才安全弹出重连。':finish);
  }
  return lines.filter(Boolean).join('\n\n');
 }
 
 
 const $=id=>document.getElementById(id),offlineHTML='<!doctype html>\n'+document.documentElement.outerHTML;
-let src='zip',goal='install',ticket=0,matched=false,mismatch=false,busy=false;
+let os='unknown',src='zip',goal='install',ticket=0,matched=false,mismatch=false,busy=false;
 const field=$('prompt'),pick=$('theme'),sel=$('stage'),msg=$('notice'),result=$('result');
 for(const pack of catalog)pick.add(new Option(pack.title+' · '+pack.version,pack.id));
 function refresh(){
  let zip=src==='zip',id=pick.value,p=findPack(id);
+ for(const b of document.querySelectorAll('[data-os]'))b.setAttribute('aria-pressed',String(b.dataset.os===os));
+ $('os-note').textContent=os==='mac'?'可选包、下载和只读核对。安装与还原请用 Windows。':os==='windows'?'先核对原包和设备，写入前需备份并单独确认。':'不确定也能继续，AI 会先帮你认出电脑系统。';
+ sel.options[1].textContent=os==='mac'?'访达的「位置」多了一个卷':os==='windows'?'「此电脑」多了一个盘':'电脑多了一个盘或卷';
+ sel.options[2].textContent=os==='mac'?'系统信息里有 USB 设备，访达没有新卷':os==='windows'?'看到了 COM 端口，没有新盘':'有新设备，但没有新盘';
  for(const b of document.querySelectorAll('[data-src]'))b.setAttribute('aria-pressed',String(b.dataset.src===src));
  for(const b of document.querySelectorAll('[data-goal]'))b.setAttribute('aria-pressed',String(b.dataset.goal===goal));
  $('step').hidden=['pick','create'].includes(goal);$('zone').hidden=!zip;
  $('badge').textContent=zip?'本地 ZIP':'GitHub 地址';
  $('info').hidden=!p;$('info').textContent=p?(p.kind==='buu'?'按设备实际动画规格匹配':p.kind==='night'?'原包适用 0.0.14，0.0.16 需单独适配':p.kind==='pika'?'0.0.14 · 还需两张原厂温度告警图':'适用 0.0.14 · 仍需核对本机版本'):'';
- field.value=makePrompt({src,goal,id,stage:sel.value,matched,mismatch});field.scrollTop=0;
+ field.value=makePrompt({os,src,goal,id,stage:sel.value,matched,mismatch});field.scrollTop=0;
  $('copy').disabled=$('save').disabled=busy;
  $('summary').textContent=goals[goal]+' · '+field.value.length+' 字';
  msg.textContent=mismatch?'未匹配到原包。当前提示词只引导核对，不执行安装。':'粘贴到 AI 对话框发送，再按提示一步步操作。';
@@ -339,6 +400,7 @@ function forget(){
  result.textContent='可选 · 本机核对，不上传';result.className='';
 }
 for(const b of document.querySelectorAll('[data-src]'))b.onclick=()=>{if(src!==b.dataset.src){src=b.dataset.src;forget();refresh()}};
+for(const b of document.querySelectorAll('[data-os]'))b.onclick=()=>{if(os!==b.dataset.os){os=b.dataset.os;sel.value='unknown';refresh()}};
 for(const b of document.querySelectorAll('[data-goal]'))b.onclick=()=>{goal=b.dataset.goal;refresh()};
 sel.onchange=refresh;pick.onchange=()=>{forget();refresh()};
 $('browse').onclick=()=>$('file').click();
@@ -375,9 +437,10 @@ function download(name,body,type){
  const link=document.createElement('a'),u=URL.createObjectURL(new Blob(['\ufeff',body],{type:type+';charset=utf-8'}));
  link.href=u;link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);
 }
-$('save').onclick=()=>download('EVA-'+(src==='zip'?'本地压缩包':'GitHub')+'-'+goals[goal]+'-提示词.txt',field.value,'text/plain');
+$('save').onclick=()=>download('EVA-'+(src==='zip'?'本地压缩包':'GitHub')+'-'+platform[os]+'-'+goals[goal]+'-提示词.txt',field.value,'text/plain');
 $('offline').onclick=()=>download('EVA-新手助手.html',offlineHTML,'text/html');
 const query=new URLSearchParams(location.search);
+if(['mac','macos','windows'].includes(query.get('os')))os=query.get('os')==='windows'?'windows':'mac';
 if(query.get('src')==='git')src='git';
 if(findPack(query.get('theme')))pick.value=query.get('theme');
 if(Object.prototype.hasOwnProperty.call(goals,query.get('goal')))goal=query.get('goal');
