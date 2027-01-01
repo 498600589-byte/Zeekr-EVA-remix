@@ -2,6 +2,8 @@
 
 **[奶龙圆润版 v2.5.1](奶龙/)** · [开机与日常动图](../使用说明/assets/nailoong/round251.gif) · [下载 ZIP](https://github.com/498600589-byte/Zeekr-EVA-remix/releases/download/eva-nailoong-v2.5.1/eva-yellow-128-v2.5.1.zip)
 
+下载好了却不知道下一步？[打开新手助手](https://498600589-byte.github.io/Zeekr-EVA-remix/start/)，在本机选 ZIP 识别主题，然后复制操作提示词给 AI。[无法访问 GitHub 时可用离线版](https://498600589-byte.github.io/Zeekr-EVA-remix/start/eva-start.zip)。
+
 ## 车友共创
 
 [皮卡丘 · 131 项完整版](../使用说明/车友共创/皮卡丘.md)　由 [@heog12ahang2321-boop](https://github.com/heog12ahang2321-boop) 分享。128 项动态、1 张绑定提示，另有 2 张温度告警图。适用于已有高低温告警图和对应登记的 EVA 0.0.14 资源盘。可在[作品页](../使用说明/车友共创/皮卡丘.md)看开机动图、核对条件并下载原包。
